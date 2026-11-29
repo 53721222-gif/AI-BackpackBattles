@@ -1,0 +1,69 @@
+{
+  "n": 16,
+  "mean_wins": 7.1875,
+  "mean_rounds": 12.8125,
+  "max_round": 18,
+  "clear10": 2,
+  "r12": 12,
+  "r16": 2,
+  "fusion_two": 105,
+  "fusion_three_plus": 0,
+  "mean_wall_s": 28.64391318213893,
+  "max_wall_s": 46.51055470795836,
+  "forward_mean_ms": 1.5904492177672176,
+  "core_diversity": 7,
+  "cores": {
+    "Torch": 2,
+    "Burning Torch": 5,
+    "Pandamonium": 1,
+    "Poison Frog": 1,
+    "Fly Agaric": 2,
+    "Doom Cap": 4,
+    "Broom": 1
+  },
+  "core_families": {
+    "direct": 9,
+    "poison_pressure": 7
+  },
+  "mean_decisions": 110.4375,
+  "entropy": 0.9041979112214903,
+  "actions": {
+    "buy": 636,
+    "reroll": 491,
+    "active_fusions": 116,
+    "lock": 292,
+    "end": 205,
+    "sell": 27
+  },
+  "errors": 0,
+  "action_audit": {
+    "repeated_switches": 0,
+    "immediate_inverse_pairs": 0,
+    "budget_forced_ends": 0,
+    "economic_cap_rounds": 0,
+    "switch_cap_rounds": 0,
+    "hard_cap_rounds": 0,
+    "total_actions_ge_12_rounds": 7
+  },
+  "r18_survived": 2,
+  "r18_survival_rate": 0.125,
+  "late_battles": 16,
+  "late_wins": 5,
+  "late_win_rate": 0.3125,
+  "early_battles": 180,
+  "early_wins": 104,
+  "early_win_rate": 0.5777777777777777,
+  "mean_parked_bags": 0.014634146341463415,
+  "mean_parked_bags_r10": 0.015625,
+  "mean_late_sales": 1.0625,
+  "mean_late_locks": 3.625,
+  "mean_rank_return": 6.875,
+  "mean_terminal_bonus": -0.3125,
+  "mean_forward_total_s": 0.15939741311012767,
+  "r8_subclasses": {
+    "Mr Struggles": 9,
+    "Cursed Hair Comb": 6
+  },
+  "zero_weapon_end_boards": 2,
+  "checkpoint_sha256": "052b9eff5561a5b3b6c1eccde45d74284aa313b1a521a3bc190c88192483c159"
+}

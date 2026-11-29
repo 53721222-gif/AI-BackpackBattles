@@ -1,0 +1,49 @@
+{
+  "latest_buying_model": "output/backpack_v2/stage3_3a_v7/checkpoints/update-171.pt",
+  "web_models": [
+    "output/backpack_v2/checkpoints/surrogate_v4_best.pt",
+    "output/backpack_v2/checkpoints/policy_v4.pt"
+  ],
+  "models": [
+    {
+      "path": "output/backpack_v2/checkpoints/policy_v4.pt",
+      "bytes": 1529430,
+      "sha256": "9794bd76e5a0dee1aa8d6901d40c75183bcb7cbdee98f228ed39e8b3c57f656a"
+    },
+    {
+      "path": "output/backpack_v2/checkpoints/surrogate_v4_best.pt",
+      "bytes": 8510075,
+      "sha256": "9b4161fcd7d50d69dbde8cdbe553e59aaf44a78706eed5950915a116459cf3d9"
+    },
+    {
+      "path": "output/backpack_v2/human_prior/human_prior_v1.pt",
+      "bytes": 1520333,
+      "sha256": "257fef566ba37e6ad31138d98211504be4ac0cb6c851df04a74e77e1e33093d6"
+    },
+    {
+      "path": "output/backpack_v2/human_prior/human_prior_v2.pt",
+      "bytes": 1520333,
+      "sha256": "e7eb1e59d37973458c248839364158596c6d69a385452c4bc321ac596c0fb3d3"
+    },
+    {
+      "path": "output/backpack_v2/stage3_3a_v4/checkpoints/update-211.pt",
+      "bytes": 3334535,
+      "sha256": "c8cb37598976ac54a7169f706f030117c48de5034c5b4a905de0c3c44b9e0920"
+    },
+    {
+      "path": "output/backpack_v2/stage3_3a_v6/checkpoints/update-096.pt",
+      "bytes": 3339655,
+      "sha256": "bdd660cd0c0e04b3ccc63aa02351e93ee3294d1f6d2faff7820804a352ce1d72"
+    },
+    {
+      "path": "output/backpack_v2/stage3_3a_v7/checkpoints/update-171.pt",
+      "bytes": 3340359,
+      "sha256": "e230a9d47fd63c4c624308880c9db3e40b049367527c1692ff6c4ec090ae87c3"
+    },
+    {
+      "path": "output/backpack_v2/stage3_3a_v7_m1/bc_init.pt",
+      "bytes": 1116149,
+      "sha256": "052b9eff5561a5b3b6c1eccde45d74284aa313b1a521a3bc190c88192483c159"
+    }
+  ]
+}

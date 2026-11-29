@@ -1,0 +1,2511 @@
+{
+  "case_id": "01-snake-scythe",
+  "name": "蛇蛇战镰",
+  "seed": 43,
+  "conclusion": "recall_miss",
+  "generated": 617,
+  "generated_in_budget": 617,
+  "geometry_complete": 0,
+  "mechanism_complete": 0,
+  "invalid_complete": [],
+  "complete_status_counts": {},
+  "complete_ids": [],
+  "first_complete_s": null,
+  "returned_geometry": {
+    "passed": false,
+    "checks": [
+      {
+        "rule": {
+          "kind": "cells",
+          "src": "Snake",
+          "minimum": 5
+        },
+        "value": 3,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Snake",
+          "target_type": "pet",
+          "minimum": 3
+        },
+        "value": 2,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "gem",
+          "src": "King Goobert",
+          "gem": "Corrupted Crystal",
+          "minimum": 1
+        },
+        "value": 0,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Djinn Lamp",
+          "dst": [
+            "War Scythe"
+          ],
+          "minimum": 1
+        },
+        "value": 0,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "War Scythe",
+          "dst": [
+            "Snake",
+            "Poison Frog",
+            "Fly Agaric"
+          ],
+          "minimum": 2
+        },
+        "value": 2,
+        "passed": true
+      }
+    ],
+    "progress": 2.2666666666666666
+  },
+  "returned_dynamic": {
+    "passed": false,
+    "passes": 0,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 11.300000000000141,
+        "counts": {
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Snake/Lucky": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 8,
+          "Smithing For Dummies/Activation": 1,
+          "Leather Helm/Activation": 1,
+          "Protective Purse/Block": 1,
+          "Djinn Lamp/Mana": 7,
+          "Djinn Lamp/Activation": 24,
+          "War Scythe/DealDamage": 6,
+          "War Scythe/Activation": 15,
+          "Djinn Lamp/Spikes": 17,
+          "Fanfare/DrainStamina": 2,
+          "Fanfare/Activation": 8,
+          "Snake/Poison": 9,
+          "Paradise Birb/Activation": 6,
+          "Mana Orb/Mana": 7,
+          "Poison Frog/Health": 4,
+          "Crown/Blind": 1,
+          "Crown/Health": 5,
+          "Crown/Activation": 6,
+          "King Goobert/Health": 6,
+          "King Goobert/Activation": 6,
+          "Crow/Lucky": 10,
+          "Crow/Activation": 5,
+          "Poison Frog/Poison": 15,
+          "Poison Frog/Mana": 10,
+          "Poison Frog/Activation": 10,
+          "Storage Coffin/Poison": 4,
+          "War Scythe/Poison": 26,
+          "Fanfare/Mana": 7,
+          "War Scythe/CriticalDamage": 9,
+          "Poison Goobert/Health": 4,
+          "Poison Goobert/Poison": 5,
+          "Poison Goobert/Activation": 4,
+          "Chipped Amethyst/Poison": 2,
+          "Chipped Amethyst/Activation": 2,
+          "Flawless Sapphire/Cold": 1,
+          "Flawless Sapphire/Activation": 1,
+          "Blueberries/Mana": 3,
+          "Blueberries/Activation": 4,
+          "King Goobert/InvulnerableStart": 3,
+          "King Goobert/Mana": 3,
+          "Fanfare/Empower": 3,
+          "Toad/Lucky": 4,
+          "Toad/Mana": 4,
+          "Toad/Activation": 2,
+          "Corrupted Crystal/Activation": 4,
+          "King Goobert/InvulnerableEnd": 3,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Blueberries/Lucky": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Snake/Lucky": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Djinn Lamp/Mana": 0.8833333333333344,
+          "Djinn Lamp/Activation": 0.8833333333333344,
+          "War Scythe/DealDamage": 0.9000000000000011,
+          "War Scythe/Activation": 0.9000000000000011,
+          "Djinn Lamp/Spikes": 1.2166666666666672,
+          "Fanfare/DrainStamina": 1.35,
+          "Fanfare/Activation": 1.35,
+          "Snake/Poison": 1.6666666666666656,
+          "Paradise Birb/Activation": 1.6999999999999988,
+          "Mana Orb/Mana": 1.6999999999999988,
+          "Poison Frog/Health": 1.7499999999999987,
+          "Crown/Blind": 1.9999999999999978,
+          "Crown/Health": 1.9999999999999978,
+          "Crown/Activation": 1.9999999999999978,
+          "King Goobert/Health": 2.366666666666663,
+          "King Goobert/Activation": 2.366666666666663,
+          "Crow/Lucky": 2.3999999999999964,
+          "Crow/Activation": 2.3999999999999964,
+          "Poison Frog/Poison": 2.4333333333333296,
+          "Poison Frog/Mana": 2.4333333333333296,
+          "Poison Frog/Activation": 2.4333333333333296,
+          "Storage Coffin/Poison": 2.4333333333333296,
+          "War Scythe/Poison": 2.6999999999999953,
+          "Fanfare/Mana": 2.7833333333333283,
+          "War Scythe/CriticalDamage": 3.5499999999999923,
+          "Poison Goobert/Health": 3.5499999999999923,
+          "Poison Goobert/Poison": 3.5499999999999923,
+          "Poison Goobert/Activation": 3.5499999999999923,
+          "Chipped Amethyst/Poison": 3.7166666666666583,
+          "Chipped Amethyst/Activation": 3.7166666666666583,
+          "Flawless Sapphire/Cold": 3.983333333333324,
+          "Flawless Sapphire/Activation": 3.983333333333324,
+          "Blueberries/Mana": 4.133333333333324,
+          "Blueberries/Activation": 4.133333333333324,
+          "King Goobert/InvulnerableStart": 4.133333333333324,
+          "King Goobert/Mana": 4.133333333333324,
+          "Fanfare/Empower": 4.149999999999991,
+          "Toad/Lucky": 4.4499999999999895,
+          "Toad/Mana": 4.4499999999999895,
+          "Toad/Activation": 4.4499999999999895,
+          "Corrupted Crystal/Activation": 4.599999999999989,
+          "King Goobert/InvulnerableEnd": 5.649999999999985,
+          "Crown/InvulnerableStart": 5.649999999999985,
+          "Crown/Mana": 5.649999999999985,
+          "Crown/InvulnerableEnd": 7.666666666666645,
+          "Blueberries/Lucky": 8.399999999999997,
+          "Wolf Badge/BattleRageStart": 9.700000000000061,
+          "Wolf Badge/Activation": 9.700000000000061
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 11.566666666666821,
+        "counts": {
+          "Snake/Lucky": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 10,
+          "Smithing For Dummies/Activation": 1,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Leather Helm/Activation": 1,
+          "Protective Purse/Block": 1,
+          "War Scythe/DealDamage": 5,
+          "War Scythe/Activation": 17,
+          "Djinn Lamp/Mana": 6,
+          "Djinn Lamp/Activation": 28,
+          "Djinn Lamp/Spikes": 22,
+          "Fanfare/DrainStamina": 3,
+          "Fanfare/Activation": 9,
+          "Storage Coffin/Poison": 5,
+          "Snake/Poison": 11,
+          "Paradise Birb/Activation": 7,
+          "Mana Orb/Mana": 9,
+          "Poison Frog/Health": 4,
+          "Crown/Blind": 6,
+          "Crown/Health": 6,
+          "Crown/Activation": 7,
+          "King Goobert/Health": 7,
+          "King Goobert/Activation": 7,
+          "Poison Frog/Poison": 21,
+          "Poison Frog/Mana": 13,
+          "Poison Frog/Activation": 13,
+          "Crow/Activation": 6,
+          "War Scythe/Poison": 10,
+          "Fanfare/Empower": 3,
+          "War Scythe/MissedAttack": 10,
+          "Poison Goobert/Health": 5,
+          "Poison Goobert/Poison": 9,
+          "Poison Goobert/Activation": 5,
+          "Chipped Amethyst/Blind": 3,
+          "Chipped Amethyst/Activation": 3,
+          "Blueberries/Mana": 4,
+          "Blueberries/Activation": 6,
+          "Flawless Sapphire/Cold": 1,
+          "Flawless Sapphire/Activation": 1,
+          "King Goobert/InvulnerableStart": 3,
+          "King Goobert/Mana": 3,
+          "Toad/Lucky": 5,
+          "Toad/Mana": 5,
+          "Toad/Activation": 3,
+          "Corrupted Crystal/Activation": 4,
+          "War Scythe/CriticalDamage": 2,
+          "Crow/Lucky": 10,
+          "King Goobert/InvulnerableEnd": 3,
+          "Fanfare/Mana": 8,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Blueberries/Lucky": 2,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1
+        },
+        "first_s": {
+          "Snake/Lucky": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "War Scythe/DealDamage": 0.8166666666666675,
+          "War Scythe/Activation": 0.8166666666666675,
+          "Djinn Lamp/Mana": 0.8666666666666677,
+          "Djinn Lamp/Activation": 0.8666666666666677,
+          "Djinn Lamp/Spikes": 1.016666666666668,
+          "Fanfare/DrainStamina": 1.2833333333333337,
+          "Fanfare/Activation": 1.2833333333333337,
+          "Storage Coffin/Poison": 1.2833333333333337,
+          "Snake/Poison": 1.4499999999999997,
+          "Paradise Birb/Activation": 1.5166666666666662,
+          "Mana Orb/Mana": 1.5166666666666662,
+          "Poison Frog/Health": 1.6999999999999988,
+          "Crown/Blind": 1.7499999999999987,
+          "Crown/Health": 1.7499999999999987,
+          "Crown/Activation": 1.7499999999999987,
+          "King Goobert/Health": 2.066666666666664,
+          "King Goobert/Activation": 2.066666666666664,
+          "Poison Frog/Poison": 2.083333333333331,
+          "Poison Frog/Mana": 2.083333333333331,
+          "Poison Frog/Activation": 2.083333333333331,
+          "Crow/Activation": 2.116666666666664,
+          "War Scythe/Poison": 2.3833333333333298,
+          "Fanfare/Empower": 2.5666666666666624,
+          "War Scythe/MissedAttack": 3.1166666666666605,
+          "Poison Goobert/Health": 3.1166666666666605,
+          "Poison Goobert/Poison": 3.1166666666666605,
+          "Poison Goobert/Activation": 3.1166666666666605,
+          "Chipped Amethyst/Blind": 3.1999999999999935,
+          "Chipped Amethyst/Activation": 3.1999999999999935,
+          "Blueberries/Mana": 3.3166666666666598,
+          "Blueberries/Activation": 3.3166666666666598,
+          "Flawless Sapphire/Cold": 3.3333333333333264,
+          "Flawless Sapphire/Activation": 3.3333333333333264,
+          "King Goobert/InvulnerableStart": 3.349999999999993,
+          "King Goobert/Mana": 3.349999999999993,
+          "Toad/Lucky": 3.7166666666666583,
+          "Toad/Mana": 3.7166666666666583,
+          "Toad/Activation": 3.7166666666666583,
+          "Corrupted Crystal/Activation": 3.816666666666658,
+          "War Scythe/CriticalDamage": 3.8333333333333246,
+          "Crow/Lucky": 4.016666666666658,
+          "King Goobert/InvulnerableEnd": 4.866666666666655,
+          "Fanfare/Mana": 5.016666666666654,
+          "Crown/InvulnerableStart": 5.016666666666654,
+          "Crown/Mana": 5.016666666666654,
+          "Crown/InvulnerableEnd": 7.033333333333314,
+          "Blueberries/Lucky": 9.283333333333374,
+          "Wolf Badge/BattleRageStart": 10.583333333333439,
+          "Wolf Badge/Activation": 10.583333333333439
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 11.100000000000131,
+        "counts": {
+          "Snake/Lucky": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 9,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Leather Helm/Activation": 1,
+          "Smithing For Dummies/Activation": 1,
+          "Protective Purse/Block": 1,
+          "Djinn Lamp/Mana": 9,
+          "Djinn Lamp/Activation": 27,
+          "War Scythe/DealDamage": 9,
+          "War Scythe/Activation": 16,
+          "Djinn Lamp/Spikes": 17,
+          "Fanfare/Mana": 5,
+          "Poison Frog/Health": 5,
+          "Fanfare/Activation": 9,
+          "Storage Coffin/Poison": 6,
+          "Snake/Poison": 8,
+          "Paradise Birb/Activation": 7,
+          "Mana Orb/Mana": 9,
+          "War Scythe/Poison": 29,
+          "Crown/Health": 6,
+          "Crown/Activation": 7,
+          "Crow/Lucky": 12,
+          "Crow/Activation": 6,
+          "Poison Frog/Poison": 12,
+          "Poison Frog/Mana": 12,
+          "Poison Frog/Activation": 12,
+          "King Goobert/Health": 7,
+          "King Goobert/InvulnerableStart": 3,
+          "King Goobert/Mana": 3,
+          "King Goobert/Activation": 7,
+          "Fanfare/Empower": 4,
+          "Flawless Sapphire/Cold": 1,
+          "Flawless Sapphire/Activation": 1,
+          "Chipped Amethyst/Activation": 3,
+          "Poison Goobert/Health": 5,
+          "Poison Goobert/Poison": 5,
+          "Poison Goobert/Activation": 5,
+          "Blueberries/Mana": 4,
+          "Blueberries/Activation": 6,
+          "King Goobert/InvulnerableEnd": 3,
+          "Fanfare/DrainStamina": 2,
+          "Toad/Lucky": 5,
+          "Toad/Mana": 5,
+          "Toad/Activation": 3,
+          "Corrupted Crystal/Activation": 4,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "War Scythe/CriticalDamage": 8,
+          "Crown/InvulnerableEnd": 1,
+          "Blueberries/Lucky": 2,
+          "Djinn Lamp/Lucky": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1
+        },
+        "first_s": {
+          "Snake/Lucky": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Djinn Lamp/Mana": 0.850000000000001,
+          "Djinn Lamp/Activation": 0.850000000000001,
+          "War Scythe/DealDamage": 0.850000000000001,
+          "War Scythe/Activation": 0.850000000000001,
+          "Djinn Lamp/Spikes": 1.0666666666666678,
+          "Fanfare/Mana": 1.2333333333333338,
+          "Poison Frog/Health": 1.2333333333333338,
+          "Fanfare/Activation": 1.2333333333333338,
+          "Storage Coffin/Poison": 1.2333333333333338,
+          "Snake/Poison": 1.4333333333333331,
+          "Paradise Birb/Activation": 1.4666666666666663,
+          "Mana Orb/Mana": 1.4666666666666663,
+          "War Scythe/Poison": 1.6333333333333324,
+          "Crown/Health": 1.649999999999999,
+          "Crown/Activation": 1.649999999999999,
+          "Crow/Lucky": 1.9833333333333312,
+          "Crow/Activation": 1.9833333333333312,
+          "Poison Frog/Poison": 2.033333333333331,
+          "Poison Frog/Mana": 2.033333333333331,
+          "Poison Frog/Activation": 2.033333333333331,
+          "King Goobert/Health": 2.116666666666664,
+          "King Goobert/InvulnerableStart": 2.116666666666664,
+          "King Goobert/Mana": 2.116666666666664,
+          "King Goobert/Activation": 2.116666666666664,
+          "Fanfare/Empower": 2.466666666666663,
+          "Flawless Sapphire/Cold": 3.099999999999994,
+          "Flawless Sapphire/Activation": 3.099999999999994,
+          "Chipped Amethyst/Activation": 3.133333333333327,
+          "Poison Goobert/Health": 3.183333333333327,
+          "Poison Goobert/Poison": 3.183333333333327,
+          "Poison Goobert/Activation": 3.183333333333327,
+          "Blueberries/Mana": 3.4166666666666594,
+          "Blueberries/Activation": 3.4166666666666594,
+          "King Goobert/InvulnerableEnd": 3.6333333333333253,
+          "Fanfare/DrainStamina": 3.6666666666666585,
+          "Toad/Lucky": 3.766666666666658,
+          "Toad/Mana": 3.766666666666658,
+          "Toad/Activation": 3.766666666666658,
+          "Corrupted Crystal/Activation": 3.8333333333333246,
+          "Crown/InvulnerableStart": 3.849999999999991,
+          "Crown/Mana": 3.849999999999991,
+          "War Scythe/CriticalDamage": 3.9166666666666576,
+          "Crown/InvulnerableEnd": 5.866666666666651,
+          "Blueberries/Lucky": 9.416666666666714,
+          "Djinn Lamp/Lucky": 10.433333333333431,
+          "Wolf Badge/BattleRageStart": 10.600000000000106,
+          "Wolf Badge/Activation": 10.600000000000106
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "reference_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 8.816666666666684,
+        "counts": {
+          "Snake/Lucky": 1,
+          "Toad/Health": 1,
+          "Poison Frog/Health": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 7,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Protective Purse/Block": 1,
+          "Leather Helm/Activation": 1,
+          "Smithing For Dummies/Activation": 1,
+          "War Scythe/DealDamage": 7,
+          "War Scythe/Activation": 14,
+          "Djinn Lamp/Mana": 5,
+          "Djinn Lamp/Activation": 18,
+          "Mana Orb/Mana": 12,
+          "Djinn Lamp/Spikes": 14,
+          "Paradise Birb/Activation": 5,
+          "Snake/Poison": 7,
+          "Fanfare/Empower": 2,
+          "Fanfare/Activation": 4,
+          "Crown/Blind": 1,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Crow/Lucky": 6,
+          "Crow/Activation": 3,
+          "Poison Frog/Poison": 8,
+          "Poison Frog/Mana": 8,
+          "Poison Frog/Activation": 8,
+          "War Scythe/Poison": 23,
+          "Poison Goobert/Health": 4,
+          "Poison Goobert/Poison": 5,
+          "Poison Goobert/Activation": 4,
+          "Storage Coffin/Poison": 3,
+          "Fanfare/DrainStamina": 1,
+          "Chipped Amethyst/Poison": 1,
+          "Chipped Amethyst/Activation": 2,
+          "King Goobert/Health": 3,
+          "King Goobert/InvulnerableStart": 1,
+          "King Goobert/Mana": 1,
+          "King Goobert/Activation": 3,
+          "Blueberries/Mana": 4,
+          "Blueberries/Activation": 4,
+          "Toad/Lucky": 2,
+          "Toad/Mana": 2,
+          "Toad/Activation": 2,
+          "War Scythe/CriticalDamage": 8,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Lucky": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Fanfare/Mana": 2,
+          "King Goobert/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Chipped Amethyst/Cold": 1,
+          "Crown/InvulnerableEnd": 1
+        },
+        "first_s": {
+          "Snake/Lucky": 0.0,
+          "Toad/Health": 0.0,
+          "Poison Frog/Health": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "War Scythe/DealDamage": 0.6833333333333338,
+          "War Scythe/Activation": 0.6833333333333338,
+          "Djinn Lamp/Mana": 0.8833333333333344,
+          "Djinn Lamp/Activation": 0.8833333333333344,
+          "Mana Orb/Mana": 0.8833333333333344,
+          "Djinn Lamp/Spikes": 0.9500000000000013,
+          "Paradise Birb/Activation": 1.5999999999999992,
+          "Snake/Poison": 1.6833333333333322,
+          "Fanfare/Empower": 1.7833333333333319,
+          "Fanfare/Activation": 1.7833333333333319,
+          "Crown/Blind": 1.9666666666666646,
+          "Crown/Health": 1.9666666666666646,
+          "Crown/Activation": 1.9666666666666646,
+          "Crow/Lucky": 2.3166666666666633,
+          "Crow/Activation": 2.3166666666666633,
+          "Poison Frog/Poison": 2.3499999999999965,
+          "Poison Frog/Mana": 2.3499999999999965,
+          "Poison Frog/Activation": 2.3499999999999965,
+          "War Scythe/Poison": 2.6166666666666623,
+          "Poison Goobert/Health": 2.6166666666666623,
+          "Poison Goobert/Poison": 2.6166666666666623,
+          "Poison Goobert/Activation": 2.6166666666666623,
+          "Storage Coffin/Poison": 2.6166666666666623,
+          "Fanfare/DrainStamina": 3.599999999999992,
+          "Chipped Amethyst/Poison": 3.7166666666666583,
+          "Chipped Amethyst/Activation": 3.7166666666666583,
+          "King Goobert/Health": 3.949999999999991,
+          "King Goobert/InvulnerableStart": 3.949999999999991,
+          "King Goobert/Mana": 3.949999999999991,
+          "King Goobert/Activation": 3.949999999999991,
+          "Blueberries/Mana": 4.099999999999991,
+          "Blueberries/Activation": 4.099999999999991,
+          "Toad/Lucky": 4.216666666666657,
+          "Toad/Mana": 4.216666666666657,
+          "Toad/Activation": 4.216666666666657,
+          "War Scythe/CriticalDamage": 4.416666666666656,
+          "Djinn Lamp/Block": 4.883333333333321,
+          "Djinn Lamp/Lucky": 4.883333333333321,
+          "Djinn Lamp/LoseHealth": 4.883333333333321,
+          "Djinn Lamp/DamageBuff": 4.883333333333321,
+          "Fanfare/Mana": 5.3833333333333195,
+          "King Goobert/InvulnerableEnd": 5.466666666666653,
+          "Crown/InvulnerableStart": 6.433333333333316,
+          "Crown/Mana": 6.433333333333316,
+          "Chipped Amethyst/Cold": 7.416666666666646,
+          "Crown/InvulnerableEnd": 8.45
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.666666666666876,
+        "counts": {
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Smithing For Dummies/Activation": 1,
+          "Snake/Lucky": 1,
+          "Poison Frog/Health": 2,
+          "Toad/Health": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 12,
+          "Leather Helm/Activation": 1,
+          "Protective Purse/Block": 1,
+          "War Scythe/DealDamage": 7,
+          "War Scythe/Activation": 23,
+          "Mana Orb/Mana": 20,
+          "Djinn Lamp/Spikes": 27,
+          "Djinn Lamp/Activation": 30,
+          "Djinn Lamp/Mana": 4,
+          "Snake/Poison": 13,
+          "Paradise Birb/Activation": 8,
+          "Fanfare/Empower": 3,
+          "Fanfare/Activation": 8,
+          "Crown/Blind": 7,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Poison Frog/Poison": 18,
+          "Poison Frog/Mana": 17,
+          "Poison Frog/Activation": 16,
+          "Crow/Activation": 6,
+          "War Scythe/Poison": 9,
+          "Poison Goobert/Health": 7,
+          "Poison Goobert/Poison": 9,
+          "Poison Goobert/Activation": 7,
+          "Storage Coffin/Poison": 6,
+          "Fanfare/DrainStamina": 3,
+          "Blueberries/Mana": 4,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Blueberries/Activation": 8,
+          "King Goobert/Health": 6,
+          "King Goobert/Activation": 6,
+          "Chipped Amethyst/Cold": 1,
+          "Chipped Amethyst/Activation": 4,
+          "Toad/Lucky": 5,
+          "Toad/Mana": 5,
+          "Toad/Activation": 4,
+          "War Scythe/CriticalDamage": 2,
+          "Crow/Lucky": 10,
+          "Fanfare/Mana": 6,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Lucky": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Crown/InvulnerableEnd": 1,
+          "War Scythe/MissedAttack": 14,
+          "Chipped Amethyst/Blind": 3,
+          "King Goobert/InvulnerableStart": 3,
+          "King Goobert/Mana": 3,
+          "King Goobert/InvulnerableEnd": 3,
+          "Blueberries/Lucky": 4,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "War Scythe/OutofStamina": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Snake/Lucky": 0.0,
+          "Poison Frog/Health": 0.0,
+          "Toad/Health": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "War Scythe/DealDamage": 0.6333333333333336,
+          "War Scythe/Activation": 0.6333333333333336,
+          "Mana Orb/Mana": 0.6333333333333336,
+          "Djinn Lamp/Spikes": 0.850000000000001,
+          "Djinn Lamp/Activation": 0.850000000000001,
+          "Djinn Lamp/Mana": 0.8833333333333344,
+          "Snake/Poison": 1.4999999999999996,
+          "Paradise Birb/Activation": 1.5333333333333328,
+          "Fanfare/Empower": 1.5999999999999992,
+          "Fanfare/Activation": 1.5999999999999992,
+          "Crown/Blind": 1.649999999999999,
+          "Crown/Health": 1.649999999999999,
+          "Crown/Activation": 1.649999999999999,
+          "Poison Frog/Poison": 1.9833333333333312,
+          "Poison Frog/Mana": 1.9833333333333312,
+          "Poison Frog/Activation": 1.9833333333333312,
+          "Crow/Activation": 2.116666666666664,
+          "War Scythe/Poison": 2.416666666666663,
+          "Poison Goobert/Health": 2.416666666666663,
+          "Poison Goobert/Poison": 2.416666666666663,
+          "Poison Goobert/Activation": 2.416666666666663,
+          "Storage Coffin/Poison": 2.416666666666663,
+          "Fanfare/DrainStamina": 3.21666666666666,
+          "Blueberries/Mana": 3.2833333333333266,
+          "Crown/InvulnerableStart": 3.2833333333333266,
+          "Crown/Mana": 3.2833333333333266,
+          "Blueberries/Activation": 3.2833333333333266,
+          "King Goobert/Health": 3.2833333333333266,
+          "King Goobert/Activation": 3.2833333333333266,
+          "Chipped Amethyst/Cold": 3.3166666666666598,
+          "Chipped Amethyst/Activation": 3.3166666666666598,
+          "Toad/Lucky": 3.6666666666666585,
+          "Toad/Mana": 3.6666666666666585,
+          "Toad/Activation": 3.6666666666666585,
+          "War Scythe/CriticalDamage": 4.116666666666657,
+          "Crow/Lucky": 4.133333333333324,
+          "Fanfare/Mana": 4.766666666666655,
+          "Djinn Lamp/Block": 4.999999999999988,
+          "Djinn Lamp/Lucky": 4.999999999999988,
+          "Djinn Lamp/LoseHealth": 4.999999999999988,
+          "Djinn Lamp/DamageBuff": 4.999999999999988,
+          "Crown/InvulnerableEnd": 5.2999999999999865,
+          "War Scythe/MissedAttack": 5.733333333333318,
+          "Chipped Amethyst/Blind": 6.366666666666649,
+          "King Goobert/InvulnerableStart": 6.883333333333314,
+          "King Goobert/Mana": 6.883333333333314,
+          "King Goobert/InvulnerableEnd": 8.399999999999997,
+          "Blueberries/Lucky": 8.866666666666687,
+          "Wolf Badge/BattleRageStart": 10.866666666666786,
+          "Wolf Badge/Activation": 10.866666666666786,
+          "War Scythe/OutofStamina": 11.950000000000173
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 7.433333333333312,
+        "counts": {
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Leather Helm/Activation": 1,
+          "Smithing For Dummies/Activation": 1,
+          "Snake/Lucky": 1,
+          "Toad/Health": 1,
+          "Poison Frog/Health": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 7,
+          "Protective Purse/Block": 1,
+          "War Scythe/DealDamage": 8,
+          "War Scythe/Activation": 13,
+          "Mana Orb/Mana": 11,
+          "Djinn Lamp/Spikes": 16,
+          "Djinn Lamp/Activation": 17,
+          "Paradise Birb/Activation": 5,
+          "Snake/Poison": 6,
+          "Fanfare/Empower": 2,
+          "Fanfare/Activation": 4,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Djinn Lamp/Mana": 2,
+          "Poison Frog/Poison": 10,
+          "Poison Frog/Mana": 10,
+          "Poison Frog/Activation": 8,
+          "War Scythe/Poison": 21,
+          "Crow/Lucky": 6,
+          "Crow/Activation": 3,
+          "War Scythe/CriticalDamage": 5,
+          "Poison Goobert/Health": 4,
+          "Poison Goobert/Poison": 4,
+          "Poison Goobert/Activation": 4,
+          "Chipped Amethyst/Activation": 2,
+          "Fanfare/DrainStamina": 1,
+          "Blueberries/Mana": 4,
+          "Blueberries/Activation": 4,
+          "King Goobert/Health": 3,
+          "King Goobert/InvulnerableStart": 1,
+          "King Goobert/Mana": 1,
+          "King Goobert/Activation": 3,
+          "Toad/Lucky": 2,
+          "Toad/Mana": 2,
+          "Toad/Activation": 2,
+          "Storage Coffin/Poison": 3,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Lucky": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Fanfare/Mana": 3,
+          "King Goobert/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Snake/Lucky": 0.0,
+          "Toad/Health": 0.0,
+          "Poison Frog/Health": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "War Scythe/DealDamage": 0.6333333333333336,
+          "War Scythe/Activation": 0.6333333333333336,
+          "Mana Orb/Mana": 0.6333333333333336,
+          "Djinn Lamp/Spikes": 0.8000000000000008,
+          "Djinn Lamp/Activation": 0.8000000000000008,
+          "Paradise Birb/Activation": 1.4499999999999997,
+          "Snake/Poison": 1.4666666666666663,
+          "Fanfare/Empower": 1.6333333333333324,
+          "Fanfare/Activation": 1.6333333333333324,
+          "Crown/Health": 1.6999999999999988,
+          "Crown/Activation": 1.6999999999999988,
+          "Djinn Lamp/Mana": 1.7166666666666655,
+          "Poison Frog/Poison": 1.816666666666665,
+          "Poison Frog/Mana": 1.816666666666665,
+          "Poison Frog/Activation": 1.816666666666665,
+          "War Scythe/Poison": 1.816666666666665,
+          "Crow/Lucky": 2.1499999999999972,
+          "Crow/Activation": 2.1499999999999972,
+          "War Scythe/CriticalDamage": 2.416666666666663,
+          "Poison Goobert/Health": 2.416666666666663,
+          "Poison Goobert/Poison": 2.416666666666663,
+          "Poison Goobert/Activation": 2.416666666666663,
+          "Chipped Amethyst/Activation": 3.016666666666661,
+          "Fanfare/DrainStamina": 3.2333333333333267,
+          "Blueberries/Mana": 3.383333333333326,
+          "Blueberries/Activation": 3.383333333333326,
+          "King Goobert/Health": 3.399999999999993,
+          "King Goobert/InvulnerableStart": 3.399999999999993,
+          "King Goobert/Mana": 3.399999999999993,
+          "King Goobert/Activation": 3.399999999999993,
+          "Toad/Lucky": 3.5499999999999923,
+          "Toad/Mana": 3.5499999999999923,
+          "Toad/Activation": 3.5499999999999923,
+          "Storage Coffin/Poison": 3.5499999999999923,
+          "Djinn Lamp/Block": 4.149999999999991,
+          "Djinn Lamp/Lucky": 4.149999999999991,
+          "Djinn Lamp/LoseHealth": 4.149999999999991,
+          "Djinn Lamp/DamageBuff": 4.149999999999991,
+          "Fanfare/Mana": 4.799999999999988,
+          "King Goobert/InvulnerableEnd": 4.9166666666666545,
+          "Crown/InvulnerableStart": 5.099999999999987,
+          "Crown/Mana": 5.099999999999987,
+          "Crown/InvulnerableEnd": 7.116666666666647,
+          "Wolf Badge/BattleRageStart": 7.416666666666646,
+          "Wolf Badge/Activation": 7.416666666666646
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 8.816666666666684,
+        "counts": {
+          "Snake/Lucky": 1,
+          "Toad/Health": 1,
+          "Poison Frog/Health": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 7,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Protective Purse/Block": 1,
+          "Leather Helm/Activation": 1,
+          "Smithing For Dummies/Activation": 1,
+          "War Scythe/DealDamage": 7,
+          "War Scythe/Activation": 14,
+          "Djinn Lamp/Mana": 5,
+          "Djinn Lamp/Activation": 18,
+          "Mana Orb/Mana": 12,
+          "Djinn Lamp/Spikes": 14,
+          "Paradise Birb/Activation": 5,
+          "Snake/Poison": 7,
+          "Fanfare/Empower": 2,
+          "Fanfare/Activation": 4,
+          "Crown/Blind": 1,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Crow/Lucky": 6,
+          "Crow/Activation": 3,
+          "Poison Frog/Poison": 8,
+          "Poison Frog/Mana": 8,
+          "Poison Frog/Activation": 8,
+          "War Scythe/Poison": 23,
+          "Poison Goobert/Health": 4,
+          "Poison Goobert/Poison": 5,
+          "Poison Goobert/Activation": 4,
+          "Storage Coffin/Poison": 3,
+          "Fanfare/DrainStamina": 1,
+          "Chipped Amethyst/Poison": 1,
+          "Chipped Amethyst/Activation": 2,
+          "King Goobert/Health": 3,
+          "King Goobert/InvulnerableStart": 1,
+          "King Goobert/Mana": 1,
+          "King Goobert/Activation": 3,
+          "Blueberries/Mana": 4,
+          "Blueberries/Activation": 4,
+          "Toad/Lucky": 2,
+          "Toad/Mana": 2,
+          "Toad/Activation": 2,
+          "War Scythe/CriticalDamage": 8,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Lucky": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Fanfare/Mana": 2,
+          "King Goobert/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Chipped Amethyst/Cold": 1,
+          "Crown/InvulnerableEnd": 1
+        },
+        "first_s": {
+          "Snake/Lucky": 0.0,
+          "Toad/Health": 0.0,
+          "Poison Frog/Health": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "War Scythe/DealDamage": 0.6833333333333338,
+          "War Scythe/Activation": 0.6833333333333338,
+          "Djinn Lamp/Mana": 0.8833333333333344,
+          "Djinn Lamp/Activation": 0.8833333333333344,
+          "Mana Orb/Mana": 0.8833333333333344,
+          "Djinn Lamp/Spikes": 0.9500000000000013,
+          "Paradise Birb/Activation": 1.5999999999999992,
+          "Snake/Poison": 1.6833333333333322,
+          "Fanfare/Empower": 1.7833333333333319,
+          "Fanfare/Activation": 1.7833333333333319,
+          "Crown/Blind": 1.9666666666666646,
+          "Crown/Health": 1.9666666666666646,
+          "Crown/Activation": 1.9666666666666646,
+          "Crow/Lucky": 2.3166666666666633,
+          "Crow/Activation": 2.3166666666666633,
+          "Poison Frog/Poison": 2.3499999999999965,
+          "Poison Frog/Mana": 2.3499999999999965,
+          "Poison Frog/Activation": 2.3499999999999965,
+          "War Scythe/Poison": 2.6166666666666623,
+          "Poison Goobert/Health": 2.6166666666666623,
+          "Poison Goobert/Poison": 2.6166666666666623,
+          "Poison Goobert/Activation": 2.6166666666666623,
+          "Storage Coffin/Poison": 2.6166666666666623,
+          "Fanfare/DrainStamina": 3.599999999999992,
+          "Chipped Amethyst/Poison": 3.7166666666666583,
+          "Chipped Amethyst/Activation": 3.7166666666666583,
+          "King Goobert/Health": 3.949999999999991,
+          "King Goobert/InvulnerableStart": 3.949999999999991,
+          "King Goobert/Mana": 3.949999999999991,
+          "King Goobert/Activation": 3.949999999999991,
+          "Blueberries/Mana": 4.099999999999991,
+          "Blueberries/Activation": 4.099999999999991,
+          "Toad/Lucky": 4.216666666666657,
+          "Toad/Mana": 4.216666666666657,
+          "Toad/Activation": 4.216666666666657,
+          "War Scythe/CriticalDamage": 4.416666666666656,
+          "Djinn Lamp/Block": 4.883333333333321,
+          "Djinn Lamp/Lucky": 4.883333333333321,
+          "Djinn Lamp/LoseHealth": 4.883333333333321,
+          "Djinn Lamp/DamageBuff": 4.883333333333321,
+          "Fanfare/Mana": 5.3833333333333195,
+          "King Goobert/InvulnerableEnd": 5.466666666666653,
+          "Crown/InvulnerableStart": 6.433333333333316,
+          "Crown/Mana": 6.433333333333316,
+          "Chipped Amethyst/Cold": 7.416666666666646,
+          "Crown/InvulnerableEnd": 8.45
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.666666666666876,
+        "counts": {
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Smithing For Dummies/Activation": 1,
+          "Snake/Lucky": 1,
+          "Poison Frog/Health": 2,
+          "Toad/Health": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 12,
+          "Leather Helm/Activation": 1,
+          "Protective Purse/Block": 1,
+          "War Scythe/DealDamage": 7,
+          "War Scythe/Activation": 23,
+          "Mana Orb/Mana": 20,
+          "Djinn Lamp/Spikes": 27,
+          "Djinn Lamp/Activation": 30,
+          "Djinn Lamp/Mana": 4,
+          "Snake/Poison": 13,
+          "Paradise Birb/Activation": 8,
+          "Fanfare/Empower": 3,
+          "Fanfare/Activation": 8,
+          "Crown/Blind": 7,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Poison Frog/Poison": 18,
+          "Poison Frog/Mana": 17,
+          "Poison Frog/Activation": 16,
+          "Crow/Activation": 6,
+          "War Scythe/Poison": 9,
+          "Poison Goobert/Health": 7,
+          "Poison Goobert/Poison": 9,
+          "Poison Goobert/Activation": 7,
+          "Storage Coffin/Poison": 6,
+          "Fanfare/DrainStamina": 3,
+          "Blueberries/Mana": 4,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Blueberries/Activation": 8,
+          "King Goobert/Health": 6,
+          "King Goobert/Activation": 6,
+          "Chipped Amethyst/Cold": 1,
+          "Chipped Amethyst/Activation": 4,
+          "Toad/Lucky": 5,
+          "Toad/Mana": 5,
+          "Toad/Activation": 4,
+          "War Scythe/CriticalDamage": 2,
+          "Crow/Lucky": 10,
+          "Fanfare/Mana": 6,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Lucky": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Crown/InvulnerableEnd": 1,
+          "War Scythe/MissedAttack": 14,
+          "Chipped Amethyst/Blind": 3,
+          "King Goobert/InvulnerableStart": 3,
+          "King Goobert/Mana": 3,
+          "King Goobert/InvulnerableEnd": 3,
+          "Blueberries/Lucky": 4,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "War Scythe/OutofStamina": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Snake/Lucky": 0.0,
+          "Poison Frog/Health": 0.0,
+          "Toad/Health": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "War Scythe/DealDamage": 0.6333333333333336,
+          "War Scythe/Activation": 0.6333333333333336,
+          "Mana Orb/Mana": 0.6333333333333336,
+          "Djinn Lamp/Spikes": 0.850000000000001,
+          "Djinn Lamp/Activation": 0.850000000000001,
+          "Djinn Lamp/Mana": 0.8833333333333344,
+          "Snake/Poison": 1.4999999999999996,
+          "Paradise Birb/Activation": 1.5333333333333328,
+          "Fanfare/Empower": 1.5999999999999992,
+          "Fanfare/Activation": 1.5999999999999992,
+          "Crown/Blind": 1.649999999999999,
+          "Crown/Health": 1.649999999999999,
+          "Crown/Activation": 1.649999999999999,
+          "Poison Frog/Poison": 1.9833333333333312,
+          "Poison Frog/Mana": 1.9833333333333312,
+          "Poison Frog/Activation": 1.9833333333333312,
+          "Crow/Activation": 2.116666666666664,
+          "War Scythe/Poison": 2.416666666666663,
+          "Poison Goobert/Health": 2.416666666666663,
+          "Poison Goobert/Poison": 2.416666666666663,
+          "Poison Goobert/Activation": 2.416666666666663,
+          "Storage Coffin/Poison": 2.416666666666663,
+          "Fanfare/DrainStamina": 3.21666666666666,
+          "Blueberries/Mana": 3.2833333333333266,
+          "Crown/InvulnerableStart": 3.2833333333333266,
+          "Crown/Mana": 3.2833333333333266,
+          "Blueberries/Activation": 3.2833333333333266,
+          "King Goobert/Health": 3.2833333333333266,
+          "King Goobert/Activation": 3.2833333333333266,
+          "Chipped Amethyst/Cold": 3.3166666666666598,
+          "Chipped Amethyst/Activation": 3.3166666666666598,
+          "Toad/Lucky": 3.6666666666666585,
+          "Toad/Mana": 3.6666666666666585,
+          "Toad/Activation": 3.6666666666666585,
+          "War Scythe/CriticalDamage": 4.116666666666657,
+          "Crow/Lucky": 4.133333333333324,
+          "Fanfare/Mana": 4.766666666666655,
+          "Djinn Lamp/Block": 4.999999999999988,
+          "Djinn Lamp/Lucky": 4.999999999999988,
+          "Djinn Lamp/LoseHealth": 4.999999999999988,
+          "Djinn Lamp/DamageBuff": 4.999999999999988,
+          "Crown/InvulnerableEnd": 5.2999999999999865,
+          "War Scythe/MissedAttack": 5.733333333333318,
+          "Chipped Amethyst/Blind": 6.366666666666649,
+          "King Goobert/InvulnerableStart": 6.883333333333314,
+          "King Goobert/Mana": 6.883333333333314,
+          "King Goobert/InvulnerableEnd": 8.399999999999997,
+          "Blueberries/Lucky": 8.866666666666687,
+          "Wolf Badge/BattleRageStart": 10.866666666666786,
+          "Wolf Badge/Activation": 10.866666666666786,
+          "War Scythe/OutofStamina": 11.950000000000173
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 7.433333333333312,
+        "counts": {
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Leather Helm/Activation": 1,
+          "Smithing For Dummies/Activation": 1,
+          "Snake/Lucky": 1,
+          "Toad/Health": 1,
+          "Poison Frog/Health": 1,
+          "Snake/TemporaryMaxHealth": 1,
+          "Snake/Activation": 7,
+          "Protective Purse/Block": 1,
+          "War Scythe/DealDamage": 8,
+          "War Scythe/Activation": 13,
+          "Mana Orb/Mana": 11,
+          "Djinn Lamp/Spikes": 16,
+          "Djinn Lamp/Activation": 17,
+          "Paradise Birb/Activation": 5,
+          "Snake/Poison": 6,
+          "Fanfare/Empower": 2,
+          "Fanfare/Activation": 4,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Djinn Lamp/Mana": 2,
+          "Poison Frog/Poison": 10,
+          "Poison Frog/Mana": 10,
+          "Poison Frog/Activation": 8,
+          "War Scythe/Poison": 21,
+          "Crow/Lucky": 6,
+          "Crow/Activation": 3,
+          "War Scythe/CriticalDamage": 5,
+          "Poison Goobert/Health": 4,
+          "Poison Goobert/Poison": 4,
+          "Poison Goobert/Activation": 4,
+          "Chipped Amethyst/Activation": 2,
+          "Fanfare/DrainStamina": 1,
+          "Blueberries/Mana": 4,
+          "Blueberries/Activation": 4,
+          "King Goobert/Health": 3,
+          "King Goobert/InvulnerableStart": 1,
+          "King Goobert/Mana": 1,
+          "King Goobert/Activation": 3,
+          "Toad/Lucky": 2,
+          "Toad/Mana": 2,
+          "Toad/Activation": 2,
+          "Storage Coffin/Poison": 3,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Lucky": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Fanfare/Mana": 3,
+          "King Goobert/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Smithing For Dummies/Activation": 0.0,
+          "Snake/Lucky": 0.0,
+          "Toad/Health": 0.0,
+          "Poison Frog/Health": 0.0,
+          "Snake/TemporaryMaxHealth": 0.0,
+          "Snake/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "War Scythe/DealDamage": 0.6333333333333336,
+          "War Scythe/Activation": 0.6333333333333336,
+          "Mana Orb/Mana": 0.6333333333333336,
+          "Djinn Lamp/Spikes": 0.8000000000000008,
+          "Djinn Lamp/Activation": 0.8000000000000008,
+          "Paradise Birb/Activation": 1.4499999999999997,
+          "Snake/Poison": 1.4666666666666663,
+          "Fanfare/Empower": 1.6333333333333324,
+          "Fanfare/Activation": 1.6333333333333324,
+          "Crown/Health": 1.6999999999999988,
+          "Crown/Activation": 1.6999999999999988,
+          "Djinn Lamp/Mana": 1.7166666666666655,
+          "Poison Frog/Poison": 1.816666666666665,
+          "Poison Frog/Mana": 1.816666666666665,
+          "Poison Frog/Activation": 1.816666666666665,
+          "War Scythe/Poison": 1.816666666666665,
+          "Crow/Lucky": 2.1499999999999972,
+          "Crow/Activation": 2.1499999999999972,
+          "War Scythe/CriticalDamage": 2.416666666666663,
+          "Poison Goobert/Health": 2.416666666666663,
+          "Poison Goobert/Poison": 2.416666666666663,
+          "Poison Goobert/Activation": 2.416666666666663,
+          "Chipped Amethyst/Activation": 3.016666666666661,
+          "Fanfare/DrainStamina": 3.2333333333333267,
+          "Blueberries/Mana": 3.383333333333326,
+          "Blueberries/Activation": 3.383333333333326,
+          "King Goobert/Health": 3.399999999999993,
+          "King Goobert/InvulnerableStart": 3.399999999999993,
+          "King Goobert/Mana": 3.399999999999993,
+          "King Goobert/Activation": 3.399999999999993,
+          "Toad/Lucky": 3.5499999999999923,
+          "Toad/Mana": 3.5499999999999923,
+          "Toad/Activation": 3.5499999999999923,
+          "Storage Coffin/Poison": 3.5499999999999923,
+          "Djinn Lamp/Block": 4.149999999999991,
+          "Djinn Lamp/Lucky": 4.149999999999991,
+          "Djinn Lamp/LoseHealth": 4.149999999999991,
+          "Djinn Lamp/DamageBuff": 4.149999999999991,
+          "Fanfare/Mana": 4.799999999999988,
+          "King Goobert/InvulnerableEnd": 4.9166666666666545,
+          "Crown/InvulnerableStart": 5.099999999999987,
+          "Crown/Mana": 5.099999999999987,
+          "Crown/InvulnerableEnd": 7.116666666666647,
+          "Wolf Badge/BattleRageStart": 7.416666666666646,
+          "Wolf Badge/Activation": 7.416666666666646
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_kind": "human_reference",
+  "witness_shadow_live_dynamic": null,
+  "feasible_witness_verified": true,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:b1048d57-f900-4037-94e8-c0e2a942cbba",
+      "split": "train",
+      "name": "run_id:b1048d57-f900-4037-94e8-c0e2a942cbba:r18",
+      "character": "Reaper",
+      "round": 18,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 350,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "items": [
+        {
+          "id": "Storage Coffin",
+          "gems": [],
+          "at": [
+            1,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            3,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            1,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            0,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            1,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "War Scythe",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Snake",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 180
+        },
+        {
+          "id": "King Goobert",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Crow",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": [],
+          "at": [
+            3,
+            7
+          ],
+          "r": 180
+        },
+        {
+          "id": "Poison Frog",
+          "gems": [],
+          "at": [
+            2,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Poison Frog",
+          "gems": [],
+          "at": [
+            1,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Poison Goobert",
+          "gems": [],
+          "at": [
+            0,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Wolf Badge",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Toad",
+          "gems": [],
+          "at": [
+            6,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Crown",
+          "gems": [],
+          "at": [
+            6,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Blueberries",
+          "gems": [],
+          "at": [
+            6,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Blueberries",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            5,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawless Sapphire",
+          "gems": [],
+          "at": [
+            6,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Snowball",
+          "gems": [],
+          "at": [
+            6,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Snowball",
+          "gems": [],
+          "at": [
+            6,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Topaz",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            1,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Helm",
+          "gems": [],
+          "at": [
+            0,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanfare",
+          "gems": [],
+          "at": [
+            2,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Paradise Birb",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": [],
+          "at": [
+            3,
+            2
+          ],
+          "r": 180
+        },
+        {
+          "id": "Chipped Topaz",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Topaz",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": [],
+          "at": [
+            5,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "Buy the Holy Light",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 180
+        },
+        {
+          "id": "Smithing For Dummies",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [
+        {
+          "id": "Box of Riches",
+          "gems": []
+        }
+      ],
+      "group": "run:b1048d57-f900-4037-94e8-c0e2a942cbba",
+      "date": "2026-09-22",
+      "rating": 497.518312,
+      "prior_wins": 13,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.09090909090909091,
+    "mean_margin": -0.7523402140128558,
+    "eval_count": 44,
+    "surr_score": 1.1970590353012085,
+    "origin": "relocate_k",
+    "lns_rounds": 10,
+    "unique_seen": 530,
+    "total_sims": 892,
+    "elapsed_s": 27.97980762500083,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.09375
+  },
+  "reference_independent": {
+    "outcomes": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "win_rate": 0.6875
+  },
+  "representatives": [],
+  "panel_metadata": {
+    "available_groups": 148,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 25
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:4dd9bb00-2d08-4173-b4be-0508eb32b1a5:r18",
+      3315360988
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r18",
+      3315360989
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      3315360990
+    ],
+    [
+      "run_id:3b121bdc-cbe5-4ef8-b46f-51bbf5ce7538:r18",
+      3315360991
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r18",
+      3315360992
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      3315360993
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r18",
+      3315360994
+    ],
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r18",
+      3315360995
+    ],
+    [
+      "run_id:e05f455c-3a76-4a26-b57f-66bda00ea743:r18",
+      3315360996
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      3315360997
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r18",
+      3315360998
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      3315360999
+    ],
+    [
+      "run_id:a1c9e057-637e-4792-a4c1-6d5937f951a2:r18",
+      3315361000
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      3315361001
+    ],
+    [
+      "run_id:d7582418-02c1-4f00-9f49-d645c2bfe8dc:r18",
+      3315361002
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r18",
+      3315361003
+    ],
+    [
+      "run_id:761df6da-e7bf-48c3-81e5-def55a82d2aa:r18",
+      3315361004
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      3315361005
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r18",
+      3315361006
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r18",
+      3315361007
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      3315361008
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      3315361009
+    ],
+    [
+      "run_id:60c4b31d-6624-434a-919c-538087cf8332:r18",
+      3315361010
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r18",
+      3315361011
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      3315361012
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r18",
+      3315361013
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      3315361014
+    ],
+    [
+      "run_id:3b121bdc-cbe5-4ef8-b46f-51bbf5ce7538:r18",
+      3315361015
+    ],
+    [
+      "run_id:324835e4-6512-4e44-a9f5-153d4e1b258b:r18",
+      3315361016
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      3315361017
+    ],
+    [
+      "run_id:262e9440-3e53-4db5-a047-ec188f037bd6:r18",
+      3315361018
+    ],
+    [
+      "run_id:30e98257-7615-49a9-9b1d-73d0f669797c:r18",
+      3315361019
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      3315361020
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      3315361021
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      3315361022
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r18",
+      3315361023
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      3315361024
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      3315361025
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      3315361026
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r18",
+      3315361027
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      3315361028
+    ],
+    [
+      "run_id:b7fecd86-d5f7-4c68-acca-894ba1e74e94:r18",
+      3315361029
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r18",
+      3315361030
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r18",
+      3315361031
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      3315361032
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      3315361033
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      3315361034
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r18",
+      3315361035
+    ],
+    [
+      "run_id:a1c9e057-637e-4792-a4c1-6d5937f951a2:r18",
+      3315361036
+    ],
+    [
+      "run_id:341f9f09-8ec0-4203-a73c-cd2f42dc9d2a:r18",
+      3315361037
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r18",
+      3315361038
+    ],
+    [
+      "run_id:262e9440-3e53-4db5-a047-ec188f037bd6:r18",
+      3315361039
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r18",
+      3315361040
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      3315361041
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r18",
+      3315361042
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r18",
+      3315361043
+    ],
+    [
+      "run_id:18fc3664-fac3-45c9-ab79-cdd75ebfd7c4:r18",
+      3315361044
+    ],
+    [
+      "run_id:d7582418-02c1-4f00-9f49-d645c2bfe8dc:r18",
+      3315361045
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r18",
+      3315361046
+    ],
+    [
+      "run_id:5045ccd5-e94f-4459-952f-a9bf80d8cf42:r18",
+      3315361047
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      3315361048
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      3315361049
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      3315361050
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      3315361051
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      3315361052
+    ],
+    [
+      "run_id:e05f455c-3a76-4a26-b57f-66bda00ea743:r18",
+      3315361053
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      3315361054
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      3315361055
+    ],
+    [
+      "run_id:dd522184-225d-46d0-9194-782d7d9909d9:r18",
+      3315361056
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      3315361057
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      3315361058
+    ],
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r18",
+      3315361059
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r18",
+      3315361060
+    ],
+    [
+      "run_id:a671775a-98a3-4c0e-ab38-d26984b36159:r18",
+      3315361061
+    ],
+    [
+      "run_id:b7fecd86-d5f7-4c68-acca-894ba1e74e94:r18",
+      3315361062
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r18",
+      3315361063
+    ],
+    [
+      "run_id:76ba3300-3e24-4027-af88-697625a84111:r18",
+      3315361064
+    ],
+    [
+      "run_id:6ffa93dd-92eb-40f1-8ade-e63e0062e37f:r18",
+      3315361065
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r18",
+      3315361066
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      3315361067
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      3315361068
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      3315361069
+    ],
+    [
+      "run_id:d7582418-02c1-4f00-9f49-d645c2bfe8dc:r18",
+      3315361070
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      3315361071
+    ],
+    [
+      "run_id:4dede2f7-8c17-4b39-85b3-7653a3fa3f3e:r18",
+      3315361072
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      3315361073
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      3315361074
+    ],
+    [
+      "run_id:4f07f1fd-c48e-41c2-9f58-baa2b2ea3471:r18",
+      3315361075
+    ],
+    [
+      "run_id:4f07f1fd-c48e-41c2-9f58-baa2b2ea3471:r18",
+      3315361076
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r18",
+      3315361077
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      3315361078
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      3315361079
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r18",
+      3315361080
+    ],
+    [
+      "run_id:3b121bdc-cbe5-4ef8-b46f-51bbf5ce7538:r18",
+      3315361081
+    ],
+    [
+      "run_id:c2063e4a-7e4d-42c8-b376-3e4900e921a7:r18",
+      3315361082
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      3315361083
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r18",
+      3315361084
+    ],
+    [
+      "run_id:262e9440-3e53-4db5-a047-ec188f037bd6:r18",
+      3315361085
+    ],
+    [
+      "run_id:b7fecd86-d5f7-4c68-acca-894ba1e74e94:r18",
+      3315361086
+    ],
+    [
+      "run_id:ed10d08c-13f7-4abd-bede-41730255230d:r18",
+      3315361087
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r18",
+      3315361088
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      3315361089
+    ],
+    [
+      "run_id:61aeea7f-b73c-4433-a051-8cefb50127ce:r18",
+      3315361090
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r18",
+      3315361091
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r18",
+      3315361092
+    ],
+    [
+      "run_id:18fc3664-fac3-45c9-ab79-cdd75ebfd7c4:r18",
+      3315361093
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r18",
+      3315361094
+    ],
+    [
+      "run_id:4dd9bb00-2d08-4173-b4be-0508eb32b1a5:r18",
+      3315361095
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r18",
+      3315361096
+    ],
+    [
+      "run_id:a671775a-98a3-4c0e-ab38-d26984b36159:r18",
+      3315361097
+    ],
+    [
+      "run_id:0b5ff6d0-04d5-441b-b062-7dfb4910f302:r18",
+      3315361098
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r18",
+      3315361099
+    ],
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r18",
+      3315361100
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r18",
+      3315361101
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      3315361102
+    ],
+    [
+      "run_id:ed10d08c-13f7-4abd-bede-41730255230d:r18",
+      3315361103
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      3315361104
+    ],
+    [
+      "run_id:0a0d55af-881f-4603-8dbc-63af8285a31f:r18",
+      3315361105
+    ],
+    [
+      "run_id:f1acfeec-d883-4971-a4c9-62e4a03c7d9d:r18",
+      3315361106
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r18",
+      3315361107
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      3315361108
+    ],
+    [
+      "run_id:30e98257-7615-49a9-9b1d-73d0f669797c:r18",
+      3315361109
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r18",
+      3315361110
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r18",
+      3315361111
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r18",
+      3315361112
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      3315361113
+    ],
+    [
+      "run_id:30e98257-7615-49a9-9b1d-73d0f669797c:r18",
+      3315361114
+    ],
+    [
+      "run_id:5045ccd5-e94f-4459-952f-a9bf80d8cf42:r18",
+      3315361115
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:c237238a-4f11-47d6-b33d-aec40706d775:r18",
+      3435331478
+    ],
+    [
+      "run_id:6ec442c6-4b8c-4348-a5c6-6b8994623f06:r18",
+      4272009971
+    ],
+    [
+      "run_id:76f7aa9c-9702-44c4-aca0-5e64683b96a7:r18",
+      4243599004
+    ]
+  ],
+  "offline_elapsed_s": 6.9707570419996046,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

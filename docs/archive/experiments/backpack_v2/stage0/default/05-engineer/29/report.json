@@ -1,0 +1,2934 @@
+{
+  "case_id": "05-engineer",
+  "name": "工程师电路",
+  "seed": 29,
+  "conclusion": "no_complete_candidate_witness_unverified",
+  "generated": 380,
+  "generated_in_budget": 380,
+  "geometry_complete": 247,
+  "mechanism_complete": 0,
+  "invalid_complete": [],
+  "complete_status_counts": {},
+  "complete_ids": [],
+  "first_complete_s": null,
+  "returned_geometry": {
+    "passed": true,
+    "checks": [
+      {
+        "rule": {
+          "kind": "powered",
+          "src": "Charge Splitter",
+          "minimum": 1
+        },
+        "value": 4,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "powered",
+          "src": "Coil",
+          "minimum": 1
+        },
+        "value": 5,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Chrome Cube",
+          "dst": [
+            "Holy Spear"
+          ],
+          "minimum": 1
+        },
+        "value": 1,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Djinn Lamp",
+          "dst": [
+            "Holy Spear"
+          ],
+          "minimum": 1
+        },
+        "value": 1,
+        "passed": true
+      }
+    ],
+    "progress": 4
+  },
+  "returned_dynamic": {
+    "passed": false,
+    "passes": 0,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 12.96666666666689,
+        "counts": {
+          "Battery/Activation": 4,
+          "Charge Splitter/Activation": 6,
+          "Leather Helm/Activation": 2,
+          "Protective Purse/Block": 5,
+          "Holy Spear/Block": 2,
+          "Holy Spear/DealDamage": 16,
+          "Holy Spear/Activation": 16,
+          "Mana Orb/Mana": 29,
+          "Djinn Lamp/Spikes": 2,
+          "Djinn Lamp/Activation": 11,
+          "Mana Mastery/Mana": 11,
+          "Mana Mastery/Activation": 8,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Bismuth Cube/Lucky": 3,
+          "King Crown/Health": 6,
+          "King Crown/Activation": 7,
+          "Heart Container/Regeneration": 5,
+          "Heart Container/Activation": 5,
+          "Djinn Lamp/Lucky": 9,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 8,
+          "Mana Potion/TemporaryMaxHealth": 5,
+          "Mana Potion/Activation": 3,
+          "Bismuth Cube/Regeneration": 2,
+          "Bismuth Cube/Vampirism": 2,
+          "Health Potion/Health": 2,
+          "Corrupted Crystal/Activation": 3,
+          "Bismuth Cube/Spikes": 1,
+          "Coil/Heat": 2,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "Bismuth Cube/Empower": 1,
+          "Plastic Cube/Spikes": 2,
+          "Plastic Cube/Activation": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Bismuth Cube/Mana": 1,
+          "Health Potion/Activation": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Holy Spear/Block": 1.0500000000000012,
+          "Holy Spear/DealDamage": 1.0500000000000012,
+          "Holy Spear/Activation": 1.0500000000000012,
+          "Mana Orb/Mana": 1.0500000000000012,
+          "Djinn Lamp/Spikes": 1.1500000000000008,
+          "Djinn Lamp/Activation": 1.1500000000000008,
+          "Mana Mastery/Mana": 1.6333333333333324,
+          "Mana Mastery/Activation": 1.6333333333333324,
+          "Crown/Health": 2.0499999999999976,
+          "Crown/Activation": 2.0499999999999976,
+          "Bismuth Cube/Lucky": 2.0499999999999976,
+          "King Crown/Health": 2.1833333333333305,
+          "King Crown/Activation": 2.1833333333333305,
+          "Heart Container/Regeneration": 2.2999999999999967,
+          "Heart Container/Activation": 2.2999999999999967,
+          "Djinn Lamp/Lucky": 2.3999999999999964,
+          "Holy Spear/InvulnerableStart": 3.21666666666666,
+          "Holy Spear/Mana": 3.21666666666666,
+          "Mana Potion/Mana": 3.21666666666666,
+          "Mana Potion/TemporaryMaxHealth": 3.21666666666666,
+          "Mana Potion/Activation": 3.21666666666666,
+          "Bismuth Cube/Regeneration": 3.21666666666666,
+          "Bismuth Cube/Vampirism": 3.21666666666666,
+          "Health Potion/Health": 3.21666666666666,
+          "Corrupted Crystal/Activation": 3.766666666666658,
+          "Bismuth Cube/Spikes": 4.783333333333322,
+          "Coil/Heat": 5.016666666666654,
+          "False Life/Health": 5.33333333333332,
+          "False Life/Activation": 5.33333333333332,
+          "Holy Spear/InvulnerableEnd": 6.2333333333333165,
+          "King Crown/InvulnerableStart": 6.2333333333333165,
+          "King Crown/Mana": 6.2333333333333165,
+          "Bismuth Cube/Empower": 6.349999999999983,
+          "Plastic Cube/Spikes": 6.566666666666649,
+          "Plastic Cube/Activation": 6.566666666666649,
+          "King Crown/InvulnerableEnd": 8.750000000000014,
+          "Crown/InvulnerableStart": 8.750000000000014,
+          "Crown/Mana": 8.750000000000014,
+          "Crown/InvulnerableEnd": 10.766666666666781,
+          "Bismuth Cube/Mana": 11.466666666666816,
+          "Health Potion/Activation": 11.733333333333496,
+          "Gold Cube/Health": 11.733333333333496,
+          "Gold Cube/Activation": 11.733333333333496
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.883333333333553,
+        "counts": {
+          "Battery/Activation": 4,
+          "Charge Splitter/Activation": 6,
+          "Mana Orb/Mana": 31,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Holy Spear/Block": 13,
+          "Holy Spear/Blind": 22,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 16,
+          "Djinn Lamp/Spikes": 3,
+          "Djinn Lamp/Activation": 10,
+          "Mana Mastery/Mana": 8,
+          "Bismuth Cube/Spikes": 2,
+          "Mana Mastery/Activation": 8,
+          "Crown/Blind": 7,
+          "Crown/Health": 7,
+          "False Life/TemporaryMaxHealth": 24,
+          "Crown/Activation": 8,
+          "Heart Container/Regeneration": 6,
+          "Heart Container/Activation": 5,
+          "King Crown/Health": 6,
+          "King Crown/Activation": 7,
+          "Djinn Lamp/Lucky": 7,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 5,
+          "Bismuth Cube/Vampirism": 3,
+          "Mana Potion/TemporaryMaxHealth": 5,
+          "Health Potion/Health": 2,
+          "Mana Potion/Activation": 3,
+          "Bismuth Cube/Empower": 1,
+          "Bismuth Cube/Mana": 1,
+          "Corrupted Crystal/Activation": 3,
+          "Bismuth Cube/Regeneration": 3,
+          "Coil/Vampirism": 2,
+          "Coil/Mana": 2,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "Plastic Cube/Spikes": 1,
+          "Plastic Cube/Activation": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Heart Container/TemporaryMaxHealth": 1,
+          "Heart Container/Empower": 1,
+          "Holy Spear/MissedAttack": 1,
+          "Mana Orb/Spikes": 1,
+          "Mana Orb/Heat": 1,
+          "Mana Orb/Regeneration": 1,
+          "Mana Orb/Vampirism": 1,
+          "Mana Orb/Lucky": 1,
+          "Mana Orb/Empower": 1,
+          "Mana Orb/Activation": 1,
+          "Health Potion/Activation": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Holy Spear/Block": 1.0333333333333345,
+          "Holy Spear/Blind": 1.0333333333333345,
+          "Holy Spear/DealDamage": 1.0333333333333345,
+          "Holy Spear/Activation": 1.0333333333333345,
+          "Djinn Lamp/Spikes": 1.2166666666666672,
+          "Djinn Lamp/Activation": 1.2166666666666672,
+          "Mana Mastery/Mana": 1.483333333333333,
+          "Bismuth Cube/Spikes": 1.483333333333333,
+          "Mana Mastery/Activation": 1.483333333333333,
+          "Crown/Blind": 1.866666666666665,
+          "Crown/Health": 1.866666666666665,
+          "False Life/TemporaryMaxHealth": 1.866666666666665,
+          "Crown/Activation": 1.866666666666665,
+          "Heart Container/Regeneration": 2.1333333333333306,
+          "Heart Container/Activation": 2.1333333333333306,
+          "King Crown/Health": 2.1833333333333305,
+          "King Crown/Activation": 2.1833333333333305,
+          "Djinn Lamp/Lucky": 2.3833333333333298,
+          "Holy Spear/InvulnerableStart": 3.099999999999994,
+          "Holy Spear/Mana": 3.099999999999994,
+          "Mana Potion/Mana": 3.099999999999994,
+          "Bismuth Cube/Vampirism": 3.099999999999994,
+          "Mana Potion/TemporaryMaxHealth": 3.099999999999994,
+          "Health Potion/Health": 3.099999999999994,
+          "Mana Potion/Activation": 3.099999999999994,
+          "Bismuth Cube/Empower": 3.099999999999994,
+          "Bismuth Cube/Mana": 3.5333333333333257,
+          "Corrupted Crystal/Activation": 3.949999999999991,
+          "Bismuth Cube/Regeneration": 4.699999999999989,
+          "Coil/Vampirism": 5.016666666666654,
+          "Coil/Mana": 5.016666666666654,
+          "False Life/Health": 5.533333333333319,
+          "False Life/Activation": 5.533333333333319,
+          "Holy Spear/InvulnerableEnd": 6.11666666666665,
+          "King Crown/InvulnerableStart": 6.11666666666665,
+          "King Crown/Mana": 6.11666666666665,
+          "Plastic Cube/Spikes": 7.066666666666647,
+          "Plastic Cube/Activation": 7.066666666666647,
+          "King Crown/InvulnerableEnd": 8.633333333333342,
+          "Crown/InvulnerableStart": 8.633333333333342,
+          "Crown/Mana": 8.633333333333342,
+          "Crown/InvulnerableEnd": 10.650000000000109,
+          "Heart Container/TemporaryMaxHealth": 11.116666666666799,
+          "Heart Container/Empower": 11.116666666666799,
+          "Holy Spear/MissedAttack": 11.550000000000153,
+          "Mana Orb/Spikes": 11.916666666666838,
+          "Mana Orb/Heat": 11.916666666666838,
+          "Mana Orb/Regeneration": 11.916666666666838,
+          "Mana Orb/Vampirism": 11.916666666666838,
+          "Mana Orb/Lucky": 11.916666666666838,
+          "Mana Orb/Empower": 11.916666666666838,
+          "Mana Orb/Activation": 11.916666666666838,
+          "Health Potion/Activation": 11.916666666666838,
+          "Gold Cube/Health": 11.916666666666838,
+          "Gold Cube/Activation": 11.916666666666838
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Battery/Activation": 4,
+          "Charge Splitter/Activation": 6,
+          "Mana Orb/Mana": 36,
+          "Leather Helm/Activation": 2,
+          "Protective Purse/Block": 5,
+          "Holy Spear/Block": 13,
+          "Holy Spear/DealDamage": 16,
+          "Holy Spear/Activation": 19,
+          "Djinn Lamp/Spikes": 2,
+          "Djinn Lamp/Activation": 13,
+          "Mana Mastery/Mana": 9,
+          "Mana Mastery/Activation": 9,
+          "King Crown/Health": 7,
+          "King Crown/Activation": 8,
+          "Crown/Health": 8,
+          "False Life/TemporaryMaxHealth": 14,
+          "Crown/Activation": 9,
+          "Heart Container/Regeneration": 8,
+          "Bismuth Cube/Spikes": 2,
+          "Heart Container/Activation": 7,
+          "Djinn Lamp/Lucky": 8,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 5,
+          "Bismuth Cube/Regeneration": 1,
+          "Mana Potion/TemporaryMaxHealth": 5,
+          "Bismuth Cube/Empower": 4,
+          "Mana Potion/Activation": 3,
+          "Health Potion/Health": 2,
+          "Corrupted Crystal/Activation": 4,
+          "Coil/Heat": 2,
+          "Bismuth Cube/Lucky": 2,
+          "Coil/Regeneration": 2,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Holy Spear/Blind": 2,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "Plastic Cube/Spikes": 1,
+          "Plastic Cube/Activation": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Heart Container/TemporaryMaxHealth": 1,
+          "Heart Container/Empower": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Mana Orb/Heat": 1,
+          "Mana Orb/Spikes": 1,
+          "Mana Orb/Lucky": 1,
+          "Mana Orb/Empower": 1,
+          "Mana Orb/Vampirism": 1,
+          "Mana Orb/Regeneration": 1,
+          "Mana Orb/Activation": 1,
+          "Holy Spear/MissedAttack": 3,
+          "Djinn Lamp/Mana": 3,
+          "Health Potion/Activation": 1,
+          "Chrome Cube/Activation": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Holy Spear/Block": 1.016666666666668,
+          "Holy Spear/DealDamage": 1.016666666666668,
+          "Holy Spear/Activation": 1.016666666666668,
+          "Djinn Lamp/Spikes": 1.2000000000000006,
+          "Djinn Lamp/Activation": 1.2000000000000006,
+          "Mana Mastery/Mana": 1.5833333333333326,
+          "Mana Mastery/Activation": 1.5833333333333326,
+          "King Crown/Health": 2.1499999999999972,
+          "King Crown/Activation": 2.1499999999999972,
+          "Crown/Health": 2.1499999999999972,
+          "False Life/TemporaryMaxHealth": 2.1499999999999972,
+          "Crown/Activation": 2.1499999999999972,
+          "Heart Container/Regeneration": 2.1833333333333305,
+          "Bismuth Cube/Spikes": 2.1833333333333305,
+          "Heart Container/Activation": 2.1833333333333305,
+          "Djinn Lamp/Lucky": 2.3999999999999964,
+          "Holy Spear/InvulnerableStart": 3.1499999999999937,
+          "Holy Spear/Mana": 3.1499999999999937,
+          "Mana Potion/Mana": 3.1499999999999937,
+          "Bismuth Cube/Regeneration": 3.1499999999999937,
+          "Mana Potion/TemporaryMaxHealth": 3.1499999999999937,
+          "Bismuth Cube/Empower": 3.1499999999999937,
+          "Mana Potion/Activation": 3.1499999999999937,
+          "Health Potion/Health": 3.1499999999999937,
+          "Corrupted Crystal/Activation": 3.849999999999991,
+          "Coil/Heat": 5.016666666666654,
+          "Bismuth Cube/Lucky": 5.016666666666654,
+          "Coil/Regeneration": 5.016666666666654,
+          "False Life/Health": 5.449999999999986,
+          "False Life/Activation": 5.449999999999986,
+          "Holy Spear/Blind": 5.633333333333319,
+          "Holy Spear/InvulnerableEnd": 6.16666666666665,
+          "King Crown/InvulnerableStart": 6.16666666666665,
+          "King Crown/Mana": 6.16666666666665,
+          "Plastic Cube/Spikes": 6.849999999999981,
+          "Plastic Cube/Activation": 6.849999999999981,
+          "King Crown/InvulnerableEnd": 8.683333333333344,
+          "Crown/InvulnerableStart": 8.683333333333344,
+          "Crown/Mana": 8.683333333333344,
+          "Heart Container/TemporaryMaxHealth": 8.766666666666682,
+          "Heart Container/Empower": 8.766666666666682,
+          "Crown/InvulnerableEnd": 10.700000000000111,
+          "Mana Orb/Heat": 12.150000000000183,
+          "Mana Orb/Spikes": 12.150000000000183,
+          "Mana Orb/Lucky": 12.150000000000183,
+          "Mana Orb/Empower": 12.150000000000183,
+          "Mana Orb/Vampirism": 12.150000000000183,
+          "Mana Orb/Regeneration": 12.150000000000183,
+          "Mana Orb/Activation": 12.150000000000183,
+          "Holy Spear/MissedAttack": 12.333333333333526,
+          "Djinn Lamp/Mana": 12.783333333333548,
+          "Health Potion/Activation": 14.733333333333645,
+          "Chrome Cube/Activation": 14.733333333333645,
+          "Gold Cube/Health": 14.733333333333645,
+          "Gold Cube/Activation": 14.733333333333645
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "reference_dynamic": {
+    "passed": false,
+    "passes": 2,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 14.050000000000278,
+        "counts": {
+          "Battery/Activation": 5,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 5,
+          "Bismuth Cube/Spikes": 3,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Holy Spear/Block": 1,
+          "Holy Spear/DealDamage": 17,
+          "Holy Spear/Activation": 17,
+          "Djinn Lamp/Lucky": 3,
+          "Djinn Lamp/Activation": 13,
+          "King Crown/Health": 7,
+          "King Crown/Activation": 8,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Mana Mastery/Mana": 11,
+          "Bismuth Cube/Regeneration": 2,
+          "Mana Mastery/Activation": 6,
+          "Djinn Lamp/Spikes": 8,
+          "Heart Container/Regeneration": 6,
+          "Heart Container/Activation": 6,
+          "Charge Splitter/Heat": 3,
+          "Charge Splitter/Lucky": 5,
+          "Charge Splitter/Block": 3,
+          "Bismuth Cube/Lucky": 3,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Health Potion/Health": 1,
+          "Mana Potion/Mana": 12,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Plastic Cube/Spikes": 2,
+          "Plastic Cube/Activation": 1,
+          "Mana Potion/TemporaryMaxHealth": 6,
+          "Bismuth Cube/Mana": 1,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Heat": 1,
+          "Health Potion/Activation": 1,
+          "Bismuth Cube/Empower": 1,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Djinn Lamp/Mana": 2,
+          "Crown/InvulnerableEnd": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Spikes": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Holy Spear/Block": 0.8666666666666677,
+          "Holy Spear/DealDamage": 0.8666666666666677,
+          "Holy Spear/Activation": 0.8666666666666677,
+          "Djinn Lamp/Lucky": 1.0833333333333344,
+          "Djinn Lamp/Activation": 1.0833333333333344,
+          "King Crown/Health": 1.7499999999999987,
+          "King Crown/Activation": 1.7499999999999987,
+          "Crown/Health": 1.8333333333333317,
+          "Crown/Activation": 1.8333333333333317,
+          "Mana Mastery/Mana": 2.066666666666664,
+          "Bismuth Cube/Regeneration": 2.066666666666664,
+          "Mana Mastery/Activation": 2.066666666666664,
+          "Djinn Lamp/Spikes": 2.166666666666664,
+          "Heart Container/Regeneration": 2.366666666666663,
+          "Heart Container/Activation": 2.366666666666663,
+          "Charge Splitter/Heat": 4.016666666666658,
+          "Charge Splitter/Lucky": 4.016666666666658,
+          "Charge Splitter/Block": 4.016666666666658,
+          "Bismuth Cube/Lucky": 4.183333333333324,
+          "False Life/Health": 4.8333333333333215,
+          "False Life/Activation": 4.8333333333333215,
+          "Health Potion/Health": 5.033333333333321,
+          "Mana Potion/Mana": 5.033333333333321,
+          "Holy Spear/InvulnerableStart": 5.033333333333321,
+          "Holy Spear/Mana": 5.033333333333321,
+          "Plastic Cube/Spikes": 5.033333333333321,
+          "Plastic Cube/Activation": 5.033333333333321,
+          "Mana Potion/TemporaryMaxHealth": 5.033333333333321,
+          "Bismuth Cube/Mana": 5.033333333333321,
+          "Mana Potion/Activation": 5.033333333333321,
+          "Potion Belt/Heat": 5.033333333333321,
+          "Health Potion/Activation": 5.033333333333321,
+          "Bismuth Cube/Empower": 6.449999999999982,
+          "Holy Spear/InvulnerableEnd": 8.066666666666647,
+          "King Crown/InvulnerableStart": 8.066666666666647,
+          "King Crown/Mana": 8.066666666666647,
+          "King Crown/InvulnerableEnd": 10.583333333333439,
+          "Crown/InvulnerableStart": 10.583333333333439,
+          "Crown/Mana": 10.583333333333439,
+          "Djinn Lamp/Mana": 10.600000000000106,
+          "Crown/InvulnerableEnd": 12.600000000000206,
+          "Gold Cube/Health": 12.683333333333543,
+          "Gold Cube/Activation": 12.683333333333543
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.03333333333351,
+        "counts": {
+          "Battery/Activation": 4,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 6,
+          "Bismuth Cube/Mana": 3,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Protective Purse/Block": 5,
+          "Holy Spear/Block": 14,
+          "Holy Spear/Blind": 18,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 15,
+          "Djinn Lamp/Spikes": 10,
+          "Djinn Lamp/Activation": 12,
+          "Crown/Blind": 4,
+          "Crown/Health": 6,
+          "False Life/TemporaryMaxHealth": 13,
+          "Crown/Activation": 7,
+          "King Crown/Health": 6,
+          "King Crown/Activation": 7,
+          "Mana Mastery/Mana": 5,
+          "Mana Mastery/Activation": 5,
+          "Djinn Lamp/Lucky": 3,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 6,
+          "Bismuth Cube/Lucky": 2,
+          "Mana Potion/TemporaryMaxHealth": 6,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Vampirism": 1,
+          "Bismuth Cube/Spikes": 2,
+          "Bismuth Cube/Empower": 2,
+          "Heart Container/Regeneration": 5,
+          "Heart Container/Activation": 5,
+          "Charge Splitter/Heat": 3,
+          "Charge Splitter/Lucky": 3,
+          "Charge Splitter/Block": 3,
+          "Bismuth Cube/Regeneration": 1,
+          "Plastic Cube/Spikes": 1,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Mana": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Plastic Cube/Activation": 1,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Health Potion/Health": 1,
+          "Health Potion/Activation": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Mana": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Holy Spear/Block": 0.850000000000001,
+          "Holy Spear/Blind": 0.850000000000001,
+          "Holy Spear/DealDamage": 0.850000000000001,
+          "Holy Spear/Activation": 0.850000000000001,
+          "Djinn Lamp/Spikes": 1.1666666666666674,
+          "Djinn Lamp/Activation": 1.1666666666666674,
+          "Crown/Blind": 1.733333333333332,
+          "Crown/Health": 1.733333333333332,
+          "False Life/TemporaryMaxHealth": 1.733333333333332,
+          "Crown/Activation": 1.733333333333332,
+          "King Crown/Health": 1.7666666666666653,
+          "King Crown/Activation": 1.7666666666666653,
+          "Mana Mastery/Mana": 2.199999999999997,
+          "Mana Mastery/Activation": 2.199999999999997,
+          "Djinn Lamp/Lucky": 2.3166666666666633,
+          "Holy Spear/InvulnerableStart": 2.3166666666666633,
+          "Holy Spear/Mana": 2.3166666666666633,
+          "Mana Potion/Mana": 2.3166666666666633,
+          "Bismuth Cube/Lucky": 2.3166666666666633,
+          "Mana Potion/TemporaryMaxHealth": 2.3166666666666633,
+          "Mana Potion/Activation": 2.3166666666666633,
+          "Potion Belt/Vampirism": 2.3166666666666633,
+          "Bismuth Cube/Spikes": 2.3166666666666633,
+          "Bismuth Cube/Empower": 2.3166666666666633,
+          "Heart Container/Regeneration": 2.3166666666666633,
+          "Heart Container/Activation": 2.3166666666666633,
+          "Charge Splitter/Heat": 3.816666666666658,
+          "Charge Splitter/Lucky": 3.816666666666658,
+          "Charge Splitter/Block": 3.816666666666658,
+          "Bismuth Cube/Regeneration": 4.116666666666657,
+          "Plastic Cube/Spikes": 4.433333333333323,
+          "Djinn Lamp/Block": 4.433333333333323,
+          "Djinn Lamp/Mana": 4.433333333333323,
+          "Djinn Lamp/LoseHealth": 4.433333333333323,
+          "Djinn Lamp/DamageBuff": 4.433333333333323,
+          "Plastic Cube/Activation": 4.433333333333323,
+          "False Life/Health": 5.23333333333332,
+          "False Life/Activation": 5.23333333333332,
+          "Holy Spear/InvulnerableEnd": 5.33333333333332,
+          "King Crown/InvulnerableStart": 5.33333333333332,
+          "King Crown/Mana": 5.33333333333332,
+          "King Crown/InvulnerableEnd": 7.849999999999977,
+          "Crown/InvulnerableStart": 7.849999999999977,
+          "Crown/Mana": 7.849999999999977,
+          "Crown/InvulnerableEnd": 9.866666666666736,
+          "Health Potion/Health": 10.983333333333459,
+          "Health Potion/Activation": 10.983333333333459,
+          "Gold Cube/Health": 11.016666666666794,
+          "Gold Cube/Activation": 11.016666666666794
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.866666666666886,
+        "counts": {
+          "Battery/Activation": 5,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 5,
+          "Bismuth Cube/Heat": 3,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Holy Spear/Block": 11,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 17,
+          "Djinn Lamp/Spikes": 10,
+          "Djinn Lamp/Activation": 11,
+          "King Crown/Health": 7,
+          "False Life/TemporaryMaxHealth": 11,
+          "King Crown/Activation": 8,
+          "Crown/Health": 6,
+          "Crown/Activation": 7,
+          "Heart Container/Regeneration": 7,
+          "Heart Container/Activation": 6,
+          "Djinn Lamp/Lucky": 2,
+          "Mana Mastery/Mana": 5,
+          "Bismuth Cube/Mana": 2,
+          "Mana Mastery/Activation": 5,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 5,
+          "Bismuth Cube/Spikes": 2,
+          "Mana Potion/TemporaryMaxHealth": 5,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Regeneration": 1,
+          "Bismuth Cube/Lucky": 2,
+          "Charge Splitter/Heat": 4,
+          "Charge Splitter/Lucky": 4,
+          "Bismuth Cube/Empower": 2,
+          "Charge Splitter/Block": 4,
+          "Plastic Cube/Spikes": 1,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Mana": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Plastic Cube/Activation": 1,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Crown/Blind": 2,
+          "Holy Spear/MissedAttack": 3,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "Holy Spear/Blind": 2,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Chrome Cube/Activation": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Heart Container/TemporaryMaxHealth": 1,
+          "Heart Container/Empower": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Heat": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Holy Spear/Block": 0.8333333333333343,
+          "Holy Spear/DealDamage": 0.8333333333333343,
+          "Holy Spear/Activation": 0.8333333333333343,
+          "Djinn Lamp/Spikes": 1.100000000000001,
+          "Djinn Lamp/Activation": 1.100000000000001,
+          "King Crown/Health": 1.6999999999999988,
+          "False Life/TemporaryMaxHealth": 1.6999999999999988,
+          "King Crown/Activation": 1.6999999999999988,
+          "Crown/Health": 1.7499999999999987,
+          "Crown/Activation": 1.7499999999999987,
+          "Heart Container/Regeneration": 2.1833333333333305,
+          "Heart Container/Activation": 2.1833333333333305,
+          "Djinn Lamp/Lucky": 2.199999999999997,
+          "Mana Mastery/Mana": 2.199999999999997,
+          "Bismuth Cube/Mana": 2.199999999999997,
+          "Mana Mastery/Activation": 2.199999999999997,
+          "Holy Spear/InvulnerableStart": 3.383333333333326,
+          "Holy Spear/Mana": 3.383333333333326,
+          "Mana Potion/Mana": 3.383333333333326,
+          "Bismuth Cube/Spikes": 3.383333333333326,
+          "Mana Potion/TemporaryMaxHealth": 3.383333333333326,
+          "Mana Potion/Activation": 3.383333333333326,
+          "Potion Belt/Regeneration": 3.383333333333326,
+          "Bismuth Cube/Lucky": 3.383333333333326,
+          "Charge Splitter/Heat": 3.6333333333333253,
+          "Charge Splitter/Lucky": 3.6333333333333253,
+          "Bismuth Cube/Empower": 3.6333333333333253,
+          "Charge Splitter/Block": 3.6333333333333253,
+          "Plastic Cube/Spikes": 4.0666666666666575,
+          "Djinn Lamp/Block": 4.0666666666666575,
+          "Djinn Lamp/Mana": 4.0666666666666575,
+          "Djinn Lamp/LoseHealth": 4.0666666666666575,
+          "Djinn Lamp/DamageBuff": 4.0666666666666575,
+          "Plastic Cube/Activation": 4.0666666666666575,
+          "False Life/Health": 4.783333333333322,
+          "False Life/Activation": 4.783333333333322,
+          "Crown/Blind": 5.449999999999986,
+          "Holy Spear/MissedAttack": 5.783333333333318,
+          "Holy Spear/InvulnerableEnd": 6.399999999999983,
+          "King Crown/InvulnerableStart": 6.399999999999983,
+          "King Crown/Mana": 6.399999999999983,
+          "Holy Spear/Blind": 8.149999999999984,
+          "King Crown/InvulnerableEnd": 8.91666666666669,
+          "Crown/InvulnerableStart": 8.91666666666669,
+          "Crown/Mana": 8.91666666666669,
+          "Chrome Cube/Activation": 9.916666666666739,
+          "Crown/InvulnerableEnd": 10.933333333333456,
+          "Heart Container/TemporaryMaxHealth": 12.10000000000018,
+          "Heart Container/Empower": 12.10000000000018
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_dynamic": {
+    "passed": false,
+    "passes": 2,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 14.050000000000278,
+        "counts": {
+          "Battery/Activation": 5,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 5,
+          "Bismuth Cube/Spikes": 3,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Holy Spear/Block": 1,
+          "Holy Spear/DealDamage": 17,
+          "Holy Spear/Activation": 17,
+          "Djinn Lamp/Lucky": 3,
+          "Djinn Lamp/Activation": 13,
+          "King Crown/Health": 7,
+          "King Crown/Activation": 8,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Mana Mastery/Mana": 11,
+          "Bismuth Cube/Regeneration": 2,
+          "Mana Mastery/Activation": 6,
+          "Djinn Lamp/Spikes": 8,
+          "Heart Container/Regeneration": 6,
+          "Heart Container/Activation": 6,
+          "Charge Splitter/Heat": 3,
+          "Charge Splitter/Lucky": 5,
+          "Charge Splitter/Block": 3,
+          "Bismuth Cube/Lucky": 3,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Health Potion/Health": 1,
+          "Mana Potion/Mana": 12,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Plastic Cube/Spikes": 2,
+          "Plastic Cube/Activation": 1,
+          "Mana Potion/TemporaryMaxHealth": 6,
+          "Bismuth Cube/Mana": 1,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Heat": 1,
+          "Health Potion/Activation": 1,
+          "Bismuth Cube/Empower": 1,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Djinn Lamp/Mana": 2,
+          "Crown/InvulnerableEnd": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Spikes": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Holy Spear/Block": 0.8666666666666677,
+          "Holy Spear/DealDamage": 0.8666666666666677,
+          "Holy Spear/Activation": 0.8666666666666677,
+          "Djinn Lamp/Lucky": 1.0833333333333344,
+          "Djinn Lamp/Activation": 1.0833333333333344,
+          "King Crown/Health": 1.7499999999999987,
+          "King Crown/Activation": 1.7499999999999987,
+          "Crown/Health": 1.8333333333333317,
+          "Crown/Activation": 1.8333333333333317,
+          "Mana Mastery/Mana": 2.066666666666664,
+          "Bismuth Cube/Regeneration": 2.066666666666664,
+          "Mana Mastery/Activation": 2.066666666666664,
+          "Djinn Lamp/Spikes": 2.166666666666664,
+          "Heart Container/Regeneration": 2.366666666666663,
+          "Heart Container/Activation": 2.366666666666663,
+          "Charge Splitter/Heat": 4.016666666666658,
+          "Charge Splitter/Lucky": 4.016666666666658,
+          "Charge Splitter/Block": 4.016666666666658,
+          "Bismuth Cube/Lucky": 4.183333333333324,
+          "False Life/Health": 4.8333333333333215,
+          "False Life/Activation": 4.8333333333333215,
+          "Health Potion/Health": 5.033333333333321,
+          "Mana Potion/Mana": 5.033333333333321,
+          "Holy Spear/InvulnerableStart": 5.033333333333321,
+          "Holy Spear/Mana": 5.033333333333321,
+          "Plastic Cube/Spikes": 5.033333333333321,
+          "Plastic Cube/Activation": 5.033333333333321,
+          "Mana Potion/TemporaryMaxHealth": 5.033333333333321,
+          "Bismuth Cube/Mana": 5.033333333333321,
+          "Mana Potion/Activation": 5.033333333333321,
+          "Potion Belt/Heat": 5.033333333333321,
+          "Health Potion/Activation": 5.033333333333321,
+          "Bismuth Cube/Empower": 6.449999999999982,
+          "Holy Spear/InvulnerableEnd": 8.066666666666647,
+          "King Crown/InvulnerableStart": 8.066666666666647,
+          "King Crown/Mana": 8.066666666666647,
+          "King Crown/InvulnerableEnd": 10.583333333333439,
+          "Crown/InvulnerableStart": 10.583333333333439,
+          "Crown/Mana": 10.583333333333439,
+          "Djinn Lamp/Mana": 10.600000000000106,
+          "Crown/InvulnerableEnd": 12.600000000000206,
+          "Gold Cube/Health": 12.683333333333543,
+          "Gold Cube/Activation": 12.683333333333543
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.03333333333351,
+        "counts": {
+          "Battery/Activation": 4,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 6,
+          "Bismuth Cube/Mana": 3,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Protective Purse/Block": 5,
+          "Holy Spear/Block": 14,
+          "Holy Spear/Blind": 18,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 15,
+          "Djinn Lamp/Spikes": 10,
+          "Djinn Lamp/Activation": 12,
+          "Crown/Blind": 4,
+          "Crown/Health": 6,
+          "False Life/TemporaryMaxHealth": 13,
+          "Crown/Activation": 7,
+          "King Crown/Health": 6,
+          "King Crown/Activation": 7,
+          "Mana Mastery/Mana": 5,
+          "Mana Mastery/Activation": 5,
+          "Djinn Lamp/Lucky": 3,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 6,
+          "Bismuth Cube/Lucky": 2,
+          "Mana Potion/TemporaryMaxHealth": 6,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Vampirism": 1,
+          "Bismuth Cube/Spikes": 2,
+          "Bismuth Cube/Empower": 2,
+          "Heart Container/Regeneration": 5,
+          "Heart Container/Activation": 5,
+          "Charge Splitter/Heat": 3,
+          "Charge Splitter/Lucky": 3,
+          "Charge Splitter/Block": 3,
+          "Bismuth Cube/Regeneration": 1,
+          "Plastic Cube/Spikes": 1,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Mana": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Plastic Cube/Activation": 1,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Health Potion/Health": 1,
+          "Health Potion/Activation": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Mana": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Holy Spear/Block": 0.850000000000001,
+          "Holy Spear/Blind": 0.850000000000001,
+          "Holy Spear/DealDamage": 0.850000000000001,
+          "Holy Spear/Activation": 0.850000000000001,
+          "Djinn Lamp/Spikes": 1.1666666666666674,
+          "Djinn Lamp/Activation": 1.1666666666666674,
+          "Crown/Blind": 1.733333333333332,
+          "Crown/Health": 1.733333333333332,
+          "False Life/TemporaryMaxHealth": 1.733333333333332,
+          "Crown/Activation": 1.733333333333332,
+          "King Crown/Health": 1.7666666666666653,
+          "King Crown/Activation": 1.7666666666666653,
+          "Mana Mastery/Mana": 2.199999999999997,
+          "Mana Mastery/Activation": 2.199999999999997,
+          "Djinn Lamp/Lucky": 2.3166666666666633,
+          "Holy Spear/InvulnerableStart": 2.3166666666666633,
+          "Holy Spear/Mana": 2.3166666666666633,
+          "Mana Potion/Mana": 2.3166666666666633,
+          "Bismuth Cube/Lucky": 2.3166666666666633,
+          "Mana Potion/TemporaryMaxHealth": 2.3166666666666633,
+          "Mana Potion/Activation": 2.3166666666666633,
+          "Potion Belt/Vampirism": 2.3166666666666633,
+          "Bismuth Cube/Spikes": 2.3166666666666633,
+          "Bismuth Cube/Empower": 2.3166666666666633,
+          "Heart Container/Regeneration": 2.3166666666666633,
+          "Heart Container/Activation": 2.3166666666666633,
+          "Charge Splitter/Heat": 3.816666666666658,
+          "Charge Splitter/Lucky": 3.816666666666658,
+          "Charge Splitter/Block": 3.816666666666658,
+          "Bismuth Cube/Regeneration": 4.116666666666657,
+          "Plastic Cube/Spikes": 4.433333333333323,
+          "Djinn Lamp/Block": 4.433333333333323,
+          "Djinn Lamp/Mana": 4.433333333333323,
+          "Djinn Lamp/LoseHealth": 4.433333333333323,
+          "Djinn Lamp/DamageBuff": 4.433333333333323,
+          "Plastic Cube/Activation": 4.433333333333323,
+          "False Life/Health": 5.23333333333332,
+          "False Life/Activation": 5.23333333333332,
+          "Holy Spear/InvulnerableEnd": 5.33333333333332,
+          "King Crown/InvulnerableStart": 5.33333333333332,
+          "King Crown/Mana": 5.33333333333332,
+          "King Crown/InvulnerableEnd": 7.849999999999977,
+          "Crown/InvulnerableStart": 7.849999999999977,
+          "Crown/Mana": 7.849999999999977,
+          "Crown/InvulnerableEnd": 9.866666666666736,
+          "Health Potion/Health": 10.983333333333459,
+          "Health Potion/Activation": 10.983333333333459,
+          "Gold Cube/Health": 11.016666666666794,
+          "Gold Cube/Activation": 11.016666666666794
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.866666666666886,
+        "counts": {
+          "Battery/Activation": 5,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 5,
+          "Bismuth Cube/Heat": 3,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Holy Spear/Block": 11,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 17,
+          "Djinn Lamp/Spikes": 10,
+          "Djinn Lamp/Activation": 11,
+          "King Crown/Health": 7,
+          "False Life/TemporaryMaxHealth": 11,
+          "King Crown/Activation": 8,
+          "Crown/Health": 6,
+          "Crown/Activation": 7,
+          "Heart Container/Regeneration": 7,
+          "Heart Container/Activation": 6,
+          "Djinn Lamp/Lucky": 2,
+          "Mana Mastery/Mana": 5,
+          "Bismuth Cube/Mana": 2,
+          "Mana Mastery/Activation": 5,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 5,
+          "Bismuth Cube/Spikes": 2,
+          "Mana Potion/TemporaryMaxHealth": 5,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Regeneration": 1,
+          "Bismuth Cube/Lucky": 2,
+          "Charge Splitter/Heat": 4,
+          "Charge Splitter/Lucky": 4,
+          "Bismuth Cube/Empower": 2,
+          "Charge Splitter/Block": 4,
+          "Plastic Cube/Spikes": 1,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Mana": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Plastic Cube/Activation": 1,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Crown/Blind": 2,
+          "Holy Spear/MissedAttack": 3,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "Holy Spear/Blind": 2,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Chrome Cube/Activation": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Heart Container/TemporaryMaxHealth": 1,
+          "Heart Container/Empower": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Heat": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Holy Spear/Block": 0.8333333333333343,
+          "Holy Spear/DealDamage": 0.8333333333333343,
+          "Holy Spear/Activation": 0.8333333333333343,
+          "Djinn Lamp/Spikes": 1.100000000000001,
+          "Djinn Lamp/Activation": 1.100000000000001,
+          "King Crown/Health": 1.6999999999999988,
+          "False Life/TemporaryMaxHealth": 1.6999999999999988,
+          "King Crown/Activation": 1.6999999999999988,
+          "Crown/Health": 1.7499999999999987,
+          "Crown/Activation": 1.7499999999999987,
+          "Heart Container/Regeneration": 2.1833333333333305,
+          "Heart Container/Activation": 2.1833333333333305,
+          "Djinn Lamp/Lucky": 2.199999999999997,
+          "Mana Mastery/Mana": 2.199999999999997,
+          "Bismuth Cube/Mana": 2.199999999999997,
+          "Mana Mastery/Activation": 2.199999999999997,
+          "Holy Spear/InvulnerableStart": 3.383333333333326,
+          "Holy Spear/Mana": 3.383333333333326,
+          "Mana Potion/Mana": 3.383333333333326,
+          "Bismuth Cube/Spikes": 3.383333333333326,
+          "Mana Potion/TemporaryMaxHealth": 3.383333333333326,
+          "Mana Potion/Activation": 3.383333333333326,
+          "Potion Belt/Regeneration": 3.383333333333326,
+          "Bismuth Cube/Lucky": 3.383333333333326,
+          "Charge Splitter/Heat": 3.6333333333333253,
+          "Charge Splitter/Lucky": 3.6333333333333253,
+          "Bismuth Cube/Empower": 3.6333333333333253,
+          "Charge Splitter/Block": 3.6333333333333253,
+          "Plastic Cube/Spikes": 4.0666666666666575,
+          "Djinn Lamp/Block": 4.0666666666666575,
+          "Djinn Lamp/Mana": 4.0666666666666575,
+          "Djinn Lamp/LoseHealth": 4.0666666666666575,
+          "Djinn Lamp/DamageBuff": 4.0666666666666575,
+          "Plastic Cube/Activation": 4.0666666666666575,
+          "False Life/Health": 4.783333333333322,
+          "False Life/Activation": 4.783333333333322,
+          "Crown/Blind": 5.449999999999986,
+          "Holy Spear/MissedAttack": 5.783333333333318,
+          "Holy Spear/InvulnerableEnd": 6.399999999999983,
+          "King Crown/InvulnerableStart": 6.399999999999983,
+          "King Crown/Mana": 6.399999999999983,
+          "Holy Spear/Blind": 8.149999999999984,
+          "King Crown/InvulnerableEnd": 8.91666666666669,
+          "Crown/InvulnerableStart": 8.91666666666669,
+          "Crown/Mana": 8.91666666666669,
+          "Chrome Cube/Activation": 9.916666666666739,
+          "Crown/InvulnerableEnd": 10.933333333333456,
+          "Heart Container/TemporaryMaxHealth": 12.10000000000018,
+          "Heart Container/Empower": 12.10000000000018
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_kind": "human_reference",
+  "witness_shadow_live_dynamic": {
+    "passed": false,
+    "passes": 2,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 14.050000000000278,
+        "counts": {
+          "Battery/Activation": 5,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 5,
+          "Bismuth Cube/Spikes": 3,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Holy Spear/Block": 1,
+          "Holy Spear/DealDamage": 17,
+          "Holy Spear/Activation": 17,
+          "Djinn Lamp/Lucky": 3,
+          "Djinn Lamp/Activation": 13,
+          "King Crown/Health": 7,
+          "King Crown/Activation": 8,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Mana Mastery/Mana": 11,
+          "Bismuth Cube/Regeneration": 2,
+          "Mana Mastery/Activation": 6,
+          "Djinn Lamp/Spikes": 8,
+          "Heart Container/Regeneration": 6,
+          "Heart Container/Activation": 6,
+          "Charge Splitter/Heat": 3,
+          "Charge Splitter/Lucky": 5,
+          "Charge Splitter/Block": 3,
+          "Bismuth Cube/Lucky": 3,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Health Potion/Health": 1,
+          "Mana Potion/Mana": 12,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Plastic Cube/Spikes": 2,
+          "Plastic Cube/Activation": 1,
+          "Mana Potion/TemporaryMaxHealth": 6,
+          "Bismuth Cube/Mana": 1,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Heat": 1,
+          "Health Potion/Activation": 1,
+          "Bismuth Cube/Empower": 1,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Djinn Lamp/Mana": 2,
+          "Crown/InvulnerableEnd": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Spikes": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Holy Spear/Block": 0.8666666666666677,
+          "Holy Spear/DealDamage": 0.8666666666666677,
+          "Holy Spear/Activation": 0.8666666666666677,
+          "Djinn Lamp/Lucky": 1.0833333333333344,
+          "Djinn Lamp/Activation": 1.0833333333333344,
+          "King Crown/Health": 1.7499999999999987,
+          "King Crown/Activation": 1.7499999999999987,
+          "Crown/Health": 1.8333333333333317,
+          "Crown/Activation": 1.8333333333333317,
+          "Mana Mastery/Mana": 2.066666666666664,
+          "Bismuth Cube/Regeneration": 2.066666666666664,
+          "Mana Mastery/Activation": 2.066666666666664,
+          "Djinn Lamp/Spikes": 2.166666666666664,
+          "Heart Container/Regeneration": 2.366666666666663,
+          "Heart Container/Activation": 2.366666666666663,
+          "Charge Splitter/Heat": 4.016666666666658,
+          "Charge Splitter/Lucky": 4.016666666666658,
+          "Charge Splitter/Block": 4.016666666666658,
+          "Bismuth Cube/Lucky": 4.183333333333324,
+          "False Life/Health": 4.8333333333333215,
+          "False Life/Activation": 4.8333333333333215,
+          "Health Potion/Health": 5.033333333333321,
+          "Mana Potion/Mana": 5.033333333333321,
+          "Holy Spear/InvulnerableStart": 5.033333333333321,
+          "Holy Spear/Mana": 5.033333333333321,
+          "Plastic Cube/Spikes": 5.033333333333321,
+          "Plastic Cube/Activation": 5.033333333333321,
+          "Mana Potion/TemporaryMaxHealth": 5.033333333333321,
+          "Bismuth Cube/Mana": 5.033333333333321,
+          "Mana Potion/Activation": 5.033333333333321,
+          "Potion Belt/Heat": 5.033333333333321,
+          "Health Potion/Activation": 5.033333333333321,
+          "Bismuth Cube/Empower": 6.449999999999982,
+          "Holy Spear/InvulnerableEnd": 8.066666666666647,
+          "King Crown/InvulnerableStart": 8.066666666666647,
+          "King Crown/Mana": 8.066666666666647,
+          "King Crown/InvulnerableEnd": 10.583333333333439,
+          "Crown/InvulnerableStart": 10.583333333333439,
+          "Crown/Mana": 10.583333333333439,
+          "Djinn Lamp/Mana": 10.600000000000106,
+          "Crown/InvulnerableEnd": 12.600000000000206,
+          "Gold Cube/Health": 12.683333333333543,
+          "Gold Cube/Activation": 12.683333333333543
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.03333333333351,
+        "counts": {
+          "Battery/Activation": 4,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 6,
+          "Bismuth Cube/Mana": 3,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Protective Purse/Block": 5,
+          "Holy Spear/Block": 14,
+          "Holy Spear/Blind": 18,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 15,
+          "Djinn Lamp/Spikes": 10,
+          "Djinn Lamp/Activation": 12,
+          "Crown/Blind": 4,
+          "Crown/Health": 6,
+          "False Life/TemporaryMaxHealth": 13,
+          "Crown/Activation": 7,
+          "King Crown/Health": 6,
+          "King Crown/Activation": 7,
+          "Mana Mastery/Mana": 5,
+          "Mana Mastery/Activation": 5,
+          "Djinn Lamp/Lucky": 3,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 6,
+          "Bismuth Cube/Lucky": 2,
+          "Mana Potion/TemporaryMaxHealth": 6,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Vampirism": 1,
+          "Bismuth Cube/Spikes": 2,
+          "Bismuth Cube/Empower": 2,
+          "Heart Container/Regeneration": 5,
+          "Heart Container/Activation": 5,
+          "Charge Splitter/Heat": 3,
+          "Charge Splitter/Lucky": 3,
+          "Charge Splitter/Block": 3,
+          "Bismuth Cube/Regeneration": 1,
+          "Plastic Cube/Spikes": 1,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Mana": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Plastic Cube/Activation": 1,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Health Potion/Health": 1,
+          "Health Potion/Activation": 1,
+          "Gold Cube/Health": 1,
+          "Gold Cube/Activation": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Mana": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Holy Spear/Block": 0.850000000000001,
+          "Holy Spear/Blind": 0.850000000000001,
+          "Holy Spear/DealDamage": 0.850000000000001,
+          "Holy Spear/Activation": 0.850000000000001,
+          "Djinn Lamp/Spikes": 1.1666666666666674,
+          "Djinn Lamp/Activation": 1.1666666666666674,
+          "Crown/Blind": 1.733333333333332,
+          "Crown/Health": 1.733333333333332,
+          "False Life/TemporaryMaxHealth": 1.733333333333332,
+          "Crown/Activation": 1.733333333333332,
+          "King Crown/Health": 1.7666666666666653,
+          "King Crown/Activation": 1.7666666666666653,
+          "Mana Mastery/Mana": 2.199999999999997,
+          "Mana Mastery/Activation": 2.199999999999997,
+          "Djinn Lamp/Lucky": 2.3166666666666633,
+          "Holy Spear/InvulnerableStart": 2.3166666666666633,
+          "Holy Spear/Mana": 2.3166666666666633,
+          "Mana Potion/Mana": 2.3166666666666633,
+          "Bismuth Cube/Lucky": 2.3166666666666633,
+          "Mana Potion/TemporaryMaxHealth": 2.3166666666666633,
+          "Mana Potion/Activation": 2.3166666666666633,
+          "Potion Belt/Vampirism": 2.3166666666666633,
+          "Bismuth Cube/Spikes": 2.3166666666666633,
+          "Bismuth Cube/Empower": 2.3166666666666633,
+          "Heart Container/Regeneration": 2.3166666666666633,
+          "Heart Container/Activation": 2.3166666666666633,
+          "Charge Splitter/Heat": 3.816666666666658,
+          "Charge Splitter/Lucky": 3.816666666666658,
+          "Charge Splitter/Block": 3.816666666666658,
+          "Bismuth Cube/Regeneration": 4.116666666666657,
+          "Plastic Cube/Spikes": 4.433333333333323,
+          "Djinn Lamp/Block": 4.433333333333323,
+          "Djinn Lamp/Mana": 4.433333333333323,
+          "Djinn Lamp/LoseHealth": 4.433333333333323,
+          "Djinn Lamp/DamageBuff": 4.433333333333323,
+          "Plastic Cube/Activation": 4.433333333333323,
+          "False Life/Health": 5.23333333333332,
+          "False Life/Activation": 5.23333333333332,
+          "Holy Spear/InvulnerableEnd": 5.33333333333332,
+          "King Crown/InvulnerableStart": 5.33333333333332,
+          "King Crown/Mana": 5.33333333333332,
+          "King Crown/InvulnerableEnd": 7.849999999999977,
+          "Crown/InvulnerableStart": 7.849999999999977,
+          "Crown/Mana": 7.849999999999977,
+          "Crown/InvulnerableEnd": 9.866666666666736,
+          "Health Potion/Health": 10.983333333333459,
+          "Health Potion/Activation": 10.983333333333459,
+          "Gold Cube/Health": 11.016666666666794,
+          "Gold Cube/Activation": 11.016666666666794
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.866666666666886,
+        "counts": {
+          "Battery/Activation": 5,
+          "Resistor/Heat": 4,
+          "Charge Splitter/Activation": 5,
+          "Bismuth Cube/Heat": 3,
+          "Protective Purse/Block": 5,
+          "Leather Helm/Activation": 2,
+          "Mana Orb/Mana": 28,
+          "Holy Spear/Block": 11,
+          "Holy Spear/DealDamage": 15,
+          "Holy Spear/Activation": 17,
+          "Djinn Lamp/Spikes": 10,
+          "Djinn Lamp/Activation": 11,
+          "King Crown/Health": 7,
+          "False Life/TemporaryMaxHealth": 11,
+          "King Crown/Activation": 8,
+          "Crown/Health": 6,
+          "Crown/Activation": 7,
+          "Heart Container/Regeneration": 7,
+          "Heart Container/Activation": 6,
+          "Djinn Lamp/Lucky": 2,
+          "Mana Mastery/Mana": 5,
+          "Bismuth Cube/Mana": 2,
+          "Mana Mastery/Activation": 5,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Mana Potion/Mana": 5,
+          "Bismuth Cube/Spikes": 2,
+          "Mana Potion/TemporaryMaxHealth": 5,
+          "Mana Potion/Activation": 3,
+          "Potion Belt/Regeneration": 1,
+          "Bismuth Cube/Lucky": 2,
+          "Charge Splitter/Heat": 4,
+          "Charge Splitter/Lucky": 4,
+          "Bismuth Cube/Empower": 2,
+          "Charge Splitter/Block": 4,
+          "Plastic Cube/Spikes": 1,
+          "Djinn Lamp/Block": 1,
+          "Djinn Lamp/Mana": 1,
+          "Djinn Lamp/LoseHealth": 1,
+          "Djinn Lamp/DamageBuff": 1,
+          "Plastic Cube/Activation": 1,
+          "False Life/Health": 2,
+          "False Life/Activation": 2,
+          "Crown/Blind": 2,
+          "Holy Spear/MissedAttack": 3,
+          "Holy Spear/InvulnerableEnd": 1,
+          "King Crown/InvulnerableStart": 1,
+          "King Crown/Mana": 1,
+          "Holy Spear/Blind": 2,
+          "King Crown/InvulnerableEnd": 1,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Chrome Cube/Activation": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Heart Container/TemporaryMaxHealth": 1,
+          "Heart Container/Empower": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Charge Splitter/Activation": 0.0,
+          "Bismuth Cube/Heat": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Holy Spear/Block": 0.8333333333333343,
+          "Holy Spear/DealDamage": 0.8333333333333343,
+          "Holy Spear/Activation": 0.8333333333333343,
+          "Djinn Lamp/Spikes": 1.100000000000001,
+          "Djinn Lamp/Activation": 1.100000000000001,
+          "King Crown/Health": 1.6999999999999988,
+          "False Life/TemporaryMaxHealth": 1.6999999999999988,
+          "King Crown/Activation": 1.6999999999999988,
+          "Crown/Health": 1.7499999999999987,
+          "Crown/Activation": 1.7499999999999987,
+          "Heart Container/Regeneration": 2.1833333333333305,
+          "Heart Container/Activation": 2.1833333333333305,
+          "Djinn Lamp/Lucky": 2.199999999999997,
+          "Mana Mastery/Mana": 2.199999999999997,
+          "Bismuth Cube/Mana": 2.199999999999997,
+          "Mana Mastery/Activation": 2.199999999999997,
+          "Holy Spear/InvulnerableStart": 3.383333333333326,
+          "Holy Spear/Mana": 3.383333333333326,
+          "Mana Potion/Mana": 3.383333333333326,
+          "Bismuth Cube/Spikes": 3.383333333333326,
+          "Mana Potion/TemporaryMaxHealth": 3.383333333333326,
+          "Mana Potion/Activation": 3.383333333333326,
+          "Potion Belt/Regeneration": 3.383333333333326,
+          "Bismuth Cube/Lucky": 3.383333333333326,
+          "Charge Splitter/Heat": 3.6333333333333253,
+          "Charge Splitter/Lucky": 3.6333333333333253,
+          "Bismuth Cube/Empower": 3.6333333333333253,
+          "Charge Splitter/Block": 3.6333333333333253,
+          "Plastic Cube/Spikes": 4.0666666666666575,
+          "Djinn Lamp/Block": 4.0666666666666575,
+          "Djinn Lamp/Mana": 4.0666666666666575,
+          "Djinn Lamp/LoseHealth": 4.0666666666666575,
+          "Djinn Lamp/DamageBuff": 4.0666666666666575,
+          "Plastic Cube/Activation": 4.0666666666666575,
+          "False Life/Health": 4.783333333333322,
+          "False Life/Activation": 4.783333333333322,
+          "Crown/Blind": 5.449999999999986,
+          "Holy Spear/MissedAttack": 5.783333333333318,
+          "Holy Spear/InvulnerableEnd": 6.399999999999983,
+          "King Crown/InvulnerableStart": 6.399999999999983,
+          "King Crown/Mana": 6.399999999999983,
+          "Holy Spear/Blind": 8.149999999999984,
+          "King Crown/InvulnerableEnd": 8.91666666666669,
+          "Crown/InvulnerableStart": 8.91666666666669,
+          "Crown/Mana": 8.91666666666669,
+          "Chrome Cube/Activation": 9.916666666666739,
+          "Crown/InvulnerableEnd": 10.933333333333456,
+          "Heart Container/TemporaryMaxHealth": 12.10000000000018,
+          "Heart Container/Empower": 12.10000000000018
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "feasible_witness_verified": false,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:9dec5483-f904-4265-a79f-4f55c2fb3954",
+      "split": "train",
+      "name": "run_id:9dec5483-f904-4265-a79f-4f55c2fb3954:r16",
+      "character": "Engineer",
+      "round": 16,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 290,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 9.0,
+      "class_modifiers": {
+        "stamina": 9.0
+      },
+      "items": [
+        {
+          "id": "Engineer Box",
+          "gems": [],
+          "at": [
+            0,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            4,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": [],
+          "at": [
+            0,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            4,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            4,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            2,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            2,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            6,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            6,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Holy Spear",
+          "gems": [],
+          "at": [
+            3,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": [],
+          "at": [
+            4,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Heart Container",
+          "gems": [],
+          "at": [
+            3,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "False Life",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Crown",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": [],
+          "at": [
+            4,
+            1
+          ],
+          "r": 180
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Battery",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 270
+        },
+        {
+          "id": "Battery",
+          "gems": [],
+          "at": [
+            5,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Battery",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 270
+        },
+        {
+          "id": "Battery",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 270
+        },
+        {
+          "id": "Flawed Topaz",
+          "gems": [],
+          "at": [
+            3,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Coil",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Coil",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Coil",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Resistor",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Resistor",
+          "gems": [],
+          "at": [
+            1,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Bismuth Cube",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 270
+        },
+        {
+          "id": "Gold Cube",
+          "gems": [],
+          "at": [
+            5,
+            5
+          ],
+          "r": 270
+        },
+        {
+          "id": "Chrome Cube",
+          "gems": [],
+          "at": [
+            6,
+            5
+          ],
+          "r": 270
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            0,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Helm",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Helm",
+          "gems": [],
+          "at": [
+            6,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Box of Riches",
+          "gems": [],
+          "at": [
+            0,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Box of Riches",
+          "gems": [],
+          "at": [
+            5,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Customer Card",
+          "gems": [],
+          "at": [
+            5,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Potion",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Health Potion",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 270
+        },
+        {
+          "id": "Mana Potion",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Mana Potion",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawless Topaz",
+          "gems": [],
+          "at": [
+            1,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": [],
+          "at": [
+            3,
+            1
+          ],
+          "r": 270
+        },
+        {
+          "id": "Coil",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Resistor",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Mastery",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "King Crown",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": [],
+          "at": [
+            3,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "Coil",
+          "gems": [],
+          "at": [
+            2,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Plastic Cube",
+          "gems": [],
+          "at": [
+            6,
+            2
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [],
+      "group": "run:9dec5483-f904-4265-a79f-4f55c2fb3954",
+      "date": "2026-10-08",
+      "rating": 477.658946,
+      "prior_wins": 10,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.06818181818181818,
+    "mean_margin": -0.744231960628981,
+    "eval_count": 44,
+    "surr_score": 1.4003514051437378,
+    "origin": "bag_seam_anchor",
+    "lns_rounds": 6,
+    "unique_seen": 347,
+    "total_sims": 768,
+    "elapsed_s": 27.960403250006493,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.03125
+  },
+  "reference_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "win_rate": 0.171875
+  },
+  "representatives": [],
+  "panel_metadata": {
+    "available_groups": 149,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 12
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:7abbc2a5-8faf-48c0-b0e2-7b15d3eac298:r16",
+      2545249468
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r16",
+      2545249469
+    ],
+    [
+      "run_id:4f07f1fd-c48e-41c2-9f58-baa2b2ea3471:r16",
+      2545249470
+    ],
+    [
+      "run_id:aafc6f15-8950-4a5a-bb19-15a06071db0f:r16",
+      2545249471
+    ],
+    [
+      "run_id:a671775a-98a3-4c0e-ab38-d26984b36159:r16",
+      2545249472
+    ],
+    [
+      "run_id:341f9f09-8ec0-4203-a73c-cd2f42dc9d2a:r16",
+      2545249473
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r16",
+      2545249474
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r16",
+      2545249475
+    ],
+    [
+      "run_id:738815cb-3c83-49f4-bb15-91350f6cfc7b:r16",
+      2545249476
+    ],
+    [
+      "run_id:c70a3fe6-f8a3-42db-a8f7-54f8ad714bcb:r16",
+      2545249477
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r16",
+      2545249478
+    ],
+    [
+      "run_id:d3b17e25-a517-463f-bac1-9ff423b2991d:r16",
+      2545249479
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249480
+    ],
+    [
+      "run_id:61aeea7f-b73c-4433-a051-8cefb50127ce:r16",
+      2545249481
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r16",
+      2545249482
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r16",
+      2545249483
+    ],
+    [
+      "run_id:76f7aa9c-9702-44c4-aca0-5e64683b96a7:r16",
+      2545249484
+    ],
+    [
+      "run_id:449d7f95-c8ed-4e59-934e-204f213386c0:r16",
+      2545249485
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r16",
+      2545249486
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249487
+    ],
+    [
+      "run_id:0b5ff6d0-04d5-441b-b062-7dfb4910f302:r16",
+      2545249488
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r16",
+      2545249489
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r16",
+      2545249490
+    ],
+    [
+      "run_id:6ec442c6-4b8c-4348-a5c6-6b8994623f06:r16",
+      2545249491
+    ],
+    [
+      "run_id:f153567f-76d0-47db-bf49-fe848740929f:r16",
+      2545249492
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r16",
+      2545249493
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r16",
+      2545249494
+    ],
+    [
+      "run_id:10dd0282-6fb2-4887-addc-7e82094e028f:r16",
+      2545249495
+    ],
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r16",
+      2545249496
+    ],
+    [
+      "run_id:94e01894-5ba3-4249-a741-933050b512ee:r16",
+      2545249497
+    ],
+    [
+      "run_id:8908b422-4adb-452d-b59d-1c68913dc363:r16",
+      2545249498
+    ],
+    [
+      "run_id:7abbc2a5-8faf-48c0-b0e2-7b15d3eac298:r16",
+      2545249499
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249500
+    ],
+    [
+      "run_id:d7580608-09a9-4415-9b31-edd48074f94c:r16",
+      2545249501
+    ],
+    [
+      "run_id:6ec442c6-4b8c-4348-a5c6-6b8994623f06:r16",
+      2545249502
+    ],
+    [
+      "run_id:761df6da-e7bf-48c3-81e5-def55a82d2aa:r16",
+      2545249503
+    ],
+    [
+      "run_id:4dede2f7-8c17-4b39-85b3-7653a3fa3f3e:r16",
+      2545249504
+    ],
+    [
+      "run_id:a671775a-98a3-4c0e-ab38-d26984b36159:r16",
+      2545249505
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r16",
+      2545249506
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r16",
+      2545249507
+    ],
+    [
+      "run_id:fa282e24-ccb1-4a5d-9a7a-bbaa70ac7d73:r16",
+      2545249508
+    ],
+    [
+      "run_id:6ec442c6-4b8c-4348-a5c6-6b8994623f06:r16",
+      2545249509
+    ],
+    [
+      "run_id:c3ceb18e-dcad-4b0c-a1a6-63c1e3f9e9f0:r16",
+      2545249510
+    ],
+    [
+      "run_id:a1c9e057-637e-4792-a4c1-6d5937f951a2:r16",
+      2545249511
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r16",
+      2545249512
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r16",
+      2545249513
+    ],
+    [
+      "run_id:9b4ce5d3-5d00-4d19-915f-b2ff5bc30bbe:r16",
+      2545249514
+    ],
+    [
+      "run_id:8d2a2597-6669-45d5-8b6c-3a3a27b12464:r16",
+      2545249515
+    ],
+    [
+      "run_id:8b10baf9-115d-440b-9289-aad987d15f89:r16",
+      2545249516
+    ],
+    [
+      "run_id:738815cb-3c83-49f4-bb15-91350f6cfc7b:r16",
+      2545249517
+    ],
+    [
+      "run_id:81becb75-d332-4a9e-948c-83a9c6cd267b:r16",
+      2545249518
+    ],
+    [
+      "run_id:c3ceb18e-dcad-4b0c-a1a6-63c1e3f9e9f0:r16",
+      2545249519
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r16",
+      2545249520
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r16",
+      2545249521
+    ],
+    [
+      "run_id:f6c5f15f-e43e-4c04-95f1-08912b698b6d:r16",
+      2545249522
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r16",
+      2545249523
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r16",
+      2545249524
+    ],
+    [
+      "run_id:c3ceb18e-dcad-4b0c-a1a6-63c1e3f9e9f0:r16",
+      2545249525
+    ],
+    [
+      "run_id:6a11202f-3fc0-49c0-bcba-3664b1e72f6c:r16",
+      2545249526
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r16",
+      2545249527
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r16",
+      2545249528
+    ],
+    [
+      "run_id:621c8faa-7e52-4137-a3fc-07718b6ca2c9:r16",
+      2545249529
+    ],
+    [
+      "run_id:9b4ce5d3-5d00-4d19-915f-b2ff5bc30bbe:r16",
+      2545249530
+    ],
+    [
+      "run_id:4d70c23c-94db-414a-b430-a0334f61c4b7:r16",
+      2545249531
+    ],
+    [
+      "run_id:a671775a-98a3-4c0e-ab38-d26984b36159:r16",
+      2545249532
+    ],
+    [
+      "run_id:9416bcfa-df3b-4ecf-944c-09e78af61c38:r16",
+      2545249533
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r16",
+      2545249534
+    ],
+    [
+      "run_id:a1c9e057-637e-4792-a4c1-6d5937f951a2:r16",
+      2545249535
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r16",
+      2545249536
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r16",
+      2545249537
+    ],
+    [
+      "run_id:c70a3fe6-f8a3-42db-a8f7-54f8ad714bcb:r16",
+      2545249538
+    ],
+    [
+      "run_id:c237238a-4f11-47d6-b33d-aec40706d775:r16",
+      2545249539
+    ],
+    [
+      "run_id:e5dd805a-6bc3-4be9-81f0-15834b493faa:r16",
+      2545249540
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r16",
+      2545249541
+    ],
+    [
+      "run_id:61aeea7f-b73c-4433-a051-8cefb50127ce:r16",
+      2545249542
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r16",
+      2545249543
+    ],
+    [
+      "run_id:c70a3fe6-f8a3-42db-a8f7-54f8ad714bcb:r16",
+      2545249544
+    ],
+    [
+      "run_id:d79266b2-2e2d-4e5b-ae4e-06e4967946bc:r16",
+      2545249545
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r16",
+      2545249546
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r16",
+      2545249547
+    ],
+    [
+      "run_id:4f07f1fd-c48e-41c2-9f58-baa2b2ea3471:r16",
+      2545249548
+    ],
+    [
+      "run_id:9b4ce5d3-5d00-4d19-915f-b2ff5bc30bbe:r16",
+      2545249549
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r16",
+      2545249550
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r16",
+      2545249551
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249552
+    ],
+    [
+      "run_id:81becb75-d332-4a9e-948c-83a9c6cd267b:r16",
+      2545249553
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r16",
+      2545249554
+    ],
+    [
+      "run_id:c70a3fe6-f8a3-42db-a8f7-54f8ad714bcb:r16",
+      2545249555
+    ],
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r16",
+      2545249556
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r16",
+      2545249557
+    ],
+    [
+      "run_id:21d36320-3d50-4bc0-ad78-0919bb1793fd:r16",
+      2545249558
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r16",
+      2545249559
+    ],
+    [
+      "run_id:883927b1-c855-48e3-895c-de77804648e5:r16",
+      2545249560
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r16",
+      2545249561
+    ],
+    [
+      "run_id:a671775a-98a3-4c0e-ab38-d26984b36159:r16",
+      2545249562
+    ],
+    [
+      "run_id:af9b163f-2dd4-4211-aa0a-b8e8b8f4728a:r16",
+      2545249563
+    ],
+    [
+      "run_id:e5dd805a-6bc3-4be9-81f0-15834b493faa:r16",
+      2545249564
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r16",
+      2545249565
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r16",
+      2545249566
+    ],
+    [
+      "run_id:4d70c23c-94db-414a-b430-a0334f61c4b7:r16",
+      2545249567
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r16",
+      2545249568
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r16",
+      2545249569
+    ],
+    [
+      "run_id:4d70c23c-94db-414a-b430-a0334f61c4b7:r16",
+      2545249570
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r16",
+      2545249571
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r16",
+      2545249572
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r16",
+      2545249573
+    ],
+    [
+      "run_id:aafc6f15-8950-4a5a-bb19-15a06071db0f:r16",
+      2545249574
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r16",
+      2545249575
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r16",
+      2545249576
+    ],
+    [
+      "run_id:d3b17e25-a517-463f-bac1-9ff423b2991d:r16",
+      2545249577
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r16",
+      2545249578
+    ],
+    [
+      "run_id:b1048d57-f900-4037-94e8-c0e2a942cbba:r16",
+      2545249579
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249580
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r16",
+      2545249581
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r16",
+      2545249582
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r16",
+      2545249583
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r16",
+      2545249584
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r16",
+      2545249585
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r16",
+      2545249586
+    ],
+    [
+      "run_id:8908b422-4adb-452d-b59d-1c68913dc363:r16",
+      2545249587
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249588
+    ],
+    [
+      "run_id:60c4b31d-6624-434a-919c-538087cf8332:r16",
+      2545249589
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r16",
+      2545249590
+    ],
+    [
+      "run_id:761df6da-e7bf-48c3-81e5-def55a82d2aa:r16",
+      2545249591
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r16",
+      2545249592
+    ],
+    [
+      "run_id:5253976d-f73c-457d-b1fe-00a1555eab29:r16",
+      2545249593
+    ],
+    [
+      "run_id:c3ceb18e-dcad-4b0c-a1a6-63c1e3f9e9f0:r16",
+      2545249594
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r16",
+      2545249595
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r16",
+      3659110429
+    ],
+    [
+      "run_id:6ffa93dd-92eb-40f1-8ade-e63e0062e37f:r16",
+      1309984224
+    ],
+    [
+      "run_id:e05f455c-3a76-4a26-b57f-66bda00ea743:r16",
+      3597769892
+    ]
+  ],
+  "offline_elapsed_s": 22.35257350001484,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

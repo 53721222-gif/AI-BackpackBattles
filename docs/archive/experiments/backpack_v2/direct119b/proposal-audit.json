@@ -1,0 +1,330 @@
+{
+  "R16-18_training_by_seed_and_visit": {
+    "17": [
+      {
+        "v3": 0.4090169270833333,
+        "sampled": 0.2318115234375,
+        "fraction_above_v3": 0.0546875,
+        "best_of_eight_minus_v3_same_32": -0.053548177083333336
+      },
+      {
+        "v3": 0.4078776041666667,
+        "sampled": 0.2421875,
+        "fraction_above_v3": 0.055338541666666664,
+        "best_of_eight_minus_v3_same_32": -0.05078125
+      }
+    ],
+    "29": [
+      {
+        "v3": 0.4090169270833333,
+        "sampled": 0.2330322265625,
+        "fraction_above_v3": 0.050130208333333336,
+        "best_of_eight_minus_v3_same_32": -0.053548177083333336
+      },
+      {
+        "v3": 0.4078776041666667,
+        "sampled": 0.24070231119791666,
+        "fraction_above_v3": 0.048177083333333336,
+        "best_of_eight_minus_v3_same_32": -0.0537109375
+      }
+    ],
+    "43": [
+      {
+        "v3": 0.4090169270833333,
+        "sampled": 0.2281494140625,
+        "fraction_above_v3": 0.048828125,
+        "best_of_eight_minus_v3_same_32": -0.0634765625
+      },
+      {
+        "v3": 0.4078776041666667,
+        "sampled": 0.24001057942708334,
+        "fraction_above_v3": 0.047526041666666664,
+        "best_of_eight_minus_v3_same_32": -0.058268229166666664
+      }
+    ]
+  },
+  "R13-18_inner_screen_template_counts": {
+    "2": {
+      "human_templates": 971,
+      "family_in_library": 427,
+      "exact_in_library": 131,
+      "exact_in_v3": 29,
+      "exact_in_D": 30
+    },
+    "3": {
+      "human_templates": 1192,
+      "family_in_library": 259,
+      "exact_in_library": 33,
+      "exact_in_v3": 5,
+      "exact_in_D": 6
+    },
+    "4": {
+      "human_templates": 966,
+      "family_in_library": 121,
+      "exact_in_library": 9,
+      "exact_in_v3": 1,
+      "exact_in_D": 1
+    }
+  },
+  "frequent_missing_geometry": [
+    {
+      "anchor": "Lightning Staff",
+      "neighbors": [
+        "Coil",
+        "Coil",
+        "Fanny Pack"
+      ],
+      "reserve_empty": false,
+      "count": 12
+    },
+    {
+      "anchor": "Lightning Staff",
+      "neighbors": [
+        "Coil",
+        "Fanny Pack"
+      ],
+      "reserve_empty": false,
+      "count": 12
+    },
+    {
+      "anchor": "Pandamonium",
+      "neighbors": [
+        "Blueberries",
+        "Blueberries"
+      ],
+      "reserve_empty": false,
+      "count": 12
+    },
+    {
+      "anchor": "Pandamonium",
+      "neighbors": [
+        "Blueberries",
+        "Blueberries",
+        "Blueberries"
+      ],
+      "reserve_empty": false,
+      "count": 12
+    },
+    {
+      "anchor": "Sun Armor",
+      "neighbors": [
+        "Flame",
+        "Flame"
+      ],
+      "reserve_empty": false,
+      "count": 12
+    },
+    {
+      "anchor": "Sun Armor",
+      "neighbors": [
+        "Flame",
+        "Flame",
+        "Flame"
+      ],
+      "reserve_empty": false,
+      "count": 12
+    },
+    {
+      "anchor": "Double Axe",
+      "neighbors": [
+        "Fanny Pack",
+        "Fanny Pack"
+      ],
+      "reserve_empty": false,
+      "count": 10
+    },
+    {
+      "anchor": "Double Axe",
+      "neighbors": [
+        "Fanny Pack",
+        "Fanny Pack",
+        "Fanny Pack"
+      ],
+      "reserve_empty": false,
+      "count": 10
+    },
+    {
+      "anchor": "Holy Spear",
+      "neighbors": [
+        "Fanny Pack"
+      ],
+      "reserve_empty": true,
+      "count": 7
+    },
+    {
+      "anchor": "King of the Bling",
+      "neighbors": [
+        "Magic Ring",
+        "Superior Ring"
+      ],
+      "reserve_empty": false,
+      "count": 7
+    },
+    {
+      "anchor": "Battery",
+      "neighbors": [
+        "Coil",
+        "Engineer Box"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    },
+    {
+      "anchor": "Dark Lantern",
+      "neighbors": [
+        "Flame",
+        "Flame"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    }
+  ],
+  "frequent_missing_item_combinations": [
+    {
+      "anchor": "Blueberries",
+      "neighbors": [
+        "Chili Pepper"
+      ],
+      "reserve_empty": false,
+      "count": 7
+    },
+    {
+      "anchor": "Battery",
+      "neighbors": [
+        "Charge Splitter"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    },
+    {
+      "anchor": "Deer Totem",
+      "neighbors": [
+        "Blueberries",
+        "Blueberries",
+        "Cheese Goobert"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    },
+    {
+      "anchor": "Deer Totem",
+      "neighbors": [
+        "Blueberries",
+        "Cheese Goobert"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    },
+    {
+      "anchor": "Double Rainbow",
+      "neighbors": [
+        "Charge Splitter",
+        "Coil",
+        "Mana Potion"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    },
+    {
+      "anchor": "Mana Crystal",
+      "neighbors": [
+        "Cap of Brilliance",
+        "Coil"
+      ],
+      "reserve_empty": false,
+      "count": 6
+    },
+    {
+      "anchor": "Mana Crystal",
+      "neighbors": [
+        "Cap of Brilliance",
+        "Coil",
+        "Coil"
+      ],
+      "reserve_empty": false,
+      "count": 5
+    },
+    {
+      "anchor": "Amulet of Steel",
+      "neighbors": [
+        "Charge Splitter"
+      ],
+      "reserve_empty": false,
+      "count": 4
+    },
+    {
+      "anchor": "Deer Totem",
+      "neighbors": [
+        "Blueberries",
+        "Cheese Goobert",
+        "Fanny Pack"
+      ],
+      "reserve_empty": false,
+      "count": 4
+    },
+    {
+      "anchor": "Double Rainbow",
+      "neighbors": [
+        "Coil",
+        "Mana Potion"
+      ],
+      "reserve_empty": false,
+      "count": 4
+    },
+    {
+      "anchor": "Gloves of Haste",
+      "neighbors": [
+        "Staff of Fire"
+      ],
+      "reserve_empty": false,
+      "count": 4
+    },
+    {
+      "anchor": "Holy Spear",
+      "neighbors": [
+        "Fanny Pack",
+        "Sun Armor"
+      ],
+      "reserve_empty": false,
+      "count": 4
+    }
+  ],
+  "controlled_spear_placement": [
+    {
+      "herb_at": [
+        1,
+        2
+      ],
+      "spear_at": [
+        2,
+        2
+      ],
+      "effective_empty_stars": 3,
+      "log_odds_place_vs_store": 2.266342878341675
+    },
+    {
+      "herb_at": [
+        1,
+        3
+      ],
+      "spear_at": [
+        2,
+        2
+      ],
+      "effective_empty_stars": 4,
+      "log_odds_place_vs_store": 2.266342878341675
+    }
+  ],
+  "inner_online_final_origin": {
+    "hub_repack": 2,
+    "hole_punch": 6,
+    "gem_detach": 2,
+    "gem_swap": 4,
+    "relocate_k": 1,
+    "star_reclaim": 3,
+    "gem_attach": 1,
+    "policy_restart": 1,
+    "bag_lns": 4
+  },
+  "definition": "One unique mined template per human board. Exact includes relative offsets, orientation and reserved cells. Equivalent rotations can count as different templates. Family ignores coordinates and orientation. Coverage is descriptive, not a win-rate reward."
+}

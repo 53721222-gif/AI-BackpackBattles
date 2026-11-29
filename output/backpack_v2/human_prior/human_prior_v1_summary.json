@@ -1,0 +1,22 @@
+{
+  "wall_s": 231.5161688340595,
+  "best_epoch": 6,
+  "val_metrics": {
+    "n_boards": 4949,
+    "wins_mae": 2.40223031712195,
+    "wins_corr": 0.5714826672009582,
+    "r18_auc": 0.7386151740096435,
+    "add_top1_of_16": 0.6508178844056707,
+    "add_top3_of_16": 0.8820065430752454,
+    "sell_auc": 0.8613659431848688
+  },
+  "sanity_diagnostic": {
+    "master_val_r14p_mean": 0.808923544569148,
+    "master_val_r14p_n": 180,
+    "v6_conf_alive_last_mean": 0.5741663922866186,
+    "v6_conf_alive_n": 9,
+    "v6_conf_fail_last_mean": 0.1627665417889754,
+    "v6_conf_fail_n": 15
+  },
+  "checkpoint": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/human_prior/human_prior_v1.pt"
+}

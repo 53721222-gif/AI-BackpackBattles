@@ -1,0 +1,56 @@
+{
+  "protected_files": 16518,
+  "all_protected_unchanged": true,
+  "old_sources_changed": [
+    "backpack_v2/buy_ppo_features.py",
+    "backpack_v2/buy_ppo_model.py",
+    "backpack_v2/shop_runtime.py"
+  ],
+  "old_sources_count": 107,
+  "kernel_sha256": "1593d2fff38360f997799df75710c4b70291a1f95a7f361867a32f455e4791e0",
+  "final_sources_match_resume_spec": true,
+  "buying_training_sources_unchanged": true,
+  "original_shop_binding_patch": {
+    "reason": "Bind exact oracle/Items/Item.gd:5398 gainsBuffs for original bag removal callback",
+    "completed_games": 6528,
+    "replayed_batch": 103,
+    "old_runtime_sha": "436df5809363242ac9a4f31d1b113f304f4ef198b1caefe7bc76e2daf395acc6",
+    "new_runtime_sha": "64031a4a81f1b506c313eef71bdc0fe9a7895e9bbf75747ee0efd0a2edb058f0",
+    "old_checkpoint": {
+      "checkpoint": "checkpoints/update-102.pt",
+      "sha256": "12b3cfdf834ded7d313bff8fad68b751f14957aed50e7631dfe3ee9089ca868c"
+    },
+    "new_checkpoint": {
+      "checkpoint": "checkpoints/update-102-original-binding.pt",
+      "sha256": "e97843a721cc36d454dcb25745ad12522d3347bc5bf0d33553d2ed92b3ad507e"
+    },
+    "only_metadata_spec_hash_changed": true,
+    "model_optimizer_all_rng_exact": true,
+    "protocol_otherwise_identical": true,
+    "original_checkpoint_unchanged": true
+  },
+  "hardcoded_item_name_hits": [],
+  "whole_game_groups": {
+    "training": 592,
+    "monitor": 171,
+    "confirmation": 673,
+    "search": 882
+  },
+  "whole_game_groups_disjoint": true,
+  "audited_games": 8216,
+  "actual_fights": 80902,
+  "action_audit": {
+    "repeated_switches": 0,
+    "immediate_inverse_pairs": 0,
+    "budget_forced_ends": 4168,
+    "economic_cap_rounds": 13083,
+    "switch_cap_rounds": 2,
+    "hard_cap_rounds": 0,
+    "total_actions_ge_12_rounds": 36406
+  },
+  "successful_two": 19057,
+  "successful_three_plus": 225,
+  "errors": [],
+  "silver_training": false,
+  "placement_feedback": false
+}

@@ -623,7 +623,8 @@ class GDCoreEngine:
                  keyed_cleanse_biggest_first: bool = False,
                  _r5_warm: bool = False,
                  _r5_warm_gate: int = 25000,
-                 formal_ev_gate: int = 25000):
+                 formal_ev_gate: int = 25000,
+                 native_activation_order: bool = False):
         # ★ np21-R5 双执行拓扑（py 腿镜像，真源 = gd_core_test/OracleAlignBattle.gd
         #   R5_DUAL_EXEC 表 + 注入段，逐点同步；机理与语料证据链见该处注释）：
         #   r5_dual_exec={"warm_event_gate": 25000} 时，正式装配前先用同 case
@@ -639,6 +640,9 @@ class GDCoreEngine:
         #       hasFatigueStarted 自 t=0 即真；值不敏感——t=14 startFatigue
         #       照常复位 0）。
         #   _r5_warm/_r5_warm_gate 为内部递归参数（暖场实例专用），外部不传。
+        if native_activation_order and (p_activation_order is not None or o_activation_order is not None
+                                        or r5_dual_exec or not reseed_after_player_character):
+            raise ValueError('native activation order requires cold reseeded assembly')
         self._r5_journal: List[tuple] = []
         self._r5_fatigue = 0
         self._r5_warm_pkg = None
@@ -694,6 +698,11 @@ class GDCoreEngine:
         self.item_db = item_db or {}
         k = kernel()
         data = runtime_data()
+        # Production scoring must not inherit Math::rand()/instance-id state
+        # from a prior fight in a persistent worker. The oracle alignment branch
+        # below still rebinds at its documented activation boundary.
+        from gd_core_py._rt import _bind_battle
+        _bind_battle(int(seed))
         self._data = data
         self._K = k
         self.warnings: List[str] = []
@@ -856,6 +865,13 @@ class GDCoreEngine:
             self.combat = combat
         self._o_items = self._build_side(ctx, o, opponent_lineup, owner.Opponent,
                                          o_gem_lens)
+        # Explicit corpus battle-start stamina is restored after addToInventory,
+        # which otherwise counts Stamina Sacks a second time on the player side.
+        for character, lineup in ((p, player_lineup), (o, opponent_lineup)):
+            if lineup.get("snapshot_stamina") is not None:
+                character.baseMaxStamina = float(lineup.get("base_max_stamina", 5))
+                character.maxStamina = float(lineup["snapshot_stamina"])
+                character.fillUpStamina()
         # 物品要在 combat.setup() 之后装（既有路径由上方 else 分支保证；
         # 神谕路径 ctx.player/ctx.combat 先绑定，op6 语义不变）；startBattle 再兜住双方
         # ★ 激活顺序直通（受控神谕对齐路径）：原版开战前的 shuffle 走引擎全局链
@@ -923,7 +939,17 @@ class GDCoreEngine:
             # t=14 startFatigue 照常复位 0，仅经 hasFatigueStarted 面可观测）
             if _wctx.combat is not None:
                 self._r5_fatigue = int(_wctx.combat.fatigue_counter)
-        if p_activation_order is not None or o_activation_order is not None:
+        if native_activation_order:
+            from gd_core_py._rt import _bind_battle, _shuffle
+            from .godot_order import sort_custom
+
+            _bind_battle(int(self._seed))
+            player_items, opponent_items = list(self._p_items), list(self._o_items)
+            for items in (player_items, opponent_items):
+                _shuffle(items)
+                sort_custom(items, key=lambda item: -item.getTriggerPriority())
+            combat.startBattle(player_items, opponent_items, True)
+        elif p_activation_order is not None or o_activation_order is not None:
             if (p_activation_order is None or o_activation_order is None
                     or sorted(p_activation_order) != list(range(len(self._p_items)))
                     or sorted(o_activation_order) != list(range(len(self._o_items)))):
@@ -1148,7 +1174,10 @@ class GDCoreEngine:
 
     # ── 运行 ──
 
-    def run(self):
+    def run(self, wall_deadline=None):
+        # A caller may cancel an incomplete simulation without assigning a
+        # winner. The default path and physics/RNG sequence remain unchanged.
+        import time
         d = self._K["CoreContext"].PHYSICS_DELTA
         # ★ np43 T0 预载（键控镜像 gd_core_test/OracleAlignBattle.gd 注入段）：
         #   开战前逐次 += PHYSICS_DELTA 共 K 次，与神谕录制进程暖场段的 Util.time
@@ -1166,6 +1195,8 @@ class GDCoreEngine:
         # 用 formal_ev_gate 对位抬闸（录制工件对位）；其余场维持 M12 常数 25000。
         _gate = self._r5_warm_gate if self._r5_warm_flag else self._formal_ev_gate
         while not self.combat.fight_ended and ticks < MAX_TICKS:
+            if wall_deadline is not None and ticks % 16 == 0 and time.monotonic() >= wall_deadline:
+                raise TimeoutError('combat wall-clock budget exhausted')
             self.combat.physicsTick(d)
             ticks += 1
             if len(self.log.events) > _gate:

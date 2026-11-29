@@ -1,0 +1,6938 @@
+{
+  "seed": 316446502,
+  "loadout": 1,
+  "purpose": "teacher_monitor",
+  "mode": "evaluation",
+  "turns": [
+    {
+      "round": 1,
+      "before": {
+        "round": 1,
+        "wins": 0,
+        "losses": 0,
+        "hearts": 5,
+        "gold": 13,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 0
+      },
+      "combat": {
+        "round": 1,
+        "seed": 785182240,
+        "live_deferred": true,
+        "won": true,
+        "combat_time": 8.51666666666667,
+        "player_hp": 2.0,
+        "opponent_hp": 0.0,
+        "hearts_after": 5,
+        "wins_after": 1,
+        "terminated": false
+      },
+      "reward": 1.0,
+      "battle_reward": 1.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 17,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Shiny Shell",
+            "is_bag": false,
+            "original_price": 2,
+            "rarity": 0,
+            "price": 1,
+            "coverage": 12,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 17,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Lump of Coal",
+            "is_bag": false,
+            "original_price": 2,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 12,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "active_fusions",
+            "active_fusions": [
+              {
+                "center_uid": "Reaper:316446502:4",
+                "ingredient_uids": [
+                  "Reaper:316446502:9"
+                ]
+              }
+            ]
+          },
+          "legal_count": 17,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "fusion",
+            "group": [
+              "Reaper:316446502:4",
+              [
+                "Reaper:316446502:9"
+              ]
+            ]
+          },
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 13,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 2,
+            "switches": 1,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 17,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 3,
+            "switches": 1,
+            "total": 4,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 12,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 17,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 4,
+            "switches": 1,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Broom",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 12,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 13,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 5,
+            "switches": 1,
+            "total": 6,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 1.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.4564791669836268,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": {
+          "candidate_won": true,
+          "fights_per_board": 4,
+          "selected_for_constraints": false
+        },
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [
+        {
+          "center_uid": "Reaper:316446502:4",
+          "ingredient_uids": [
+            "Reaper:316446502:9"
+          ]
+        }
+      ],
+      "pending_fusions": [
+        {
+          "base": "Reaper:316446502:4",
+          "ingredients": [
+            "Reaper:316446502:9"
+          ],
+          "priority": 1,
+          "fused": "Torch"
+        }
+      ],
+      "successful_fusions": [
+        {
+          "round": 2,
+          "event": "fusion",
+          "base": "Wooden Sword",
+          "ingredients": [
+            "Lump of Coal"
+          ],
+          "catalysts": [],
+          "fused": "Torch",
+          "generated": true
+        }
+      ],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r1",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 1,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 25,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 0,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Broom",
+            "gems": [],
+            "instance_id": "Reaper:316446502:13",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Wooden Sword",
+            "gems": [],
+            "instance_id": "Reaper:316446502:4",
+            "fusion_locked": false,
+            "at": [
+              3,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shiny Shell",
+            "gems": [],
+            "instance_id": "Reaper:316446502:8",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 180
+          },
+          {
+            "id": "Lump of Coal",
+            "gems": [],
+            "instance_id": "Reaper:316446502:9",
+            "fusion_locked": false,
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stamina_failure": 0.0,
+      "budget": {
+        "economic": 5,
+        "switches": 1,
+        "total": 6,
+        "inventory_epoch": 4,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:9a31caeb1cfb871233c6bc03",
+      "opponent_group": "run:2522521a-c9ae-4f0a-bccc-b6643e95a19d"
+    },
+    {
+      "round": 2,
+      "before": {
+        "round": 2,
+        "wins": 1,
+        "losses": 0,
+        "hearts": 5,
+        "gold": 14,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 1
+      },
+      "combat": {
+        "round": 2,
+        "seed": 631398358,
+        "live_deferred": true,
+        "won": true,
+        "combat_time": 17.000000000000316,
+        "player_hp": 30.0,
+        "opponent_hp": 0.0,
+        "hearts_after": 5,
+        "wins_after": 2,
+        "terminated": false
+      },
+      "reward": 1.0,
+      "battle_reward": 1.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 20,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Garlic",
+            "is_bag": false,
+            "original_price": 2,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 16,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 1
+          },
+          "legal_count": 19,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Amulet Unidentified",
+            "is_bag": false,
+            "original_price": 6,
+            "rarity": 1,
+            "price": 3,
+            "coverage": 16,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 18,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 22,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 3,
+            "switches": 0,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 16,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 20,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 4,
+            "switches": 0,
+            "total": 4,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 1.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.500996916089207,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [],
+      "pending_fusions": [],
+      "successful_fusions": [],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r2",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 2,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 35,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 1,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Broom",
+            "gems": [],
+            "instance_id": "Reaper:316446502:13",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Torch",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:16",
+            "fusion_locked": true,
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              1,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shiny Shell",
+            "gems": [],
+            "instance_id": "Reaper:316446502:8",
+            "fusion_locked": true,
+            "at": [
+              5,
+              4
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.06888888888889232,
+        0.0
+      ],
+      "stamina_failure": 0.0,
+      "budget": {
+        "economic": 4,
+        "switches": 0,
+        "total": 4,
+        "inventory_epoch": 3,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:cf5695283786ea0b42a6b972",
+      "opponent_group": "run:ff950a7d-5518-4a63-8879-e5528a3ea451"
+    },
+    {
+      "round": 3,
+      "before": {
+        "round": 3,
+        "wins": 2,
+        "losses": 0,
+        "hearts": 5,
+        "gold": 19,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 2
+      },
+      "combat": {
+        "round": 3,
+        "seed": 731110651,
+        "live_deferred": true,
+        "won": false,
+        "combat_time": 7.999999999999977,
+        "player_hp": 0.0,
+        "opponent_hp": 19.0,
+        "hearts_after": 4,
+        "wins_after": 2,
+        "terminated": false
+      },
+      "reward": 0.0,
+      "battle_reward": 0.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 4
+          },
+          "legal_count": 18,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Extra Bags",
+            "is_bag": false,
+            "original_price": 5,
+            "rarity": 5,
+            "price": 3,
+            "coverage": 20,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 24,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 24,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Fanny Pack",
+            "is_bag": true,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 3,
+            "coverage": 20,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 23,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 3,
+            "switches": 0,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 1
+          },
+          "legal_count": 25,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 4,
+            "switches": 0,
+            "total": 4,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Healing Herbs",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 20,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 24,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 5,
+            "switches": 0,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Pan",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 20,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "active_fusions",
+            "active_fusions": [
+              {
+                "center_uid": "Reaper:316446502:13",
+                "ingredient_uids": [
+                  "Reaper:316446502:46"
+                ]
+              }
+            ]
+          },
+          "legal_count": 24,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 6,
+            "switches": 0,
+            "total": 6,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "fusion",
+            "group": [
+              "Reaper:316446502:13",
+              [
+                "Reaper:316446502:46"
+              ]
+            ]
+          },
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 21,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 6,
+            "switches": 1,
+            "total": 7,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.4959033749764785,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [
+        {
+          "center_uid": "Reaper:316446502:13",
+          "ingredient_uids": [
+            "Reaper:316446502:46"
+          ]
+        }
+      ],
+      "pending_fusions": [
+        {
+          "base": "Reaper:316446502:13",
+          "ingredients": [
+            "Reaper:316446502:46"
+          ],
+          "priority": 2,
+          "fused": "Shovel"
+        }
+      ],
+      "successful_fusions": [
+        {
+          "round": 4,
+          "event": "fusion",
+          "base": "Broom",
+          "ingredients": [
+            "Pan"
+          ],
+          "catalysts": [],
+          "fused": "Shovel",
+          "generated": true
+        }
+      ],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r3",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 3,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 45,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 2,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              2,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Pan",
+            "gems": [],
+            "instance_id": "Reaper:316446502:46",
+            "fusion_locked": false,
+            "at": [
+              3,
+              4
+            ],
+            "r": 180
+          },
+          {
+            "id": "Torch",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:16",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              4,
+              2
+            ],
+            "r": 270
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shiny Shell",
+            "gems": [],
+            "instance_id": "Reaper:316446502:8",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:44",
+            "fusion_locked": true,
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Broom",
+            "gems": [],
+            "instance_id": "Reaper:316446502:13",
+            "fusion_locked": false,
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7999999999999996,
+        0.0
+      ],
+      "stamina_failure": 0.006666666666666643,
+      "budget": {
+        "economic": 6,
+        "switches": 1,
+        "total": 7,
+        "inventory_epoch": 4,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:6abc19327da6914fb3a11e16",
+      "opponent_group": "run:c5035eab-d14b-47b8-9ac7-3b9026a7c59f"
+    },
+    {
+      "round": 4,
+      "before": {
+        "round": 4,
+        "wins": 2,
+        "losses": 1,
+        "hearts": 4,
+        "gold": 13,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 3
+      },
+      "combat": {
+        "round": 4,
+        "seed": 2011460802,
+        "live_deferred": true,
+        "won": true,
+        "combat_time": 24.016666666666584,
+        "player_hp": 35.0,
+        "opponent_hp": 0.0,
+        "hearts_after": 4,
+        "wins_after": 3,
+        "terminated": false
+      },
+      "reward": 1.0,
+      "battle_reward": 1.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 26,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 22,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 25,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 27,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Garlic",
+            "is_bag": false,
+            "original_price": 2,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 22,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 26,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 3,
+            "switches": 0,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 4,
+            "switches": 0,
+            "total": 4,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Healing Herbs",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 22,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 26,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 5,
+            "switches": 0,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 6,
+            "switches": 0,
+            "total": 6,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Wooden Buckler",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 22,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 4,
+            "locked": true
+          },
+          "legal_count": 23,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 7,
+            "switches": 0,
+            "total": 7,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              4,
+              "Reaper:316446502:68"
+            ]
+          },
+          "context": {
+            "item": "Fly Agaric",
+            "is_bag": false,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 3,
+            "coverage": 22,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 22,
+          "entropy": 0.0,
+          "step": 8,
+          "ledger": {
+            "economic": 7,
+            "switches": 1,
+            "total": 8,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 1.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.6104503340320662,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [],
+      "pending_fusions": [],
+      "successful_fusions": [],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r4",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 4,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 55,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 2,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shovel",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:48",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Torch",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:16",
+            "fusion_locked": true,
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Wooden Buckler",
+            "gems": [],
+            "instance_id": "Reaper:316446502:67",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:44",
+            "fusion_locked": true,
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:61",
+            "fusion_locked": true,
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shiny Shell",
+            "gems": [],
+            "instance_id": "Reaper:316446502:8",
+            "fusion_locked": true,
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.736666666666665,
+        0.0
+      ],
+      "stamina_failure": 0.006481481481481656,
+      "budget": {
+        "economic": 7,
+        "switches": 1,
+        "total": 8,
+        "inventory_epoch": 4,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:a1486a9b9dd1f5f89c263bef",
+      "opponent_group": "run:51885820-2b7d-42bf-b45a-f3608e809af2"
+    },
+    {
+      "round": 5,
+      "before": {
+        "round": 5,
+        "wins": 3,
+        "losses": 1,
+        "hearts": 4,
+        "gold": 11,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 4
+      },
+      "combat": {
+        "round": 5,
+        "seed": 285110138,
+        "live_deferred": true,
+        "won": false,
+        "combat_time": 14.400000000000295,
+        "player_hp": 0.0,
+        "opponent_hp": 36.0,
+        "hearts_after": 3,
+        "wins_after": 3,
+        "terminated": false
+      },
+      "reward": 0.0,
+      "battle_reward": 0.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 31,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Health Potion",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 1,
+            "price": 2,
+            "coverage": 26,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "active_fusions",
+            "active_fusions": [
+              {
+                "center_uid": "Reaper:316446502:8",
+                "ingredient_uids": [
+                  "Reaper:316446502:73"
+                ]
+              }
+            ]
+          },
+          "legal_count": 32,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "fusion",
+            "group": [
+              "Reaper:316446502:8",
+              [
+                "Reaper:316446502:73"
+              ]
+            ]
+          },
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 1,
+            "switches": 1,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 26,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 4,
+            "locked": false
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 2,
+            "switches": 1,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              4,
+              "Reaper:316446502:68"
+            ]
+          },
+          "context": {
+            "item": "Fly Agaric",
+            "is_bag": false,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 3,
+            "coverage": 26,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 4
+          },
+          "legal_count": 27,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 2,
+            "switches": 2,
+            "total": 4,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Fly Agaric",
+            "is_bag": false,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 3,
+            "coverage": 26,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 25,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 3,
+            "switches": 2,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 0,
+            "locked": true
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 4,
+            "switches": 2,
+            "total": 6,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              0,
+              "Reaper:316446502:74"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 26,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 27,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 4,
+            "switches": 3,
+            "total": 7,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 1,
+            "locked": true
+          },
+          "legal_count": 26,
+          "entropy": 0.0,
+          "step": 8,
+          "ledger": {
+            "economic": 5,
+            "switches": 3,
+            "total": 8,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              1,
+              "Reaper:316446502:79"
+            ]
+          },
+          "context": {
+            "item": "Corrupted Crystal",
+            "is_bag": false,
+            "original_price": 7,
+            "rarity": 2,
+            "price": 7,
+            "coverage": 26,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 25,
+          "entropy": 0.0,
+          "step": 9,
+          "ledger": {
+            "economic": 5,
+            "switches": 4,
+            "total": 9,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.6399673749692738,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": {
+          "candidate_won": true,
+          "fights_per_board": 4,
+          "selected_for_constraints": false
+        },
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [
+        {
+          "center_uid": "Reaper:316446502:8",
+          "ingredient_uids": [
+            "Reaper:316446502:73"
+          ]
+        }
+      ],
+      "pending_fusions": [
+        {
+          "base": "Reaper:316446502:8",
+          "ingredients": [
+            "Reaper:316446502:73"
+          ],
+          "priority": 2,
+          "fused": "Shelly"
+        }
+      ],
+      "successful_fusions": [
+        {
+          "round": 6,
+          "event": "fusion",
+          "base": "Shiny Shell",
+          "ingredients": [
+            "Health Potion"
+          ],
+          "catalysts": [],
+          "fused": "Shelly",
+          "generated": true
+        }
+      ],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r5",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 5,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 70,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 3,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shiny Shell",
+            "gems": [],
+            "instance_id": "Reaper:316446502:8",
+            "fusion_locked": false,
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Health Potion",
+            "gems": [],
+            "instance_id": "Reaper:316446502:73",
+            "fusion_locked": false,
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shovel",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:48",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Wooden Buckler",
+            "gems": [],
+            "instance_id": "Reaper:316446502:67",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone",
+            "gems": [],
+            "instance_id": "Reaper:316446502:69",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:61",
+            "fusion_locked": true,
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 270
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Torch",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:16",
+            "fusion_locked": true,
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 270
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:44",
+            "fusion_locked": true,
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4062500000000004,
+        0.0
+      ],
+      "stamina_failure": 0.0022727272727273455,
+      "budget": {
+        "economic": 5,
+        "switches": 4,
+        "total": 9,
+        "inventory_epoch": 3,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:e54c52c48b15fe0f18fb4dfc",
+      "opponent_group": "run:17a9d6ab-a80f-4a1e-8a63-31673e747f42"
+    },
+    {
+      "round": 6,
+      "before": {
+        "round": 6,
+        "wins": 3,
+        "losses": 2,
+        "hearts": 3,
+        "gold": 11,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 5
+      },
+      "combat": {
+        "round": 6,
+        "seed": 2134225194,
+        "live_deferred": true,
+        "won": false,
+        "combat_time": 22.40000000000001,
+        "player_hp": 0.0,
+        "opponent_hp": 52.0,
+        "hearts_after": 2,
+        "wins_after": 3,
+        "terminated": false
+      },
+      "reward": 0.0,
+      "battle_reward": 0.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 1
+          },
+          "legal_count": 34,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Corrupted Crystal",
+            "is_bag": false,
+            "original_price": 7,
+            "rarity": 2,
+            "price": 7,
+            "coverage": 30,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 33,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Stamina Sack",
+            "is_bag": true,
+            "original_price": 5,
+            "rarity": 2,
+            "price": 3,
+            "coverage": 30,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 0,
+            "locked": false
+          },
+          "legal_count": 29,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              0,
+              "Reaper:316446502:74"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 30,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "sell",
+            "location": "items",
+            "index": 11
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 2,
+            "switches": 1,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Stone",
+            "uid": "Reaper:316446502:69",
+            "held_rounds": 1,
+            "original_price": 1,
+            "rarity": 0,
+            "is_bag": false
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 3,
+            "switches": 1,
+            "total": 4,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 30,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 4,
+            "switches": 1,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 1,
+            "locked": true
+          },
+          "legal_count": 29,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 5,
+            "switches": 1,
+            "total": 6,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              1,
+              "Reaper:316446502:94"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 30,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 2,
+            "locked": true
+          },
+          "legal_count": 28,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 5,
+            "switches": 2,
+            "total": 7,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              2,
+              "Reaper:316446502:95"
+            ]
+          },
+          "context": {
+            "item": "Wooden Buckler",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 30,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 0,
+            "locked": true
+          },
+          "legal_count": 27,
+          "entropy": 0.0,
+          "step": 8,
+          "ledger": {
+            "economic": 5,
+            "switches": 3,
+            "total": 8,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              0,
+              "Reaper:316446502:93"
+            ]
+          },
+          "context": {
+            "item": "Ruby Egg",
+            "is_bag": false,
+            "original_price": 10,
+            "rarity": 3,
+            "price": 10,
+            "coverage": 30,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 26,
+          "entropy": 0.0,
+          "step": 9,
+          "ledger": {
+            "economic": 5,
+            "switches": 4,
+            "total": 9,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.5140949579654261,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [],
+      "pending_fusions": [],
+      "successful_fusions": [],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r6",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 6,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 85,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 3,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:86",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shovel",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:48",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Torch",
+            "gems": [
+              "Chipped Emerald"
+            ],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:16",
+            "fusion_locked": true,
+            "at": [
+              1,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Shelly",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:84",
+            "fusion_locked": true,
+            "at": [
+              3,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 270
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              1,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 180
+          },
+          {
+            "id": "Wooden Buckler",
+            "gems": [
+              "Corrupted Crystal"
+            ],
+            "instance_id": "Reaper:316446502:67",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:44",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:61",
+            "fusion_locked": true,
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4255555555555729,
+        0.0
+      ],
+      "stamina_failure": 0.002380952380952457,
+      "budget": {
+        "economic": 5,
+        "switches": 4,
+        "total": 9,
+        "inventory_epoch": 3,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:4f143a8effcfbe7950b12a00",
+      "opponent_group": "run:1350e309-e31c-4e9a-9313-03061e284463"
+    },
+    {
+      "round": 7,
+      "before": {
+        "round": 7,
+        "wins": 3,
+        "losses": 3,
+        "hearts": 2,
+        "gold": 12,
+        "survival": false,
+        "subclass_heart_granted": false,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 6
+      },
+      "combat": {
+        "round": 7,
+        "seed": 537519020,
+        "live_deferred": true,
+        "won": true,
+        "combat_time": 25.066666666666524,
+        "player_hp": 90.0,
+        "opponent_hp": 0.0,
+        "hearts_after": 3,
+        "wins_after": 4,
+        "terminated": false
+      },
+      "reward": 1.0,
+      "battle_reward": 1.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "lock",
+            "slot": 1,
+            "locked": false
+          },
+          "legal_count": 34,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              1,
+              "Reaper:316446502:94"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 33,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 1
+          },
+          "legal_count": 33,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 0,
+            "switches": 1,
+            "total": 1,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 33,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 33,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 1,
+            "switches": 1,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Ruby Egg",
+            "is_bag": false,
+            "original_price": 10,
+            "rarity": 3,
+            "price": 10,
+            "coverage": 33,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "active_fusions",
+            "active_fusions": [
+              {
+                "center_uid": "Reaper:316446502:16",
+                "ingredient_uids": [
+                  "Reaper:316446502:93"
+                ]
+              }
+            ]
+          },
+          "legal_count": 29,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 2,
+            "switches": 1,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "fusion",
+            "group": [
+              "Reaper:316446502:16",
+              [
+                "Reaper:316446502:93"
+              ]
+            ]
+          },
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 2,
+            "locked": false
+          },
+          "legal_count": 26,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 2,
+            "switches": 2,
+            "total": 4,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              2,
+              "Reaper:316446502:95"
+            ]
+          },
+          "context": {
+            "item": "Wooden Buckler",
+            "is_bag": false,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 37,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 25,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 2,
+            "switches": 3,
+            "total": 5,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 1.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.5319372080266476,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [
+        {
+          "center_uid": "Reaper:316446502:16",
+          "ingredient_uids": [
+            "Reaper:316446502:93"
+          ]
+        }
+      ],
+      "pending_fusions": [
+        {
+          "base": "Reaper:316446502:16",
+          "ingredients": [
+            "Reaper:316446502:93"
+          ],
+          "priority": 2,
+          "fused": "Burning Torch"
+        }
+      ],
+      "successful_fusions": [
+        {
+          "round": 8,
+          "event": "fusion",
+          "base": "Torch",
+          "ingredients": [
+            "Ruby Egg"
+          ],
+          "catalysts": [
+            "Ruby Egg"
+          ],
+          "fused": "Burning Torch",
+          "generated": true
+        }
+      ],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r7",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 7,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 100,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 3,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:86",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:94",
+            "fusion_locked": true,
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Torch",
+            "gems": [
+              "Chipped Emerald"
+            ],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:16",
+            "fusion_locked": false,
+            "at": [
+              1,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:44",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:61",
+            "fusion_locked": true,
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:98",
+            "fusion_locked": true,
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": [],
+            "instance_id": "Reaper:316446502:93",
+            "fusion_locked": false,
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              3,
+              4
+            ],
+            "r": 180
+          },
+          {
+            "id": "Shovel",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:48",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Shelly",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:84",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Wooden Buckler",
+            "gems": [
+              "Corrupted Crystal"
+            ],
+            "instance_id": "Reaper:316446502:67",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5911111111111107,
+        0.0
+      ],
+      "stamina_failure": 0.0034722222222223578,
+      "budget": {
+        "economic": 2,
+        "switches": 3,
+        "total": 5,
+        "inventory_epoch": 2,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:3c25b860d9b11c3616c86844",
+      "opponent_group": "run:28f2e0ba-0857-480e-a4ff-ac209605d284"
+    },
+    {
+      "round": 8,
+      "before": {
+        "round": 8,
+        "wins": 4,
+        "losses": 3,
+        "hearts": 3,
+        "gold": 22,
+        "survival": false,
+        "subclass_heart_granted": true,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 7
+      },
+      "combat": {
+        "round": 8,
+        "seed": 1356986488,
+        "live_deferred": true,
+        "won": false,
+        "combat_time": 10.450000000000099,
+        "player_hp": 0.0,
+        "opponent_hp": 80.0,
+        "hearts_after": 2,
+        "wins_after": 4,
+        "terminated": false
+      },
+      "reward": 0.0,
+      "battle_reward": 0.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 32,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Snake",
+            "is_bag": false,
+            "original_price": 10,
+            "rarity": 5,
+            "price": 5,
+            "coverage": 37,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 38,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Fanny Pack",
+            "is_bag": true,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 2,
+            "coverage": 37,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 37,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Villain Sword",
+            "is_bag": false,
+            "original_price": 7,
+            "rarity": 5,
+            "price": 7,
+            "coverage": 37,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 36,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 3,
+            "switches": 0,
+            "total": 3,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 39,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 4,
+            "switches": 0,
+            "total": 4,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Helm",
+            "is_bag": false,
+            "original_price": 7,
+            "rarity": 2,
+            "price": 7,
+            "coverage": 37,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "active_fusions",
+            "active_fusions": [
+              {
+                "center_uid": "Reaper:316446502:115",
+                "ingredient_uids": [
+                  "gem:('Reaper:316446502:67', 0, 'Corrupted Crystal')"
+                ]
+              }
+            ]
+          },
+          "legal_count": 35,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 5,
+            "switches": 0,
+            "total": 5,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "fusion",
+            "group": [
+              "Reaper:316446502:115",
+              [
+                "gem:('Reaper:316446502:67', 0, 'Corrupted Crystal')"
+              ]
+            ]
+          },
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 1,
+            "locked": true
+          },
+          "legal_count": 32,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 5,
+            "switches": 1,
+            "total": 6,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              1,
+              "Reaper:316446502:114"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 39,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 31,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 5,
+            "switches": 2,
+            "total": 7,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 0.999675125000067,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [
+        {
+          "center_uid": "Reaper:316446502:115",
+          "ingredient_uids": [
+            "gem:('Reaper:316446502:67', 0, 'Corrupted Crystal')"
+          ]
+        }
+      ],
+      "pending_fusions": [
+        {
+          "base": "Reaper:316446502:115",
+          "ingredients": [
+            "gem:('Reaper:316446502:67', 0, 'Corrupted Crystal')"
+          ],
+          "priority": 1,
+          "fused": "Evil Cap"
+        }
+      ],
+      "successful_fusions": [
+        {
+          "round": 9,
+          "event": "fusion",
+          "base": "Leather Helm",
+          "ingredients": [
+            "Corrupted Crystal"
+          ],
+          "catalysts": [],
+          "fused": "Evil Cap",
+          "generated": true
+        }
+      ],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r8",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 8,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 115,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 4,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:86",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:94",
+            "fusion_locked": true,
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:110",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Helm",
+            "gems": [],
+            "instance_id": "Reaper:316446502:115",
+            "fusion_locked": false,
+            "at": [
+              2,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Wooden Buckler",
+            "gems": [
+              "Corrupted Crystal"
+            ],
+            "instance_id": "Reaper:316446502:67",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:44",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "instance_id": "Reaper:316446502:61",
+            "fusion_locked": true,
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:98",
+            "fusion_locked": true,
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": [],
+            "instance_id": "Reaper:316446502:93",
+            "fusion_locked": true,
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shovel",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:48",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Shelly",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:84",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Torch",
+            "gems": [
+              "Chipped Emerald"
+            ],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:102",
+            "fusion_locked": true,
+            "at": [
+              1,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Villain Sword",
+            "gems": [],
+            "instance_id": "Reaper:316446502:108",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shiny Shell",
+            "gems": [],
+            "instance_id": "Reaper:316446502:101",
+            "fusion_locked": true,
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Snake",
+            "gems": [],
+            "instance_id": "Reaper:316446502:106",
+            "fusion_locked": true
+          }
+        ],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5374800637958588,
+        0.0
+      ],
+      "stamina_failure": 0.002380952380952436,
+      "budget": {
+        "economic": 5,
+        "switches": 2,
+        "total": 7,
+        "inventory_epoch": 4,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:0afb4f3b2e02dfeca158f89a",
+      "opponent_group": "run:9e15d30a-dacb-430a-8065-5d9217f0a7c2"
+    },
+    {
+      "round": 9,
+      "before": {
+        "round": 9,
+        "wins": 4,
+        "losses": 4,
+        "hearts": 2,
+        "gold": 13,
+        "survival": false,
+        "subclass_heart_granted": true,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 8
+      },
+      "combat": {
+        "round": 9,
+        "seed": 1148489012,
+        "live_deferred": true,
+        "won": true,
+        "combat_time": 8.016666666666644,
+        "player_hp": 130.0,
+        "opponent_hp": 0.0,
+        "hearts_after": 2,
+        "wins_after": 5,
+        "terminated": false
+      },
+      "reward": 1.0,
+      "battle_reward": 1.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 42,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Stamina Sack",
+            "is_bag": true,
+            "original_price": 5,
+            "rarity": 2,
+            "price": 3,
+            "coverage": 39,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 1,
+            "locked": false
+          },
+          "legal_count": 40,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              1,
+              "Reaper:316446502:114"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 4,
+            "coverage": 39,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "sell",
+            "location": "items",
+            "index": 25
+          },
+          "legal_count": 39,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 1,
+            "switches": 1,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Shiny Shell",
+            "uid": "Reaper:316446502:101",
+            "held_rounds": 1,
+            "original_price": 2,
+            "rarity": 0,
+            "is_bag": false
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "sell",
+            "location": "items",
+            "index": 11
+          },
+          "legal_count": 39,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 2,
+            "switches": 1,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Wooden Buckler",
+            "uid": "Reaper:316446502:67",
+            "held_rounds": 5,
+            "original_price": 4,
+            "rarity": 0,
+            "is_bag": false
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 38,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 3,
+            "switches": 1,
+            "total": 4,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 40,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 4,
+            "switches": 1,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Pineapple",
+            "is_bag": false,
+            "original_price": 6,
+            "rarity": 3,
+            "price": 6,
+            "coverage": 39,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 38,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 5,
+            "switches": 1,
+            "total": 6,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Garlic",
+            "is_bag": false,
+            "original_price": 2,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 39,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "sell",
+            "location": "items",
+            "index": 13
+          },
+          "legal_count": 36,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 6,
+            "switches": 1,
+            "total": 7,
+            "inventory_epoch": 5,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Healing Herbs",
+            "uid": "Reaper:316446502:61",
+            "held_rounds": 5,
+            "original_price": 4,
+            "rarity": 0,
+            "is_bag": false
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 36,
+          "entropy": 0.0,
+          "step": 8,
+          "ledger": {
+            "economic": 7,
+            "switches": 1,
+            "total": 8,
+            "inventory_epoch": 6,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 41,
+          "entropy": 0.0,
+          "step": 9,
+          "ledger": {
+            "economic": 8,
+            "switches": 1,
+            "total": 9,
+            "inventory_epoch": 6,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Blood Amulet",
+            "is_bag": false,
+            "original_price": 8,
+            "rarity": 3,
+            "price": 4,
+            "coverage": 39,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 0,
+            "locked": true
+          },
+          "legal_count": 37,
+          "entropy": 0.0,
+          "step": 10,
+          "ledger": {
+            "economic": 9,
+            "switches": 1,
+            "total": 10,
+            "inventory_epoch": 7,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              0,
+              "Reaper:316446502:130"
+            ]
+          },
+          "context": {
+            "item": "Stamina Sack",
+            "is_bag": true,
+            "original_price": 5,
+            "rarity": 2,
+            "price": 3,
+            "coverage": 39,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "sell",
+            "location": "items",
+            "index": 12
+          },
+          "legal_count": 36,
+          "entropy": 0.0,
+          "step": 11,
+          "ledger": {
+            "economic": 9,
+            "switches": 2,
+            "total": 11,
+            "inventory_epoch": 7,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Healing Herbs",
+            "uid": "Reaper:316446502:44",
+            "held_rounds": 6,
+            "original_price": 4,
+            "rarity": 0,
+            "is_bag": false
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 37,
+          "entropy": 0.0,
+          "step": 12,
+          "ledger": {
+            "economic": 10,
+            "switches": 2,
+            "total": 12,
+            "inventory_epoch": 8,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Stamina Sack",
+            "is_bag": true,
+            "original_price": 5,
+            "rarity": 2,
+            "price": 3,
+            "coverage": 39,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "sell",
+            "location": "items",
+            "index": 13
+          },
+          "legal_count": 35,
+          "entropy": 0.0,
+          "step": 13,
+          "ledger": {
+            "economic": 11,
+            "switches": 2,
+            "total": 13,
+            "inventory_epoch": 9,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Shovel",
+            "uid": "Reaper:316446502:48",
+            "held_rounds": 5,
+            "original_price": 8,
+            "rarity": 1,
+            "is_bag": false
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 4,
+          "entropy": 0.0,
+          "step": 14,
+          "ledger": {
+            "economic": 12,
+            "switches": 2,
+            "total": 14,
+            "inventory_epoch": 10,
+            "economic_cap": true,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 1.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.698757917038165,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [],
+      "pending_fusions": [],
+      "successful_fusions": [],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r9",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 9,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 130,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 4,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:86",
+            "fusion_locked": true,
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:94",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:110",
+            "fusion_locked": true,
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:121",
+            "fusion_locked": true,
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:130",
+            "fusion_locked": true,
+            "at": [
+              6,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Villain Sword",
+            "gems": [],
+            "instance_id": "Reaper:316446502:108",
+            "fusion_locked": true,
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Snake",
+            "gems": [],
+            "instance_id": "Reaper:316446502:106",
+            "fusion_locked": true,
+            "at": [
+              3,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Torch",
+            "gems": [
+              "Chipped Emerald"
+            ],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:102",
+            "fusion_locked": true,
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              4,
+              5
+            ],
+            "r": 270
+          },
+          {
+            "id": "Pineapple",
+            "gems": [],
+            "instance_id": "Reaper:316446502:125",
+            "fusion_locked": true,
+            "at": [
+              1,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Shelly",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:84",
+            "fusion_locked": true,
+            "at": [
+              5,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:118",
+            "fusion_locked": true,
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:128",
+            "fusion_locked": true,
+            "at": [
+              6,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:119",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Blood Amulet",
+            "gems": [],
+            "instance_id": "Reaper:316446502:133",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:98",
+            "fusion_locked": true,
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [],
+            "instance_id": "Reaper:316446502:120",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              6,
+              6
+            ],
+            "r": 270
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stamina_failure": 0.0,
+      "budget": {
+        "economic": 12,
+        "switches": 2,
+        "total": 14,
+        "inventory_epoch": 10,
+        "economic_cap": true,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:fb742285a2feccc4430897e6",
+      "opponent_group": "run:727264f3-cbd5-4386-aef1-a257b0614818"
+    },
+    {
+      "round": 10,
+      "before": {
+        "round": 10,
+        "wins": 5,
+        "losses": 4,
+        "hearts": 2,
+        "gold": 22,
+        "survival": false,
+        "subclass_heart_granted": true,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 9
+      },
+      "combat": {
+        "round": 10,
+        "seed": 225550144,
+        "live_deferred": true,
+        "won": false,
+        "combat_time": 20.966666666666757,
+        "player_hp": 0.0,
+        "opponent_hp": 90.0,
+        "hearts_after": 1,
+        "wins_after": 5,
+        "terminated": false
+      },
+      "reward": 0.0,
+      "battle_reward": 0.0,
+      "terminal_bonus": 0.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 37,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 42,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Stamina Sack",
+            "is_bag": true,
+            "original_price": 5,
+            "rarity": 2,
+            "price": 3,
+            "coverage": 45,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 41,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Jynx torquilla",
+            "is_bag": false,
+            "original_price": 6,
+            "rarity": 3,
+            "price": 6,
+            "coverage": 45,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 40,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 3,
+            "switches": 0,
+            "total": 3,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 44,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 4,
+            "switches": 0,
+            "total": 4,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Protective Purse",
+            "is_bag": true,
+            "original_price": 2,
+            "rarity": 4,
+            "price": 1,
+            "coverage": 45,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 3
+          },
+          "legal_count": 43,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 5,
+            "switches": 0,
+            "total": 5,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Fanny Pack",
+            "is_bag": true,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 3,
+            "coverage": 45,
+            "parked_bags": 2
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 42,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 6,
+            "switches": 0,
+            "total": 6,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 0
+          },
+          "legal_count": 46,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 7,
+            "switches": 0,
+            "total": 7,
+            "inventory_epoch": 4,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Unstable Recombobulator",
+            "is_bag": false,
+            "original_price": 6,
+            "rarity": 2,
+            "price": 6,
+            "coverage": 45,
+            "parked_bags": 3
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 40,
+          "entropy": 0.0,
+          "step": 8,
+          "ledger": {
+            "economic": 8,
+            "switches": 0,
+            "total": 8,
+            "inventory_epoch": 5,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        }
+      ],
+      "placement": {
+        "wall_s": 1.576191290980205,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": null,
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [],
+      "pending_fusions": [],
+      "successful_fusions": [],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r10",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 10,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 150,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 5,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              2,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              0,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              3,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:86",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:94",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:110",
+            "fusion_locked": true,
+            "at": [
+              5,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:121",
+            "fusion_locked": true,
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:130",
+            "fusion_locked": true,
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:143",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "instance_id": "Reaper:316446502:145",
+            "fusion_locked": true,
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:148",
+            "fusion_locked": true,
+            "at": [
+              5,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Villain Sword",
+            "gems": [],
+            "instance_id": "Reaper:316446502:108",
+            "fusion_locked": true,
+            "at": [
+              5,
+              7
+            ],
+            "r": 270
+          },
+          {
+            "id": "Snake",
+            "gems": [],
+            "instance_id": "Reaper:316446502:106",
+            "fusion_locked": true,
+            "at": [
+              3,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Burning Torch",
+            "gems": [
+              "Chipped Emerald"
+            ],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:102",
+            "fusion_locked": true,
+            "at": [
+              6,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [],
+            "instance_id": "Reaper:316446502:120",
+            "fusion_locked": true,
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              5,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Pineapple",
+            "gems": [],
+            "instance_id": "Reaper:316446502:125",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Jynx torquilla",
+            "gems": [],
+            "instance_id": "Reaper:316446502:140",
+            "fusion_locked": true,
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shelly",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:84",
+            "fusion_locked": true,
+            "at": [
+              6,
+              4
+            ],
+            "r": 180
+          },
+          {
+            "id": "Unstable Recombobulator",
+            "gems": [],
+            "instance_id": "Reaper:316446502:150",
+            "fusion_locked": true,
+            "at": [
+              5,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:98",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              0,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:119",
+            "fusion_locked": true,
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Blood Amulet",
+            "gems": [],
+            "instance_id": "Reaper:316446502:133",
+            "fusion_locked": true,
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:128",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 180
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:118",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09888888888887214,
+        0.0
+      ],
+      "stamina_failure": 0.0004761904761904999,
+      "budget": {
+        "economic": 8,
+        "switches": 0,
+        "total": 8,
+        "inventory_epoch": 5,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:72a54414b5fd72120d4ffe6f",
+      "opponent_group": "run:e0282758-ebae-42fe-bdba-b8e40e6d7cf0"
+    },
+    {
+      "round": 11,
+      "before": {
+        "round": 11,
+        "wins": 5,
+        "losses": 5,
+        "hearts": 1,
+        "gold": 14,
+        "survival": false,
+        "subclass_heart_granted": true,
+        "survival_heart_granted": false,
+        "terminated": false,
+        "termination_reason": null,
+        "rounds_played": 10
+      },
+      "combat": {
+        "round": 11,
+        "seed": 410391832,
+        "live_deferred": true,
+        "won": false,
+        "combat_time": 12.83333333333355,
+        "player_hp": 0.0,
+        "opponent_hp": 146.0,
+        "hearts_after": 0,
+        "wins_after": 5,
+        "terminated": true
+      },
+      "reward": -3.0,
+      "battle_reward": 0.0,
+      "terminal_bonus": -3.0,
+      "placement_budget_s": 2.0,
+      "actions": [
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 47,
+          "entropy": 0.0,
+          "step": 0,
+          "ledger": {
+            "economic": 0,
+            "switches": 0,
+            "total": 0,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 2
+          },
+          "legal_count": 46,
+          "entropy": 0.0,
+          "step": 1,
+          "ledger": {
+            "economic": 1,
+            "switches": 0,
+            "total": 1,
+            "inventory_epoch": 0,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 51,
+            "parked_bags": 0
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 43,
+          "entropy": 0.0,
+          "step": 2,
+          "ledger": {
+            "economic": 2,
+            "switches": 0,
+            "total": 2,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 47,
+          "entropy": 0.0,
+          "step": 3,
+          "ledger": {
+            "economic": 3,
+            "switches": 0,
+            "total": 3,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 1
+          },
+          "legal_count": 47,
+          "entropy": 0.0,
+          "step": 4,
+          "ledger": {
+            "economic": 4,
+            "switches": 0,
+            "total": 4,
+            "inventory_epoch": 1,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Fanny Pack",
+            "is_bag": true,
+            "original_price": 3,
+            "rarity": 1,
+            "price": 2,
+            "coverage": 51,
+            "parked_bags": 1
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 46,
+          "entropy": 0.0,
+          "step": 5,
+          "ledger": {
+            "economic": 5,
+            "switches": 0,
+            "total": 5,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "buy",
+            "slot": 4
+          },
+          "legal_count": 48,
+          "entropy": 0.0,
+          "step": 6,
+          "ledger": {
+            "economic": 6,
+            "switches": 0,
+            "total": 6,
+            "inventory_epoch": 2,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 51,
+            "parked_bags": 2
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 46,
+          "entropy": 0.0,
+          "step": 7,
+          "ledger": {
+            "economic": 7,
+            "switches": 0,
+            "total": 7,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "reroll"
+          },
+          "legal_count": 46,
+          "entropy": 0.0,
+          "step": 8,
+          "ledger": {
+            "economic": 8,
+            "switches": 0,
+            "total": 8,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "lock",
+            "slot": 1,
+            "locked": true
+          },
+          "legal_count": 44,
+          "entropy": 0.0,
+          "step": 9,
+          "ledger": {
+            "economic": 9,
+            "switches": 0,
+            "total": 9,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": {
+            "kind": "shop",
+            "object": [
+              1,
+              "Reaper:316446502:186"
+            ]
+          },
+          "context": {
+            "item": "Leather Bag",
+            "is_bag": true,
+            "original_price": 4,
+            "rarity": 0,
+            "price": 2,
+            "coverage": 51,
+            "parked_bags": 3
+          },
+          "reward": 0.0,
+          "done": false
+        },
+        {
+          "action": {
+            "type": "end"
+          },
+          "legal_count": 43,
+          "entropy": 0.0,
+          "step": 10,
+          "ledger": {
+            "economic": 9,
+            "switches": 1,
+            "total": 10,
+            "inventory_epoch": 3,
+            "economic_cap": false,
+            "switch_cap": false,
+            "hard_cap": false,
+            "forced_by_budget": false
+          },
+          "target": null,
+          "context": null,
+          "reward": -3.0,
+          "done": true
+        }
+      ],
+      "placement": {
+        "wall_s": 1.739580333000049,
+        "budget_s": 2.0,
+        "parked_bags": 0,
+        "protected_bag_race": {
+          "candidate_won": false,
+          "fights_per_board": 4,
+          "selected_for_constraints": false
+        },
+        "persistent_effects_resolved": true,
+        "fusion_seed_guard": false
+      },
+      "active_fusions": [],
+      "pending_fusions": [],
+      "successful_fusions": [],
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "shop:Reaper:316446502",
+        "name": "shop:316446502:r11",
+        "group": "shop:316446502",
+        "split": "train",
+        "character": "Reaper",
+        "round": 11,
+        "board": [
+          7,
+          9
+        ],
+        "rating": 400,
+        "health_override": 170,
+        "base_max_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "prior_wins": 5,
+        "items": [
+          {
+            "id": "Relic Case",
+            "gems": [],
+            "instance_id": "Reaper:316446502:1",
+            "fusion_locked": true,
+            "at": [
+              2,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:2",
+            "fusion_locked": true,
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:3",
+            "fusion_locked": true,
+            "at": [
+              0,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:14",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:25",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:41",
+            "fusion_locked": true,
+            "at": [
+              3,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:51",
+            "fusion_locked": true,
+            "at": [
+              5,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:70",
+            "fusion_locked": true,
+            "at": [
+              3,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:86",
+            "fusion_locked": true,
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:94",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:110",
+            "fusion_locked": true,
+            "at": [
+              5,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:121",
+            "fusion_locked": true,
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:130",
+            "fusion_locked": true,
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:143",
+            "fusion_locked": true,
+            "at": [
+              2,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "instance_id": "Reaper:316446502:145",
+            "fusion_locked": true,
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:148",
+            "fusion_locked": true,
+            "at": [
+              5,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Villain Sword",
+            "gems": [],
+            "instance_id": "Reaper:316446502:108",
+            "fusion_locked": true,
+            "at": [
+              5,
+              7
+            ],
+            "r": 270
+          },
+          {
+            "id": "Snake",
+            "gems": [],
+            "instance_id": "Reaper:316446502:106",
+            "fusion_locked": true,
+            "at": [
+              3,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Burning Torch",
+            "gems": [
+              "Chipped Emerald"
+            ],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:102",
+            "fusion_locked": true,
+            "at": [
+              6,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [],
+            "instance_id": "Reaper:316446502:120",
+            "fusion_locked": true,
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Extra Bags",
+            "gems": [],
+            "instance_id": "Reaper:316446502:29",
+            "fusion_locked": true,
+            "at": [
+              5,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Pineapple",
+            "gems": [],
+            "instance_id": "Reaper:316446502:125",
+            "fusion_locked": true,
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Jynx torquilla",
+            "gems": [],
+            "instance_id": "Reaper:316446502:140",
+            "fusion_locked": true,
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Shelly",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:84",
+            "fusion_locked": true,
+            "at": [
+              6,
+              4
+            ],
+            "r": 180
+          },
+          {
+            "id": "Unstable Recombobulator",
+            "gems": [],
+            "instance_id": "Reaper:316446502:150",
+            "fusion_locked": true,
+            "at": [
+              5,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Fly Agaric",
+            "gems": [],
+            "instance_id": "Reaper:316446502:68",
+            "fusion_locked": true,
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:98",
+            "fusion_locked": true,
+            "at": [
+              3,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:19",
+            "fusion_locked": true,
+            "at": [
+              2,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:5",
+            "fusion_locked": true,
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:56",
+            "fusion_locked": true,
+            "at": [
+              0,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "crafted": true,
+            "instance_id": "Reaper:316446502:119",
+            "fusion_locked": true,
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Blood Amulet",
+            "gems": [],
+            "instance_id": "Reaper:316446502:133",
+            "fusion_locked": true,
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:128",
+            "fusion_locked": true,
+            "at": [
+              1,
+              1
+            ],
+            "r": 180
+          },
+          {
+            "id": "Amulet of Fortune",
+            "gems": [],
+            "instance_id": "Reaper:316446502:22",
+            "fusion_locked": true,
+            "at": [
+              2,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Garlic",
+            "gems": [],
+            "instance_id": "Reaper:316446502:118",
+            "fusion_locked": true,
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:162",
+            "fusion_locked": true
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "instance_id": "Reaper:316446502:171",
+            "fusion_locked": true
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "instance_id": "Reaper:316446502:179",
+            "fusion_locked": true
+          }
+        ],
+        "gem_pool": []
+      },
+      "resource_shortage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.43376623376624157,
+        0.0
+      ],
+      "stamina_failure": 0.0033333333333334485,
+      "budget": {
+        "economic": 9,
+        "switches": 1,
+        "total": 10,
+        "inventory_epoch": 3,
+        "economic_cap": false,
+        "switch_cap": false,
+        "hard_cap": false,
+        "forced_by_budget": false
+      },
+      "opponent": "human:6593ac3f82ce3d77da173e87",
+      "opponent_group": "run:eb5d7ce8-ca19-4509-9ba6-ad0ecdff9ffb"
+    }
+  ],
+  "error": null,
+  "terminated": true,
+  "wins": 5,
+  "rounds": 11,
+  "hearts": 0,
+  "score": 5.0,
+  "reward": 2.0,
+  "terminal_bonus": -3.0,
+  "reason": "zero_hearts",
+  "wall_s": 32.0099589159945,
+  "r18_survived": false,
+  "decisions": 98,
+  "fusion_two": 5,
+  "fusion_three_plus": 0,
+  "core": "Villain Sword",
+  "core_family": "direct",
+  "actions": {
+    "buy": 39,
+    "active_fusions": 5,
+    "reroll": 23,
+    "end": 11,
+    "lock": 14,
+    "sell": 6
+  },
+  "entropy_mean": 0.0,
+  "forward_mean_ms": 0.0
+}

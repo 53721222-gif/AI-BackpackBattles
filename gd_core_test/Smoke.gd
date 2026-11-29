@@ -307,10 +307,12 @@ func test_timer_contract() -> void:
 	# ④ applyBonus：默认吃到 battleRageBonusDur，传 false 时不吃
 	p.battleRageBonusDur = 0.5
 	p.startBattleRage(null, 0.2)
-	check_near(p._rage_left, 0.7, 1e-6, "applyBonus 默认 true 应叠加 battleRageBonusDur")
+	check_near(p._rage_eng, 0.7, 1e-6, "applyBonus 默认 true 应叠加 battleRageBonusDur（引擎读数）")
+	_tick(p, STEP)
+	check_near(p._rage_left, 0.7, 1e-6, "登记后剩余应同步")
 	_tick(p, 1.0)
 	p.startBattleRage(null, 0.2, null, false)
-	check_near(p._rage_left, 0.2, 1e-6, "applyBonus=false 不应叠加")
+	check_near(p._rage_eng, 0.2, 1e-6, "applyBonus=false 不应叠加（引擎读数）")
 	_tick(p, 0.3)
 	
 	# ⑤ 已战怒时再触发：
@@ -325,7 +327,7 @@ func test_timer_contract() -> void:
 	p.startBattleRage(null, 1.0, null, false)
 	check_near(p._rage_left, 0.6167, 0.02, "同 dur 再触发应继续原到期（1.0-0.4≈0.617）")
 	p.startBattleRage(null, 2.0, null, false)
-	check_near(p._rage_left, 2.0, 1e-6, "异 dur 再触发应覆盖剩余时间")
+	check_near(p._rage_eng, 2.0, 1e-6, "异 dur 再触发应覆盖引擎读数")
 	_tick(p, 1.0 / 60.0)
 	check_near(p._rage_left, 2.0, 1e-6, "重同步帧不扣（当帧不扣，下一 tick 首扣）")
 	

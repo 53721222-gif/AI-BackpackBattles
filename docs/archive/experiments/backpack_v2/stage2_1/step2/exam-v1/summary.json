@@ -1,0 +1,130 @@
+{
+  "R13-18": {
+    "inventories": 4,
+    "wins": {
+      "control": 0.375,
+      "resource": 0.525390625,
+      "human": 0.5703125
+    },
+    "paired_delta": {
+      "mean": 0.150390625,
+      "ci95": [
+        0.01171875,
+        0.2890625
+      ],
+      "runs": 4,
+      "states": 4
+    }
+  },
+  "R16-18": {
+    "inventories": 4,
+    "wins": {
+      "control": 0.375,
+      "resource": 0.525390625,
+      "human": 0.5703125
+    },
+    "paired_delta": {
+      "mean": 0.150390625,
+      "ci95": [
+        0.01171875,
+        0.2890625
+      ],
+      "runs": 4,
+      "states": 4
+    }
+  },
+  "all": {
+    "inventories": 4,
+    "wins": {
+      "control": 0.375,
+      "resource": 0.525390625,
+      "human": 0.5703125
+    },
+    "paired_delta": {
+      "mean": 0.150390625,
+      "ci95": [
+        0.01171875,
+        0.2890625
+      ],
+      "runs": 4,
+      "states": 4
+    }
+  },
+  "timing": {
+    "control": {
+      "max_s": 25.139947417017538,
+      "over_budget": 0
+    },
+    "resource": {
+      "max_s": 25.385616708023008,
+      "over_budget": 0
+    }
+  },
+  "repairs": {
+    "inventories_offered": 3,
+    "offered": 9,
+    "evaluated": 9,
+    "direct_winners": 0
+  },
+  "exam": {
+    "control": {
+      "geometry_recalled": 3,
+      "mechanism_recalled": 3,
+      "mechanism_all_probes": 3
+    },
+    "resource": {
+      "geometry_recalled": 2,
+      "mechanism_recalled": 2,
+      "mechanism_all_probes": 2
+    }
+  },
+  "all_solve_pairs": 4,
+  "stage21": {
+    "generated": 9,
+    "duplicates": 0,
+    "evaluated": 9,
+    "repaired_winners": 2,
+    "max_repair_s": 1.6815188330365345,
+    "max_online_s": 25.385616708023008,
+    "timed_out_workers": 0,
+    "worker_errors": []
+  },
+  "per_case": [
+    {
+      "name": "01-snake-scythe",
+      "seed": 17,
+      "control": 0.046875,
+      "resource": 0.421875,
+      "human": 0.5703125,
+      "candidates": 3,
+      "race": 3
+    },
+    {
+      "name": "02-cards",
+      "seed": 17,
+      "control": 0.1015625,
+      "resource": 0.3046875,
+      "human": 0.2890625,
+      "candidates": 3,
+      "race": 3
+    },
+    {
+      "name": "03-flame-whip",
+      "seed": 17,
+      "control": 0.484375,
+      "resource": 0.5,
+      "human": 0.4609375,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "04-forest-spear",
+      "seed": 17,
+      "control": 0.8671875,
+      "resource": 0.875,
+      "human": 0.9609375,
+      "candidates": 3,
+      "race": 3
+    }
+  ]
+}

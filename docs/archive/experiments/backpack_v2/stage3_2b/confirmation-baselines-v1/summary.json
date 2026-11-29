@@ -1,0 +1,126 @@
+{
+  "wall_s": 1372.9711620830349,
+  "errors": [],
+  "runs": 72,
+  "summary": {
+    "random_buy4": {
+      "mean_wins": 0.9583333333333334,
+      "max_round": 9,
+      "mean_wall_s": 14.287302649288904
+    },
+    "old_champion": {
+      "mean_wins": 0.6666666666666666,
+      "max_round": 7,
+      "mean_wall_s": 13.701408267542623
+    },
+    "pure": {
+      "mean_wins": 1.6666666666666667,
+      "max_round": 10,
+      "mean_wall_s": 138.15179641491463
+    }
+  },
+  "paired": {
+    "random_buy4": {
+      "n": 24,
+      "mean_wins": 0.9583333333333334,
+      "baseline_mean_wins": 0.9583333333333334,
+      "paired_delta": 0,
+      "paired_seed_bootstrap_95": [
+        0,
+        0
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 6,
+      "cores": {
+        "Spear": 3,
+        "Hammer": 2,
+        "Onion Cutter": 1,
+        "Torch": 2,
+        "Rib Saw Blade": 1,
+        "Wooden Sword": 1,
+        "Fly Agaric": 3,
+        "Pan": 2,
+        "Shovel": 2,
+        "Hero Sword": 1,
+        "Thorn Whip": 1,
+        "Claws of Attack": 1,
+        "Death Scythe": 1,
+        "Amulet of Darkness": 1,
+        "Hungry Blade": 1,
+        "Stone": 1
+      },
+      "damage_families": {
+        "direct": 21,
+        "poison_pressure": 3
+      },
+      "max_round": 9,
+      "mean_wall_s": 14.287302649288904,
+      "preview_errors": 0
+    },
+    "old_champion": {
+      "n": 24,
+      "mean_wins": 0.6666666666666666,
+      "baseline_mean_wins": 0.9583333333333334,
+      "paired_delta": -0.2916666666666667,
+      "paired_seed_bootstrap_95": [
+        -0.75,
+        0.16666666666666666
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5.666666666666667,
+      "cores": {
+        "Pan": 4,
+        "Hungry Blade": 4,
+        "Axe": 2,
+        "Hero Sword": 1,
+        "Hammer": 2,
+        "Spear": 5,
+        "Broom": 1,
+        "Shovel": 1,
+        "Onion Cutter": 2,
+        "Fly Agaric": 1,
+        "Stone": 1
+      },
+      "damage_families": {
+        "direct": 22,
+        "poison_pressure": 2
+      },
+      "max_round": 7,
+      "mean_wall_s": 13.701408267542623,
+      "preview_errors": 0
+    },
+    "pure": {
+      "n": 24,
+      "mean_wins": 1.6666666666666667,
+      "baseline_mean_wins": 0.9583333333333334,
+      "paired_delta": 0.7083333333333334,
+      "paired_seed_bootstrap_95": [
+        0.20833333333333334,
+        1.1666666666666667
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 6.958333333333333,
+      "cores": {
+        "Fly Agaric": 11,
+        "Poison Spear": 1,
+        "Poison Frog": 2,
+        "Axe": 1,
+        "Pan": 1,
+        "Hungry Blade": 2,
+        "Shovel": 1,
+        "Spear": 1,
+        "Pandamonium": 1,
+        "Lightsaber": 2,
+        "Shiny Shell": 1
+      },
+      "damage_families": {
+        "poison_pressure": 15,
+        "direct": 8,
+        "attrition": 1
+      },
+      "max_round": 10,
+      "mean_wall_s": 138.15179641491463,
+      "preview_errors": 1
+    }
+  }
+}

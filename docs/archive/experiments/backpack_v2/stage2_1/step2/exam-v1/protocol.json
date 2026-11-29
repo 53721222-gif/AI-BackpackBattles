@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "backpack_v2/resource_repair21.py": "b2c4ee7f753be3f8bd4ed3f57c7b96ad6740281215c285f38fe8ccb299b63a8f",
+    "backpack_v2/resource_repair.py": "c9a8012a8f1a5ed850958ab1438e846416425275c483724cc929dd2a20da0c8a",
+    "backpack_v2/solver.py": "fd9dff70519b26c235559dd3fdc7d6f82d160d434d6f45a3a61da8fc66153938",
+    "backpack_v2/lns.py": "fe14038465cdb7df9fca91bc8e16cf5394dec7b1e55463bf70072691893828f8",
+    "backpack_v2/semantics.py": "5e9722bd36e3bc2a193acb926d5733ff9491c4ab28ace7da26e415784ef8c986",
+    "backpack_v2/resource_profiles.py": "5ceffc51416249f44ae95be97f2c042ef243480ee61adfbca31cd07e426b497e",
+    "backpack_v2/combat_diagnostics.py": "01f4a3cbcaad8ee77acd2832ffcfd1dc794e96dd62594fcc29a4251731b6c80e",
+    "native_sim/sim.py": "3b7c41d0b49404a68aad0fd5746be6a5cf0a5a2f850912b518126df642300c36",
+    "native_sim/diagnostics.py": "f00b47f5728d287eedfa18657dfee522e622149ff94cb06b69709b207543c268",
+    "native_sim/libgdcore.dylib": "31d85d77ac909d5b2350a0ef7bcbc2e51573a3c0e01f644153d7e850e67f0ab7",
+    "backpack_v2/gems.py": "a0662efbb5bc0f14900bf3b62e5c973728f4248c5a0183ee5984c0b5a34bf82b",
+    "backpack_v2/board_ops.py": "37ea522c24eee284550d2244551a3981259b4a30c0fa057f5b78143f66293130",
+    "backpack_v2/candidate_audit.py": "adabbc4f66159c8ed12ad4fb39e72da15553aeb80cda44c462bb8bc9ea399d79",
+    "backpack_v2/stage0_diagnose.py": "a5b111677d551790d8f6f3d5e97b409d9eb32e5f45f5442008ea0ba60e16db3d",
+    "backpack_v2/stage0_benchmark.py": "a4a5a6477753614450f1bd197bb4a6522143719694cc10e8b72d1efd2d85daa8",
+    "backpack_v2/stage2_evaluate.py": "a70a9b78e1ecf43d8f2e5cccb7686004a655ed94ea997bf8baa23e43f448a4df",
+    "output/backpack_v2/stage1/resource-profiles.json": "a18b05136f955536df9a0c9a7f44a23c04d2db87864a7775b8e2185826964c73",
+    "output/backpack_v2/stage0/exam.json": "4e759d3de33bbe12c68237b026bdf775f0d817f72e17647c6d0d17989397ddfd",
+    "output/backpack_v2/checkpoints/surrogate_v4_best.pt": "9b4161fcd7d50d69dbde8cdbe553e59aaf44a78706eed5950915a116459cf3d9",
+    "output/backpack_v2/checkpoints/policy_v4.pt": "9794bd76e5a0dee1aa8d6901d40c75183bcb7cbdee98f228ed39e8b3c57f656a",
+    "output/backpack_v2/late119b/frozen/search-train.json": "dfba36aacc97dbdbc26335c36c4d77f6ab75bd9970d4b042caeec91e39e8968a",
+    "output/backpack_v2/late119b/frozen/confirmation-train.json": "4b42b79d9f18d02a6683880d97afc76c87f83eb4d6a36338e5ec699c5260b176",
+    "output/backpack_v2/stage2_1/step2/evaluate.py": "be54868aadd3c020a712d1122b2407c93023026017dd7e0ecf96ef62855d12fb"
+  },
+  "budget_s": 28,
+  "repair_budget_s": 3,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "workers": 2,
+  "native_threads": 4,
+  "torch_threads": 1,
+  "device": "cpu",
+  "models_updated": false,
+  "formal_holdout_read": false,
+  "development_started": false,
+  "automatic_development": false,
+  "note": "10 main cases seed17 plus two repeats of first case; four search opponents for diagnostics; 128 matched independent confirmation fights. Separate warm diagnostic worker for cancellation; same one-time warmup before both arms."
+}

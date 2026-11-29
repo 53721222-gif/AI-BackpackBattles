@@ -1,0 +1,3134 @@
+{
+  "case_id": "10-hardwood",
+  "name": "投石/硬木钢",
+  "seed": 29,
+  "conclusion": "complete_candidates_not_returned_see_status_counts",
+  "generated": 316,
+  "generated_in_budget": 316,
+  "geometry_complete": 84,
+  "mechanism_complete": 84,
+  "invalid_complete": [],
+  "complete_status_counts": {
+    "static_screen_rejected": 70,
+    "race_not_returned": 8,
+    "deduplicated": 6
+  },
+  "complete_ids": [
+    14,
+    23,
+    26,
+    28,
+    36,
+    41,
+    44,
+    49,
+    58,
+    60,
+    61,
+    62,
+    63,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    80,
+    81,
+    83,
+    84,
+    88,
+    89,
+    90,
+    93,
+    95,
+    96,
+    97,
+    101,
+    102,
+    103,
+    106,
+    108,
+    109,
+    122,
+    127,
+    130,
+    133,
+    136,
+    141,
+    151,
+    158,
+    166,
+    169,
+    180,
+    190,
+    193,
+    195,
+    198,
+    199,
+    200,
+    210,
+    211,
+    214,
+    215,
+    219,
+    224,
+    227,
+    228,
+    233,
+    235,
+    241,
+    244,
+    247,
+    250,
+    251,
+    259,
+    268,
+    278,
+    279,
+    282,
+    283,
+    289,
+    290,
+    293,
+    296,
+    300,
+    303,
+    307,
+    308,
+    310
+  ],
+  "first_complete_s": 1.1261317920289002,
+  "returned_geometry": {
+    "passed": false,
+    "checks": [
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Amulet of Steel",
+          "dst": [
+            "Hardwood"
+          ],
+          "minimum": 1
+        },
+        "value": 1,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Amulet of Steel",
+          "dst": [
+            "Stoned"
+          ],
+          "minimum": 1
+        },
+        "value": 1,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Bag of Stones",
+          "dst": [
+            "Stone"
+          ],
+          "minimum": 2
+        },
+        "value": 1,
+        "passed": false
+      }
+    ],
+    "progress": 2.5
+  },
+  "returned_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 4.799999999999988,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Moon Shield/Mana": 9,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 1,
+          "Amulet of Steel/Empower": 12,
+          "Thornbloom/TemporaryMaxHealth": 13,
+          "Amulet of Steel/Activation": 12,
+          "Stone Armor/Activation": 2,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Steel/Block": 2,
+          "Evil Cap/Activation": 1,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Mana": 1,
+          "Amulet of Alchemy/Activation": 1,
+          "Amulet of Agility/Activation": 1,
+          "Holy Spear/Block": 1,
+          "Holy Spear/Poison": 1,
+          "Holy Spear/DealDamage": 5,
+          "Cursed Hair Comb/Health": 9,
+          "Holy Spear/Activation": 5,
+          "Thornbloom/Spikes": 2,
+          "Thornbloom/DealDamage": 2,
+          "Thornbloom/Activation": 2,
+          "Wooden Sword/DealDamage": 2,
+          "Wooden Sword/Activation": 3,
+          "Holy Spear/Cold": 2,
+          "Regular Amethyst/Activation": 2,
+          "Moon Shield/DrainStamina": 2,
+          "Moon Shield/Activation": 2,
+          "Stone/DealDamage": 7,
+          "Stoned/Block": 6,
+          "Stone/Activation": 7,
+          "Flawed Amethyst/Activation": 2,
+          "Stone/MissedAttack": 1,
+          "Amulet of Light/Regeneration": 1,
+          "Amulet of Light/TemporaryMaxHealth": 5,
+          "Chipped Emerald/Regeneration": 4,
+          "Chipped Emerald/Activation": 4,
+          "Wooden Sword/MissedAttack": 1,
+          "Chipped Amethyst/Activation": 2,
+          "Thornbloom/Empower": 1,
+          "Mana Orb/Mana": 1,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Corrupted Crystal/Activation": 1,
+          "Stone Armor/Spikes": 1,
+          "Stone Armor/Empower": 1,
+          "Chipped Sapphire/Cold": 2,
+          "Chipped Sapphire/Activation": 2
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Mana": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Holy Spear/Block": 0.8000000000000008,
+          "Holy Spear/Poison": 0.8000000000000008,
+          "Holy Spear/DealDamage": 0.8000000000000008,
+          "Cursed Hair Comb/Health": 0.8000000000000008,
+          "Holy Spear/Activation": 0.8000000000000008,
+          "Thornbloom/Spikes": 1.0833333333333344,
+          "Thornbloom/DealDamage": 1.0833333333333344,
+          "Thornbloom/Activation": 1.0833333333333344,
+          "Wooden Sword/DealDamage": 1.4333333333333331,
+          "Wooden Sword/Activation": 1.4333333333333331,
+          "Holy Spear/Cold": 1.6166666666666658,
+          "Regular Amethyst/Activation": 1.8499999999999983,
+          "Moon Shield/DrainStamina": 2.1333333333333306,
+          "Moon Shield/Activation": 2.1333333333333306,
+          "Stone/DealDamage": 2.199999999999997,
+          "Stoned/Block": 2.199999999999997,
+          "Stone/Activation": 2.199999999999997,
+          "Flawed Amethyst/Activation": 2.366666666666663,
+          "Stone/MissedAttack": 2.449999999999996,
+          "Amulet of Light/Regeneration": 2.449999999999996,
+          "Amulet of Light/TemporaryMaxHealth": 2.449999999999996,
+          "Chipped Emerald/Regeneration": 2.5666666666666624,
+          "Chipped Emerald/Activation": 2.5666666666666624,
+          "Wooden Sword/MissedAttack": 2.799999999999995,
+          "Chipped Amethyst/Activation": 2.9499999999999944,
+          "Thornbloom/Empower": 2.9833333333333276,
+          "Mana Orb/Mana": 2.9833333333333276,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Corrupted Crystal/Activation": 3.766666666666658,
+          "Stone Armor/Spikes": 3.816666666666658,
+          "Stone Armor/Empower": 3.816666666666658,
+          "Chipped Sapphire/Cold": 3.9999999999999907,
+          "Chipped Sapphire/Activation": 3.9999999999999907
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 14,
+          "Thornbloom/TemporaryMaxHealth": 19,
+          "Amulet of Steel/Activation": 14,
+          "Moon Shield/Mana": 10,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 1,
+          "Stone Armor/Activation": 4,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Alchemy/Lucky": 1,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Evil Cap/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Steel/Block": 2,
+          "Amulet of Agility/Activation": 1,
+          "Holy Spear/Block": 2,
+          "Holy Spear/Cold": 7,
+          "Holy Spear/DealDamage": 10,
+          "Cursed Hair Comb/Health": 21,
+          "Holy Spear/Activation": 10,
+          "Thornbloom/Spikes": 5,
+          "Thornbloom/DealDamage": 5,
+          "Thornbloom/Activation": 6,
+          "Wooden Sword/DealDamage": 7,
+          "Wooden Sword/Activation": 9,
+          "Holy Spear/Blind": 2,
+          "Moon Shield/DrainStamina": 9,
+          "Moon Shield/Activation": 9,
+          "Amulet of Light/Regeneration": 5,
+          "Amulet of Light/TemporaryMaxHealth": 9,
+          "Regular Amethyst/Poison": 2,
+          "Regular Amethyst/Activation": 6,
+          "Stone/DealDamage": 9,
+          "Stone/Activation": 17,
+          "Holy Spear/Poison": 1,
+          "Stoned/Block": 8,
+          "Stone/MissedAttack": 8,
+          "Mana Orb/Mana": 6,
+          "Flawed Amethyst/Cold": 4,
+          "Flawed Amethyst/Activation": 4,
+          "Stone/Block": 1,
+          "Chipped Emerald/Regeneration": 4,
+          "Chipped Emerald/Activation": 4,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Chipped Amethyst/Cold": 5,
+          "Chipped Amethyst/Activation": 7,
+          "Thornbloom/Empower": 3,
+          "Chipped Amethyst/Blind": 2,
+          "Stone Armor/Empower": 3,
+          "Corrupted Crystal/Activation": 3,
+          "Wooden Sword/MissedAttack": 2,
+          "Chipped Sapphire/Cold": 2,
+          "Chipped Sapphire/Activation": 2,
+          "Heroic Potion/Stamina": 2,
+          "Heroic Potion/Empower": 2,
+          "Heroic Potion/Activation": 1,
+          "Regular Amethyst/Blind": 2,
+          "Strong Heroic Potion/Stamina": 1,
+          "Strong Heroic Potion/Empower": 1,
+          "Strong Heroic Potion/Activation": 1,
+          "Stone Armor/Spikes": 2,
+          "Thornbloom/MissedAttack": 1,
+          "Regular Amethyst/Cold": 2,
+          "Thornbloom/OutofStamina": 1
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Alchemy/Lucky": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Holy Spear/Block": 0.850000000000001,
+          "Holy Spear/Cold": 0.850000000000001,
+          "Holy Spear/DealDamage": 0.850000000000001,
+          "Cursed Hair Comb/Health": 0.850000000000001,
+          "Holy Spear/Activation": 0.850000000000001,
+          "Thornbloom/Spikes": 1.100000000000001,
+          "Thornbloom/DealDamage": 1.100000000000001,
+          "Thornbloom/Activation": 1.100000000000001,
+          "Wooden Sword/DealDamage": 1.6666666666666656,
+          "Wooden Sword/Activation": 1.6666666666666656,
+          "Holy Spear/Blind": 1.6999999999999988,
+          "Moon Shield/DrainStamina": 1.866666666666665,
+          "Moon Shield/Activation": 1.866666666666665,
+          "Amulet of Light/Regeneration": 1.866666666666665,
+          "Amulet of Light/TemporaryMaxHealth": 1.866666666666665,
+          "Regular Amethyst/Poison": 2.1333333333333306,
+          "Regular Amethyst/Activation": 2.1333333333333306,
+          "Stone/DealDamage": 2.499999999999996,
+          "Stone/Activation": 2.499999999999996,
+          "Holy Spear/Poison": 2.583333333333329,
+          "Stoned/Block": 2.6166666666666623,
+          "Stone/MissedAttack": 2.8166666666666615,
+          "Mana Orb/Mana": 2.8166666666666615,
+          "Flawed Amethyst/Cold": 2.8499999999999948,
+          "Flawed Amethyst/Activation": 2.8499999999999948,
+          "Stone/Block": 2.8666666666666614,
+          "Chipped Emerald/Regeneration": 2.9999999999999942,
+          "Chipped Emerald/Activation": 2.9999999999999942,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Chipped Amethyst/Cold": 3.26666666666666,
+          "Chipped Amethyst/Activation": 3.26666666666666,
+          "Thornbloom/Empower": 3.349999999999993,
+          "Chipped Amethyst/Blind": 3.5333333333333257,
+          "Stone Armor/Empower": 4.3666666666666565,
+          "Corrupted Crystal/Activation": 4.533333333333323,
+          "Wooden Sword/MissedAttack": 4.8333333333333215,
+          "Chipped Sapphire/Cold": 4.8333333333333215,
+          "Chipped Sapphire/Activation": 4.8333333333333215,
+          "Heroic Potion/Stamina": 5.616666666666652,
+          "Heroic Potion/Empower": 5.616666666666652,
+          "Heroic Potion/Activation": 5.616666666666652,
+          "Regular Amethyst/Blind": 6.199999999999983,
+          "Strong Heroic Potion/Stamina": 8.133333333333317,
+          "Strong Heroic Potion/Empower": 8.133333333333317,
+          "Strong Heroic Potion/Activation": 8.133333333333317,
+          "Stone Armor/Spikes": 9.1166666666667,
+          "Thornbloom/MissedAttack": 10.300000000000091,
+          "Regular Amethyst/Cold": 10.683333333333444,
+          "Thornbloom/OutofStamina": 14.816666666666983
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 14,
+          "Thornbloom/TemporaryMaxHealth": 17,
+          "Amulet of Steel/Activation": 14,
+          "Moon Shield/Mana": 12,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 1,
+          "Stone Armor/Activation": 4,
+          "Amulet of Steel/Block": 2,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Agility/Activation": 1,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Spikes": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 2,
+          "Holy Spear/Cold": 5,
+          "Holy Spear/DealDamage": 9,
+          "Cursed Hair Comb/Health": 17,
+          "Holy Spear/Activation": 9,
+          "Thornbloom/Spikes": 4,
+          "Thornbloom/Empower": 2,
+          "Thornbloom/DealDamage": 4,
+          "Thornbloom/Activation": 6,
+          "Mana Orb/Mana": 5,
+          "Wooden Sword/MissedAttack": 2,
+          "Wooden Sword/Activation": 8,
+          "Regular Amethyst/Blind": 4,
+          "Regular Amethyst/Activation": 6,
+          "Stone/DealDamage": 10,
+          "Stoned/Block": 8,
+          "Stone/Activation": 16,
+          "Flawed Amethyst/Blind": 2,
+          "Flawed Amethyst/Activation": 5,
+          "Holy Spear/Blind": 1,
+          "Amulet of Light/Regeneration": 3,
+          "Amulet of Light/TemporaryMaxHealth": 5,
+          "Stone/MissedAttack": 6,
+          "Chipped Emerald/Regeneration": 4,
+          "Chipped Emerald/Activation": 4,
+          "Wooden Sword/DealDamage": 6,
+          "Chipped Amethyst/Cold": 3,
+          "Chipped Amethyst/Activation": 7,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Holy Spear/Poison": 3,
+          "Moon Shield/DrainStamina": 2,
+          "Moon Shield/Activation": 2,
+          "Corrupted Crystal/Activation": 3,
+          "Chipped Sapphire/Cold": 2,
+          "Chipped Sapphire/Activation": 2,
+          "Stone Armor/Spikes": 3,
+          "Stone Armor/Empower": 3,
+          "Thornbloom/MissedAttack": 2,
+          "Regular Amethyst/Poison": 2,
+          "Chipped Amethyst/Blind": 2,
+          "Heroic Potion/Stamina": 2,
+          "Heroic Potion/Empower": 2,
+          "Heroic Potion/Activation": 1,
+          "Flawed Amethyst/Cold": 3,
+          "Strong Heroic Potion/Stamina": 1,
+          "Strong Heroic Potion/Empower": 1,
+          "Strong Heroic Potion/Activation": 1,
+          "Chipped Amethyst/Poison": 2
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Spikes": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.850000000000001,
+          "Holy Spear/Cold": 0.850000000000001,
+          "Holy Spear/DealDamage": 0.850000000000001,
+          "Cursed Hair Comb/Health": 0.850000000000001,
+          "Holy Spear/Activation": 0.850000000000001,
+          "Thornbloom/Spikes": 0.9833333333333347,
+          "Thornbloom/Empower": 0.9833333333333347,
+          "Thornbloom/DealDamage": 0.9833333333333347,
+          "Thornbloom/Activation": 0.9833333333333347,
+          "Mana Orb/Mana": 0.9833333333333347,
+          "Wooden Sword/MissedAttack": 1.4166666666666665,
+          "Wooden Sword/Activation": 1.4166666666666665,
+          "Regular Amethyst/Blind": 1.9333333333333313,
+          "Regular Amethyst/Activation": 1.9333333333333313,
+          "Stone/DealDamage": 2.2333333333333303,
+          "Stoned/Block": 2.2333333333333303,
+          "Stone/Activation": 2.2333333333333303,
+          "Flawed Amethyst/Blind": 2.449999999999996,
+          "Flawed Amethyst/Activation": 2.449999999999996,
+          "Holy Spear/Blind": 2.5166666666666626,
+          "Amulet of Light/Regeneration": 2.583333333333329,
+          "Amulet of Light/TemporaryMaxHealth": 2.583333333333329,
+          "Stone/MissedAttack": 2.6166666666666623,
+          "Chipped Emerald/Regeneration": 2.8499999999999948,
+          "Chipped Emerald/Activation": 2.8499999999999948,
+          "Wooden Sword/DealDamage": 2.8666666666666614,
+          "Chipped Amethyst/Cold": 2.916666666666661,
+          "Chipped Amethyst/Activation": 2.916666666666661,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Holy Spear/Poison": 3.816666666666658,
+          "Moon Shield/DrainStamina": 4.2833333333333234,
+          "Moon Shield/Activation": 4.2833333333333234,
+          "Corrupted Crystal/Activation": 4.316666666666657,
+          "Chipped Sapphire/Cold": 4.3666666666666565,
+          "Chipped Sapphire/Activation": 4.3666666666666565,
+          "Stone Armor/Spikes": 4.483333333333323,
+          "Stone Armor/Empower": 4.483333333333323,
+          "Thornbloom/MissedAttack": 5.533333333333319,
+          "Regular Amethyst/Poison": 6.499999999999982,
+          "Chipped Amethyst/Blind": 6.716666666666648,
+          "Heroic Potion/Stamina": 8.033333333333312,
+          "Heroic Potion/Empower": 8.033333333333312,
+          "Heroic Potion/Activation": 8.033333333333312,
+          "Flawed Amethyst/Cold": 8.550000000000004,
+          "Strong Heroic Potion/Stamina": 10.400000000000096,
+          "Strong Heroic Potion/Empower": 10.400000000000096,
+          "Strong Heroic Potion/Activation": 10.400000000000096,
+          "Chipped Amethyst/Poison": 10.533333333333436
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "reference_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 3.016666666666661,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 10,
+          "Thornbloom/TemporaryMaxHealth": 13,
+          "Amulet of Steel/Activation": 10,
+          "Moon Shield/Mana": 7,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 2,
+          "Stone Armor/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Agility/Activation": 1,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Steel/Block": 2,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Light/TemporaryMaxHealth": 4,
+          "Amulet of Alchemy/Activation": 1,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 2,
+          "Holy Spear/Cold": 2,
+          "Holy Spear/DealDamage": 4,
+          "Holy Spear/Activation": 4,
+          "Shield of Valor/DrainStamina": 1,
+          "Shield of Valor/Activation": 1,
+          "Moon Shield/DrainStamina": 2,
+          "Moon Shield/Activation": 2,
+          "Amulet of Light/Regeneration": 2,
+          "Wooden Sword/DealDamage": 2,
+          "Cursed Hair Comb/Health": 4,
+          "Wooden Sword/Activation": 2,
+          "Broom/DealDamage": 2,
+          "Broom/Activation": 1,
+          "Mana Orb/Mana": 2,
+          "Thornbloom/Spikes": 1,
+          "Thornbloom/Empower": 1,
+          "Thornbloom/DealDamage": 1,
+          "Thornbloom/Activation": 1,
+          "Stone/DealDamage": 4,
+          "Stoned/Block": 4,
+          "Stone/Activation": 6,
+          "Stone/MissedAttack": 2,
+          "Mana Orb/Lucky": 1,
+          "Mana Orb/Spikes": 1,
+          "Mana Orb/Regeneration": 1,
+          "Mana Orb/Empower": 1,
+          "Mana Orb/Heat": 1,
+          "Mana Orb/Vampirism": 1,
+          "Mana Orb/Activation": 1
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Light/TemporaryMaxHealth": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.6000000000000002,
+          "Holy Spear/Cold": 0.6000000000000002,
+          "Holy Spear/DealDamage": 0.6000000000000002,
+          "Holy Spear/Activation": 0.6000000000000002,
+          "Shield of Valor/DrainStamina": 0.9333333333333346,
+          "Shield of Valor/Activation": 0.9333333333333346,
+          "Moon Shield/DrainStamina": 1.100000000000001,
+          "Moon Shield/Activation": 1.100000000000001,
+          "Amulet of Light/Regeneration": 1.2166666666666672,
+          "Wooden Sword/DealDamage": 1.3000000000000003,
+          "Cursed Hair Comb/Health": 1.3000000000000003,
+          "Wooden Sword/Activation": 1.3000000000000003,
+          "Broom/DealDamage": 1.5166666666666662,
+          "Broom/Activation": 1.5166666666666662,
+          "Mana Orb/Mana": 1.5166666666666662,
+          "Thornbloom/Spikes": 1.9666666666666646,
+          "Thornbloom/Empower": 1.9666666666666646,
+          "Thornbloom/DealDamage": 1.9666666666666646,
+          "Thornbloom/Activation": 1.9666666666666646,
+          "Stone/DealDamage": 2.449999999999996,
+          "Stoned/Block": 2.449999999999996,
+          "Stone/Activation": 2.449999999999996,
+          "Stone/MissedAttack": 2.4833333333333294,
+          "Mana Orb/Lucky": 2.666666666666662,
+          "Mana Orb/Spikes": 2.666666666666662,
+          "Mana Orb/Regeneration": 2.666666666666662,
+          "Mana Orb/Empower": 2.666666666666662,
+          "Mana Orb/Heat": 2.666666666666662,
+          "Mana Orb/Vampirism": 2.666666666666662,
+          "Mana Orb/Activation": 2.666666666666662
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.43333333333353,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 22,
+          "Thornbloom/TemporaryMaxHealth": 26,
+          "Amulet of Steel/Activation": 22,
+          "Moon Shield/Mana": 21,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 3,
+          "Stone Armor/Activation": 3,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Light/Regeneration": 8,
+          "Amulet of Light/TemporaryMaxHealth": 9,
+          "Amulet of Agility/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Steel/Block": 2,
+          "Amulet of Alchemy/Lucky": 1,
+          "Amulet of Alchemy/Spikes": 1,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 3,
+          "Holy Spear/Blind": 3,
+          "Holy Spear/DealDamage": 9,
+          "Holy Spear/Activation": 9,
+          "Moon Shield/DrainStamina": 8,
+          "Moon Shield/Activation": 8,
+          "Holy Spear/Cold": 6,
+          "Wooden Sword/DealDamage": 4,
+          "Cursed Hair Comb/Health": 10,
+          "Wooden Sword/Activation": 7,
+          "Broom/DealDamage": 3,
+          "Broom/Activation": 5,
+          "Thornbloom/Spikes": 2,
+          "Thornbloom/DealDamage": 2,
+          "Thornbloom/Activation": 4,
+          "Mana Orb/Mana": 8,
+          "Shield of Valor/DrainStamina": 7,
+          "Shield of Valor/Activation": 7,
+          "Stone/MissedAttack": 9,
+          "Stone/Activation": 23,
+          "Stone/DealDamage": 15,
+          "Stoned/Block": 14,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Broom/MissedAttack": 2,
+          "Stone Armor/Spikes": 2,
+          "Stone Armor/Empower": 4,
+          "Strong Heroic Potion/Stamina": 3,
+          "Strong Heroic Potion/Empower": 3,
+          "Strong Heroic Potion/Activation": 1,
+          "Thornbloom/Empower": 1,
+          "Wooden Sword/MissedAttack": 3,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Heroic Potion/Activation": 1,
+          "Thornbloom/MissedAttack": 2,
+          "Mana Orb/Spikes": 2,
+          "Mana Orb/Empower": 2,
+          "Mana Orb/Heat": 2,
+          "Mana Orb/Regeneration": 1,
+          "Mana Orb/Vampirism": 1,
+          "Mana Orb/Lucky": 2,
+          "Mana Orb/Activation": 1,
+          "Broom/Blind": 1,
+          "Broom/OutofStamina": 1,
+          "Thornbloom/OutofStamina": 1
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Light/Regeneration": 0.0,
+          "Amulet of Light/TemporaryMaxHealth": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Amulet of Alchemy/Lucky": 0.0,
+          "Amulet of Alchemy/Spikes": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.5666666666666668,
+          "Holy Spear/Blind": 0.5666666666666668,
+          "Holy Spear/DealDamage": 0.5666666666666668,
+          "Holy Spear/Activation": 0.5666666666666668,
+          "Moon Shield/DrainStamina": 0.6000000000000002,
+          "Moon Shield/Activation": 0.6000000000000002,
+          "Holy Spear/Cold": 1.2000000000000006,
+          "Wooden Sword/DealDamage": 1.5166666666666662,
+          "Cursed Hair Comb/Health": 1.5166666666666662,
+          "Wooden Sword/Activation": 1.5166666666666662,
+          "Broom/DealDamage": 1.7666666666666653,
+          "Broom/Activation": 1.7666666666666653,
+          "Thornbloom/Spikes": 2.2666666666666635,
+          "Thornbloom/DealDamage": 2.2666666666666635,
+          "Thornbloom/Activation": 2.2666666666666635,
+          "Mana Orb/Mana": 2.2666666666666635,
+          "Shield of Valor/DrainStamina": 2.4333333333333296,
+          "Shield of Valor/Activation": 2.4333333333333296,
+          "Stone/MissedAttack": 2.7833333333333283,
+          "Stone/Activation": 2.7833333333333283,
+          "Stone/DealDamage": 2.8166666666666615,
+          "Stoned/Block": 2.8166666666666615,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Broom/MissedAttack": 3.6333333333333253,
+          "Stone Armor/Spikes": 4.083333333333324,
+          "Stone Armor/Empower": 4.083333333333324,
+          "Strong Heroic Potion/Stamina": 4.39999999999999,
+          "Strong Heroic Potion/Empower": 4.39999999999999,
+          "Strong Heroic Potion/Activation": 4.39999999999999,
+          "Thornbloom/Empower": 4.39999999999999,
+          "Wooden Sword/MissedAttack": 4.416666666666656,
+          "Heroic Potion/Stamina": 6.016666666666651,
+          "Heroic Potion/Empower": 6.016666666666651,
+          "Heroic Potion/Activation": 6.016666666666651,
+          "Thornbloom/MissedAttack": 6.733333333333315,
+          "Mana Orb/Spikes": 8.900000000000022,
+          "Mana Orb/Empower": 8.900000000000022,
+          "Mana Orb/Heat": 8.900000000000022,
+          "Mana Orb/Regeneration": 8.900000000000022,
+          "Mana Orb/Vampirism": 8.900000000000022,
+          "Mana Orb/Lucky": 8.900000000000022,
+          "Mana Orb/Activation": 8.900000000000022,
+          "Broom/Blind": 9.566666666666721,
+          "Broom/OutofStamina": 11.516666666666818,
+          "Thornbloom/OutofStamina": 11.650000000000158
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 10,
+          "Thornbloom/TemporaryMaxHealth": 14,
+          "Amulet of Steel/Activation": 10,
+          "Moon Shield/Mana": 9,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 1,
+          "Stone Armor/Activation": 4,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Alchemy/Lucky": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Light/TemporaryMaxHealth": 5,
+          "Amulet of Alchemy/Activation": 2,
+          "Amulet of Steel/Block": 2,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Agility/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 2,
+          "Holy Spear/Blind": 5,
+          "Holy Spear/DealDamage": 11,
+          "Holy Spear/Activation": 11,
+          "Amulet of Light/Regeneration": 6,
+          "Wooden Sword/DealDamage": 4,
+          "Cursed Hair Comb/Health": 7,
+          "Wooden Sword/Activation": 7,
+          "Broom/DealDamage": 5,
+          "Broom/Blind": 1,
+          "Broom/Activation": 8,
+          "Mana Orb/Mana": 9,
+          "Holy Spear/Cold": 3,
+          "Thornbloom/Spikes": 1,
+          "Thornbloom/Empower": 1,
+          "Thornbloom/DealDamage": 1,
+          "Thornbloom/Activation": 4,
+          "Stone/MissedAttack": 24,
+          "Stone/Activation": 30,
+          "Stone/DealDamage": 6,
+          "Stoned/Block": 4,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Stone Armor/Spikes": 3,
+          "Stone Armor/Empower": 3,
+          "Moon Shield/DrainStamina": 2,
+          "Moon Shield/Activation": 2,
+          "Wooden Sword/MissedAttack": 3,
+          "Strong Heroic Potion/Stamina": 3,
+          "Strong Heroic Potion/Empower": 3,
+          "Strong Heroic Potion/Activation": 1,
+          "Thornbloom/MissedAttack": 3,
+          "Broom/MissedAttack": 3,
+          "Holy Spear/Poison": 3,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Heroic Potion/Activation": 1,
+          "Thornbloom/OutofStamina": 2,
+          "Wooden Sword/OutofStamina": 2
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Alchemy/Lucky": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Light/TemporaryMaxHealth": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.5833333333333335,
+          "Holy Spear/Blind": 0.5833333333333335,
+          "Holy Spear/DealDamage": 0.5833333333333335,
+          "Holy Spear/Activation": 0.5833333333333335,
+          "Amulet of Light/Regeneration": 0.5833333333333335,
+          "Wooden Sword/DealDamage": 1.3666666666666667,
+          "Cursed Hair Comb/Health": 1.3666666666666667,
+          "Wooden Sword/Activation": 1.3666666666666667,
+          "Broom/DealDamage": 1.5999999999999992,
+          "Broom/Blind": 1.5999999999999992,
+          "Broom/Activation": 1.5999999999999992,
+          "Mana Orb/Mana": 1.5999999999999992,
+          "Holy Spear/Cold": 2.0499999999999976,
+          "Thornbloom/Spikes": 2.083333333333331,
+          "Thornbloom/Empower": 2.083333333333331,
+          "Thornbloom/DealDamage": 2.083333333333331,
+          "Thornbloom/Activation": 2.083333333333331,
+          "Stone/MissedAttack": 2.4833333333333294,
+          "Stone/Activation": 2.4833333333333294,
+          "Stone/DealDamage": 2.499999999999996,
+          "Stoned/Block": 2.499999999999996,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Stone Armor/Spikes": 3.766666666666658,
+          "Stone Armor/Empower": 3.766666666666658,
+          "Moon Shield/DrainStamina": 3.9999999999999907,
+          "Moon Shield/Activation": 3.9999999999999907,
+          "Wooden Sword/MissedAttack": 4.116666666666657,
+          "Strong Heroic Potion/Stamina": 4.266666666666657,
+          "Strong Heroic Potion/Empower": 4.266666666666657,
+          "Strong Heroic Potion/Activation": 4.266666666666657,
+          "Thornbloom/MissedAttack": 4.266666666666657,
+          "Broom/MissedAttack": 4.966666666666654,
+          "Holy Spear/Poison": 6.016666666666651,
+          "Heroic Potion/Stamina": 6.599999999999982,
+          "Heroic Potion/Empower": 6.599999999999982,
+          "Heroic Potion/Activation": 6.599999999999982,
+          "Thornbloom/OutofStamina": 11.116666666666799,
+          "Wooden Sword/OutofStamina": 11.700000000000161
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 3.016666666666661,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 10,
+          "Thornbloom/TemporaryMaxHealth": 13,
+          "Amulet of Steel/Activation": 10,
+          "Moon Shield/Mana": 7,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 2,
+          "Stone Armor/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Agility/Activation": 1,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Steel/Block": 2,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Light/TemporaryMaxHealth": 4,
+          "Amulet of Alchemy/Activation": 1,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 2,
+          "Holy Spear/Cold": 2,
+          "Holy Spear/DealDamage": 4,
+          "Holy Spear/Activation": 4,
+          "Shield of Valor/DrainStamina": 1,
+          "Shield of Valor/Activation": 1,
+          "Moon Shield/DrainStamina": 2,
+          "Moon Shield/Activation": 2,
+          "Amulet of Light/Regeneration": 2,
+          "Wooden Sword/DealDamage": 2,
+          "Cursed Hair Comb/Health": 4,
+          "Wooden Sword/Activation": 2,
+          "Broom/DealDamage": 2,
+          "Broom/Activation": 1,
+          "Mana Orb/Mana": 2,
+          "Thornbloom/Spikes": 1,
+          "Thornbloom/Empower": 1,
+          "Thornbloom/DealDamage": 1,
+          "Thornbloom/Activation": 1,
+          "Stone/DealDamage": 4,
+          "Stoned/Block": 4,
+          "Stone/Activation": 6,
+          "Stone/MissedAttack": 2,
+          "Mana Orb/Lucky": 1,
+          "Mana Orb/Spikes": 1,
+          "Mana Orb/Regeneration": 1,
+          "Mana Orb/Empower": 1,
+          "Mana Orb/Heat": 1,
+          "Mana Orb/Vampirism": 1,
+          "Mana Orb/Activation": 1
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Light/TemporaryMaxHealth": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.6000000000000002,
+          "Holy Spear/Cold": 0.6000000000000002,
+          "Holy Spear/DealDamage": 0.6000000000000002,
+          "Holy Spear/Activation": 0.6000000000000002,
+          "Shield of Valor/DrainStamina": 0.9333333333333346,
+          "Shield of Valor/Activation": 0.9333333333333346,
+          "Moon Shield/DrainStamina": 1.100000000000001,
+          "Moon Shield/Activation": 1.100000000000001,
+          "Amulet of Light/Regeneration": 1.2166666666666672,
+          "Wooden Sword/DealDamage": 1.3000000000000003,
+          "Cursed Hair Comb/Health": 1.3000000000000003,
+          "Wooden Sword/Activation": 1.3000000000000003,
+          "Broom/DealDamage": 1.5166666666666662,
+          "Broom/Activation": 1.5166666666666662,
+          "Mana Orb/Mana": 1.5166666666666662,
+          "Thornbloom/Spikes": 1.9666666666666646,
+          "Thornbloom/Empower": 1.9666666666666646,
+          "Thornbloom/DealDamage": 1.9666666666666646,
+          "Thornbloom/Activation": 1.9666666666666646,
+          "Stone/DealDamage": 2.449999999999996,
+          "Stoned/Block": 2.449999999999996,
+          "Stone/Activation": 2.449999999999996,
+          "Stone/MissedAttack": 2.4833333333333294,
+          "Mana Orb/Lucky": 2.666666666666662,
+          "Mana Orb/Spikes": 2.666666666666662,
+          "Mana Orb/Regeneration": 2.666666666666662,
+          "Mana Orb/Empower": 2.666666666666662,
+          "Mana Orb/Heat": 2.666666666666662,
+          "Mana Orb/Vampirism": 2.666666666666662,
+          "Mana Orb/Activation": 2.666666666666662
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.43333333333353,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 22,
+          "Thornbloom/TemporaryMaxHealth": 26,
+          "Amulet of Steel/Activation": 22,
+          "Moon Shield/Mana": 21,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 3,
+          "Stone Armor/Activation": 3,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Light/Regeneration": 8,
+          "Amulet of Light/TemporaryMaxHealth": 9,
+          "Amulet of Agility/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Steel/Block": 2,
+          "Amulet of Alchemy/Lucky": 1,
+          "Amulet of Alchemy/Spikes": 1,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 3,
+          "Holy Spear/Blind": 3,
+          "Holy Spear/DealDamage": 9,
+          "Holy Spear/Activation": 9,
+          "Moon Shield/DrainStamina": 8,
+          "Moon Shield/Activation": 8,
+          "Holy Spear/Cold": 6,
+          "Wooden Sword/DealDamage": 4,
+          "Cursed Hair Comb/Health": 10,
+          "Wooden Sword/Activation": 7,
+          "Broom/DealDamage": 3,
+          "Broom/Activation": 5,
+          "Thornbloom/Spikes": 2,
+          "Thornbloom/DealDamage": 2,
+          "Thornbloom/Activation": 4,
+          "Mana Orb/Mana": 8,
+          "Shield of Valor/DrainStamina": 7,
+          "Shield of Valor/Activation": 7,
+          "Stone/MissedAttack": 9,
+          "Stone/Activation": 23,
+          "Stone/DealDamage": 15,
+          "Stoned/Block": 14,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Broom/MissedAttack": 2,
+          "Stone Armor/Spikes": 2,
+          "Stone Armor/Empower": 4,
+          "Strong Heroic Potion/Stamina": 3,
+          "Strong Heroic Potion/Empower": 3,
+          "Strong Heroic Potion/Activation": 1,
+          "Thornbloom/Empower": 1,
+          "Wooden Sword/MissedAttack": 3,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Heroic Potion/Activation": 1,
+          "Thornbloom/MissedAttack": 2,
+          "Mana Orb/Spikes": 2,
+          "Mana Orb/Empower": 2,
+          "Mana Orb/Heat": 2,
+          "Mana Orb/Regeneration": 1,
+          "Mana Orb/Vampirism": 1,
+          "Mana Orb/Lucky": 2,
+          "Mana Orb/Activation": 1,
+          "Broom/Blind": 1,
+          "Broom/OutofStamina": 1,
+          "Thornbloom/OutofStamina": 1
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Light/Regeneration": 0.0,
+          "Amulet of Light/TemporaryMaxHealth": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Amulet of Alchemy/Lucky": 0.0,
+          "Amulet of Alchemy/Spikes": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.5666666666666668,
+          "Holy Spear/Blind": 0.5666666666666668,
+          "Holy Spear/DealDamage": 0.5666666666666668,
+          "Holy Spear/Activation": 0.5666666666666668,
+          "Moon Shield/DrainStamina": 0.6000000000000002,
+          "Moon Shield/Activation": 0.6000000000000002,
+          "Holy Spear/Cold": 1.2000000000000006,
+          "Wooden Sword/DealDamage": 1.5166666666666662,
+          "Cursed Hair Comb/Health": 1.5166666666666662,
+          "Wooden Sword/Activation": 1.5166666666666662,
+          "Broom/DealDamage": 1.7666666666666653,
+          "Broom/Activation": 1.7666666666666653,
+          "Thornbloom/Spikes": 2.2666666666666635,
+          "Thornbloom/DealDamage": 2.2666666666666635,
+          "Thornbloom/Activation": 2.2666666666666635,
+          "Mana Orb/Mana": 2.2666666666666635,
+          "Shield of Valor/DrainStamina": 2.4333333333333296,
+          "Shield of Valor/Activation": 2.4333333333333296,
+          "Stone/MissedAttack": 2.7833333333333283,
+          "Stone/Activation": 2.7833333333333283,
+          "Stone/DealDamage": 2.8166666666666615,
+          "Stoned/Block": 2.8166666666666615,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Broom/MissedAttack": 3.6333333333333253,
+          "Stone Armor/Spikes": 4.083333333333324,
+          "Stone Armor/Empower": 4.083333333333324,
+          "Strong Heroic Potion/Stamina": 4.39999999999999,
+          "Strong Heroic Potion/Empower": 4.39999999999999,
+          "Strong Heroic Potion/Activation": 4.39999999999999,
+          "Thornbloom/Empower": 4.39999999999999,
+          "Wooden Sword/MissedAttack": 4.416666666666656,
+          "Heroic Potion/Stamina": 6.016666666666651,
+          "Heroic Potion/Empower": 6.016666666666651,
+          "Heroic Potion/Activation": 6.016666666666651,
+          "Thornbloom/MissedAttack": 6.733333333333315,
+          "Mana Orb/Spikes": 8.900000000000022,
+          "Mana Orb/Empower": 8.900000000000022,
+          "Mana Orb/Heat": 8.900000000000022,
+          "Mana Orb/Regeneration": 8.900000000000022,
+          "Mana Orb/Vampirism": 8.900000000000022,
+          "Mana Orb/Lucky": 8.900000000000022,
+          "Mana Orb/Activation": 8.900000000000022,
+          "Broom/Blind": 9.566666666666721,
+          "Broom/OutofStamina": 11.516666666666818,
+          "Thornbloom/OutofStamina": 11.650000000000158
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Stone Armor/Block": 1,
+          "Amulet of Steel/Empower": 10,
+          "Thornbloom/TemporaryMaxHealth": 14,
+          "Amulet of Steel/Activation": 10,
+          "Moon Shield/Mana": 9,
+          "Holy Spear/InvulnerableStart": 1,
+          "Holy Spear/Mana": 1,
+          "Amulet of Agility/Mana": 1,
+          "Stone Armor/Activation": 4,
+          "Hardwood/Block": 1,
+          "Hardwood/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Amulet of Alchemy/Lucky": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Light/TemporaryMaxHealth": 5,
+          "Amulet of Alchemy/Activation": 2,
+          "Amulet of Steel/Block": 2,
+          "Cursed Hair Comb/Vampirism": 1,
+          "Cursed Hair Comb/Activation": 1,
+          "Amulet of Agility/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Holy Spear/Block": 2,
+          "Holy Spear/Blind": 5,
+          "Holy Spear/DealDamage": 11,
+          "Holy Spear/Activation": 11,
+          "Amulet of Light/Regeneration": 6,
+          "Wooden Sword/DealDamage": 4,
+          "Cursed Hair Comb/Health": 7,
+          "Wooden Sword/Activation": 7,
+          "Broom/DealDamage": 5,
+          "Broom/Blind": 1,
+          "Broom/Activation": 8,
+          "Mana Orb/Mana": 9,
+          "Holy Spear/Cold": 3,
+          "Thornbloom/Spikes": 1,
+          "Thornbloom/Empower": 1,
+          "Thornbloom/DealDamage": 1,
+          "Thornbloom/Activation": 4,
+          "Stone/MissedAttack": 24,
+          "Stone/Activation": 30,
+          "Stone/DealDamage": 6,
+          "Stoned/Block": 4,
+          "Holy Spear/InvulnerableEnd": 1,
+          "Stone Armor/Spikes": 3,
+          "Stone Armor/Empower": 3,
+          "Moon Shield/DrainStamina": 2,
+          "Moon Shield/Activation": 2,
+          "Wooden Sword/MissedAttack": 3,
+          "Strong Heroic Potion/Stamina": 3,
+          "Strong Heroic Potion/Empower": 3,
+          "Strong Heroic Potion/Activation": 1,
+          "Thornbloom/MissedAttack": 3,
+          "Broom/MissedAttack": 3,
+          "Holy Spear/Poison": 3,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Heroic Potion/Activation": 1,
+          "Thornbloom/OutofStamina": 2,
+          "Wooden Sword/OutofStamina": 2
+        },
+        "first_s": {
+          "Stone Armor/Block": 0.0,
+          "Amulet of Steel/Empower": 0.0,
+          "Thornbloom/TemporaryMaxHealth": 0.0,
+          "Amulet of Steel/Activation": 0.0,
+          "Moon Shield/Mana": 0.0,
+          "Holy Spear/InvulnerableStart": 0.0,
+          "Holy Spear/Mana": 0.0,
+          "Amulet of Agility/Mana": 0.0,
+          "Stone Armor/Activation": 0.0,
+          "Hardwood/Block": 0.0,
+          "Hardwood/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Amulet of Alchemy/Lucky": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Light/TemporaryMaxHealth": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Amulet of Steel/Block": 0.0,
+          "Cursed Hair Comb/Vampirism": 0.0,
+          "Cursed Hair Comb/Activation": 0.0,
+          "Amulet of Agility/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Holy Spear/Block": 0.5833333333333335,
+          "Holy Spear/Blind": 0.5833333333333335,
+          "Holy Spear/DealDamage": 0.5833333333333335,
+          "Holy Spear/Activation": 0.5833333333333335,
+          "Amulet of Light/Regeneration": 0.5833333333333335,
+          "Wooden Sword/DealDamage": 1.3666666666666667,
+          "Cursed Hair Comb/Health": 1.3666666666666667,
+          "Wooden Sword/Activation": 1.3666666666666667,
+          "Broom/DealDamage": 1.5999999999999992,
+          "Broom/Blind": 1.5999999999999992,
+          "Broom/Activation": 1.5999999999999992,
+          "Mana Orb/Mana": 1.5999999999999992,
+          "Holy Spear/Cold": 2.0499999999999976,
+          "Thornbloom/Spikes": 2.083333333333331,
+          "Thornbloom/Empower": 2.083333333333331,
+          "Thornbloom/DealDamage": 2.083333333333331,
+          "Thornbloom/Activation": 2.083333333333331,
+          "Stone/MissedAttack": 2.4833333333333294,
+          "Stone/Activation": 2.4833333333333294,
+          "Stone/DealDamage": 2.499999999999996,
+          "Stoned/Block": 2.499999999999996,
+          "Holy Spear/InvulnerableEnd": 3.016666666666661,
+          "Stone Armor/Spikes": 3.766666666666658,
+          "Stone Armor/Empower": 3.766666666666658,
+          "Moon Shield/DrainStamina": 3.9999999999999907,
+          "Moon Shield/Activation": 3.9999999999999907,
+          "Wooden Sword/MissedAttack": 4.116666666666657,
+          "Strong Heroic Potion/Stamina": 4.266666666666657,
+          "Strong Heroic Potion/Empower": 4.266666666666657,
+          "Strong Heroic Potion/Activation": 4.266666666666657,
+          "Thornbloom/MissedAttack": 4.266666666666657,
+          "Broom/MissedAttack": 4.966666666666654,
+          "Holy Spear/Poison": 6.016666666666651,
+          "Heroic Potion/Stamina": 6.599999999999982,
+          "Heroic Potion/Empower": 6.599999999999982,
+          "Heroic Potion/Activation": 6.599999999999982,
+          "Thornbloom/OutofStamina": 11.116666666666799,
+          "Wooden Sword/OutofStamina": 11.700000000000161
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_kind": "human_reference",
+  "witness_shadow_live_dynamic": null,
+  "feasible_witness_verified": true,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:a0521a35-1aa1-40ad-954a-a54f6bd61c52",
+      "split": "train",
+      "name": "run_id:a0521a35-1aa1-40ad-954a-a54f6bd61c52:r18",
+      "character": "Reaper",
+      "round": 18,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 350,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 8.0,
+      "class_modifiers": {
+        "stamina": 8.0
+      },
+      "items": [
+        {
+          "id": "Relic Case",
+          "gems": [],
+          "at": [
+            1,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            6,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            6,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": [],
+          "at": [
+            6,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Holy Spear",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 270
+        },
+        {
+          "id": "Thornbloom",
+          "gems": [],
+          "at": [
+            4,
+            1
+          ],
+          "r": 270
+        },
+        {
+          "id": "Moon Shield",
+          "gems": [],
+          "at": [
+            0,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone Armor",
+          "gems": [],
+          "at": [
+            1,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Strong Heroic Potion",
+          "gems": [],
+          "at": [
+            4,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            6,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stoned",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Amulet of Light",
+          "gems": [],
+          "at": [
+            4,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Amulet of Steel",
+          "gems": [],
+          "at": [
+            3,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Amulet of Steel",
+          "gems": [],
+          "at": [
+            3,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Amulet of Alchemy",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Amulet of Agility",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 270
+        },
+        {
+          "id": "Flawless Topaz",
+          "gems": [],
+          "at": [
+            5,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Heroic Potion",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Evil Cap",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone",
+          "gems": [],
+          "at": [
+            1,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone",
+          "gems": [],
+          "at": [
+            5,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": [],
+          "at": [
+            6,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Regular Amethyst",
+          "gems": [],
+          "at": [
+            0,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": [],
+          "at": [
+            0,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Amethyst",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Cursed Hair Comb",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Hardwood",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone",
+          "gems": [],
+          "at": [
+            2,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone",
+          "gems": [],
+          "at": [
+            4,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": [],
+          "at": [
+            3,
+            6
+          ],
+          "r": 180
+        },
+        {
+          "id": "Wooden Sword",
+          "gems": [],
+          "at": [
+            1,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Chipped Sapphire",
+          "gems": [],
+          "at": [
+            3,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Sapphire",
+          "gems": [],
+          "at": [
+            4,
+            6
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [
+        {
+          "id": "Broom",
+          "gems": []
+        },
+        {
+          "id": "Shield of Valor",
+          "gems": []
+        }
+      ],
+      "group": "run:a0521a35-1aa1-40ad-954a-a54f6bd61c52",
+      "date": "2026-10-09",
+      "rating": 390.660898,
+      "prior_wins": 12,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.7954545454545454,
+    "mean_margin": 0.5429958655227374,
+    "eval_count": 44,
+    "surr_score": 1.3442420959472656,
+    "origin": "bag_seam_anchor",
+    "lns_rounds": 5,
+    "unique_seen": 297,
+    "total_sims": 588,
+    "elapsed_s": 29.046903916983865,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "win_rate": 0.578125
+  },
+  "reference_independent": {
+    "outcomes": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "win_rate": 0.8125
+  },
+  "representatives": [
+    {
+      "candidate_id": 228,
+      "status": "static_screen_rejected",
+      "outcomes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "win_rate": 0.6328125,
+      "delta_pp": 5.46875
+    },
+    {
+      "candidate_id": 308,
+      "status": "race_not_returned",
+      "outcomes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "win_rate": 0.609375,
+      "delta_pp": 3.125
+    },
+    {
+      "candidate_id": 63,
+      "status": "deduplicated",
+      "outcomes": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "win_rate": 0.4375,
+      "delta_pp": -14.0625
+    }
+  ],
+  "panel_metadata": {
+    "available_groups": 149,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 0
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      4082235507
+    ],
+    [
+      "run_id:bdd97528-291d-4985-a363-d6799a89e304:r18",
+      4082235508
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      4082235509
+    ],
+    [
+      "run_id:39c09e5d-3081-425a-a207-d0d7f7881c86:r18",
+      4082235510
+    ],
+    [
+      "run_id:ffd843e1-3388-43ef-b597-0bf7d8be9473:r18",
+      4082235511
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r18",
+      4082235512
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      4082235513
+    ],
+    [
+      "run_id:bdd97528-291d-4985-a363-d6799a89e304:r18",
+      4082235514
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      4082235515
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      4082235516
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      4082235517
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      4082235518
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      4082235519
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      4082235520
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      4082235521
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r18",
+      4082235522
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      4082235523
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      4082235524
+    ],
+    [
+      "run_id:c2063e4a-7e4d-42c8-b376-3e4900e921a7:r18",
+      4082235525
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      4082235526
+    ],
+    [
+      "run_id:3f7695b1-d32f-4fd9-b1b5-a530fd2b0fe0:r18",
+      4082235527
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      4082235528
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      4082235529
+    ],
+    [
+      "run_id:5525fa2d-ad74-4b32-847b-a5e616dc7b66:r18",
+      4082235530
+    ],
+    [
+      "run_id:7bbd8a46-63a6-4639-8995-ab95c13432c6:r18",
+      4082235531
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      4082235532
+    ],
+    [
+      "run_id:1754e201-b0f0-4d3a-9f17-c4f6ee72e0ba:r18",
+      4082235533
+    ],
+    [
+      "run_id:f722db59-9ecd-4501-be04-f21150a76f8d:r18",
+      4082235534
+    ],
+    [
+      "run_id:c45f7bb5-5d68-453d-8aec-e87fd35d153d:r18",
+      4082235535
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      4082235536
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      4082235537
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      4082235538
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      4082235539
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      4082235540
+    ],
+    [
+      "run_id:0b5ff6d0-04d5-441b-b062-7dfb4910f302:r18",
+      4082235541
+    ],
+    [
+      "run_id:ffd843e1-3388-43ef-b597-0bf7d8be9473:r18",
+      4082235542
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      4082235543
+    ],
+    [
+      "run_id:555602ea-e612-49a6-93ef-9fda57c15468:r18",
+      4082235544
+    ],
+    [
+      "run_id:ce981bd2-49f0-4f74-8c3b-7108843df679:r18",
+      4082235545
+    ],
+    [
+      "run_id:c45f7bb5-5d68-453d-8aec-e87fd35d153d:r18",
+      4082235546
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      4082235547
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r18",
+      4082235548
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      4082235549
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      4082235550
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      4082235551
+    ],
+    [
+      "run_id:1c402985-9d92-4eaa-b1b0-ddd43c3d3139:r18",
+      4082235552
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      4082235553
+    ],
+    [
+      "run_id:77497757-ccb3-4666-970a-546041f30e4e:r18",
+      4082235554
+    ],
+    [
+      "run_id:eadb8661-156b-4006-bc17-89381c0b79a1:r18",
+      4082235555
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      4082235556
+    ],
+    [
+      "run_id:477ff336-c2c0-4721-94a5-a4bff885cf49:r18",
+      4082235557
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      4082235558
+    ],
+    [
+      "run_id:0b5ff6d0-04d5-441b-b062-7dfb4910f302:r18",
+      4082235559
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      4082235560
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      4082235561
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      4082235562
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      4082235563
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      4082235564
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      4082235565
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      4082235566
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      4082235567
+    ],
+    [
+      "run_id:d79266b2-2e2d-4e5b-ae4e-06e4967946bc:r18",
+      4082235568
+    ],
+    [
+      "run_id:f722db59-9ecd-4501-be04-f21150a76f8d:r18",
+      4082235569
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r18",
+      4082235570
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      4082235571
+    ],
+    [
+      "run_id:ce981bd2-49f0-4f74-8c3b-7108843df679:r18",
+      4082235572
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      4082235573
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      4082235574
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      4082235575
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r18",
+      4082235576
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r18",
+      4082235577
+    ],
+    [
+      "run_id:55ca01e4-32a8-459b-8358-10751b0a4575:r18",
+      4082235578
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      4082235579
+    ],
+    [
+      "run_id:bdd97528-291d-4985-a363-d6799a89e304:r18",
+      4082235580
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      4082235581
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r18",
+      4082235582
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      4082235583
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      4082235584
+    ],
+    [
+      "run_id:bdd97528-291d-4985-a363-d6799a89e304:r18",
+      4082235585
+    ],
+    [
+      "run_id:83e181c5-95fe-4943-99ce-6f2a3edc7d98:r18",
+      4082235586
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      4082235587
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      4082235588
+    ],
+    [
+      "run_id:6cefa02d-9f6f-4e1d-93d8-1a144efa8336:r18",
+      4082235589
+    ],
+    [
+      "run_id:d7582418-02c1-4f00-9f49-d645c2bfe8dc:r18",
+      4082235590
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      4082235591
+    ],
+    [
+      "run_id:ffd843e1-3388-43ef-b597-0bf7d8be9473:r18",
+      4082235592
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      4082235593
+    ],
+    [
+      "run_id:1754e201-b0f0-4d3a-9f17-c4f6ee72e0ba:r18",
+      4082235594
+    ],
+    [
+      "run_id:d7582418-02c1-4f00-9f49-d645c2bfe8dc:r18",
+      4082235595
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r18",
+      4082235596
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      4082235597
+    ],
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r18",
+      4082235598
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r18",
+      4082235599
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      4082235600
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      4082235601
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      4082235602
+    ],
+    [
+      "run_id:3f7695b1-d32f-4fd9-b1b5-a530fd2b0fe0:r18",
+      4082235603
+    ],
+    [
+      "run_id:81becb75-d332-4a9e-948c-83a9c6cd267b:r18",
+      4082235604
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      4082235605
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      4082235606
+    ],
+    [
+      "run_id:ffd843e1-3388-43ef-b597-0bf7d8be9473:r18",
+      4082235607
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      4082235608
+    ],
+    [
+      "run_id:f1acfeec-d883-4971-a4c9-62e4a03c7d9d:r18",
+      4082235609
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      4082235610
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r18",
+      4082235611
+    ],
+    [
+      "run_id:3b121bdc-cbe5-4ef8-b46f-51bbf5ce7538:r18",
+      4082235612
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r18",
+      4082235613
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r18",
+      4082235614
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      4082235615
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      4082235616
+    ],
+    [
+      "run_id:30e98257-7615-49a9-9b1d-73d0f669797c:r18",
+      4082235617
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      4082235618
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      4082235619
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      4082235620
+    ],
+    [
+      "run_id:c2063e4a-7e4d-42c8-b376-3e4900e921a7:r18",
+      4082235621
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      4082235622
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      4082235623
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      4082235624
+    ],
+    [
+      "run_id:1c402985-9d92-4eaa-b1b0-ddd43c3d3139:r18",
+      4082235625
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      4082235626
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r18",
+      4082235627
+    ],
+    [
+      "run_id:d7582418-02c1-4f00-9f49-d645c2bfe8dc:r18",
+      4082235628
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      4082235629
+    ],
+    [
+      "run_id:20a4cd8a-4c0e-462f-923b-0b9a3395c9a5:r18",
+      4082235630
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      4082235631
+    ],
+    [
+      "run_id:ce981bd2-49f0-4f74-8c3b-7108843df679:r18",
+      4082235632
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      4082235633
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      4082235634
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r18",
+      2510571594
+    ],
+    [
+      "run_id:78fbbdbd-b936-4488-8328-598842654ee7:r18",
+      2135371407
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r18",
+      2647716657
+    ]
+  ],
+  "offline_elapsed_s": 30.840102790971287,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

@@ -1,0 +1,159 @@
+{
+  "scope": "archived training inventories stratified by cached structural shortfall",
+  "R13-18": {
+    "inventories": 16,
+    "connected_cards": {
+      "v3": 6.0,
+      "integrated": 6.5,
+      "human": 6.5625
+    },
+    "route_triggered": 6,
+    "route_competed": 6,
+    "route_won": 2,
+    "integrated vs v3": {
+      "mean": 0.0107421875,
+      "ci95": [
+        -0.01220703125,
+        0.04052734375
+      ],
+      "runs": 16,
+      "states": 16
+    },
+    "integrated vs human": {
+      "mean": -0.17431640625,
+      "ci95": [
+        -0.23828125,
+        -0.1142578125
+      ],
+      "runs": 16,
+      "states": 16
+    },
+    "human vs v3": {
+      "mean": 0.18505859375,
+      "ci95": [
+        0.12255859375,
+        0.2509765625
+      ],
+      "runs": 16,
+      "states": 16
+    }
+  },
+  "R16-18": {
+    "inventories": 12,
+    "connected_cards": {
+      "v3": 6.166666666666667,
+      "integrated": 6.833333333333333,
+      "human": 6.916666666666667
+    },
+    "route_triggered": 6,
+    "route_competed": 6,
+    "route_won": 2,
+    "integrated vs v3": {
+      "mean": 0.014973958333333334,
+      "ci95": [
+        -0.016276041666666668,
+        0.054036458333333336
+      ],
+      "runs": 12,
+      "states": 12
+    },
+    "integrated vs human": {
+      "mean": -0.16927083333333334,
+      "ci95": [
+        -0.232421875,
+        -0.11197916666666667
+      ],
+      "runs": 12,
+      "states": 12
+    },
+    "human vs v3": {
+      "mean": 0.18424479166666666,
+      "ci95": [
+        0.12434895833333333,
+        0.2513020833333333
+      ],
+      "runs": 12,
+      "states": 12
+    }
+  },
+  "archived_shortfall": {
+    "inventories": 8,
+    "connected_cards": {
+      "v3": 6.5,
+      "integrated": 7.25,
+      "human": 7.25
+    },
+    "route_triggered": 4,
+    "route_competed": 4,
+    "route_won": 1,
+    "integrated vs v3": {
+      "mean": 0.01171875,
+      "ci95": [
+        -0.03515625,
+        0.0703125
+      ],
+      "runs": 8,
+      "states": 8
+    },
+    "integrated vs human": {
+      "mean": -0.212890625,
+      "ci95": [
+        -0.2841796875,
+        -0.1455078125
+      ],
+      "runs": 8,
+      "states": 8
+    },
+    "human vs v3": {
+      "mean": 0.224609375,
+      "ci95": [
+        0.1484375,
+        0.30078125
+      ],
+      "runs": 8,
+      "states": 8
+    }
+  },
+  "runtime_shortfall": {
+    "inventories": 2,
+    "connected_cards": {
+      "v3": 4.5,
+      "integrated": 8.5,
+      "human": 9.0
+    },
+    "route_triggered": 2,
+    "route_competed": 2,
+    "route_won": 1,
+    "integrated vs v3": {
+      "mean": 0.10546875,
+      "ci95": [
+        0.0234375,
+        0.1875
+      ],
+      "runs": 2,
+      "states": 2
+    },
+    "integrated vs human": {
+      "mean": -0.1484375,
+      "ci95": [
+        -0.1796875,
+        -0.1171875
+      ],
+      "runs": 2,
+      "states": 2
+    },
+    "human vs v3": {
+      "mean": 0.25390625,
+      "ci95": [
+        0.140625,
+        0.3671875
+      ],
+      "runs": 2,
+      "states": 2
+    }
+  },
+  "seconds_max": {
+    "v3": 25.142715417023282,
+    "integrated": 25.22817162499996
+  }
+}

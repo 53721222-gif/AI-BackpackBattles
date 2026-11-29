@@ -1,0 +1,131 @@
+{
+  "generations": [
+    {
+      "generation": 0,
+      "epoch": "db857a0ff7addc0d0c3c1e87",
+      "cells": 4,
+      "champion": "02fbf46821693a393828",
+      "champion_quality": 0.3333333333333333,
+      "cores": 4,
+      "damage_families": [
+        "attrition",
+        "direct",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "epoch": "57e80789782a285ac5b30a9b",
+      "cells": 4,
+      "champion": "02fbf46821693a393828",
+      "champion_quality": 1.3333333333333333,
+      "cores": 4,
+      "damage_families": [
+        "attrition",
+        "direct",
+        "poison_pressure"
+      ]
+    }
+  ],
+  "evaluations": 22,
+  "evolution_errors": [
+    {
+      "seed": 950793379,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 323, in addToInventory\n    if self.has_method('onAddToInventory'):self.onAddToInventory()\n                                           ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/LuckyCat.gd\", line 96, in onAddToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/LuckyCat.gd\", line 75, in updatePaws\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/LuckyCat.gd\", line 29, in getCounterValue\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 207, in __getattr__\n    raise AttributeError(f'{self.entry[\"id\"]}: shop API/field {key}')\nAttributeError: Lucky Cat: shop API/field getAffectedGoldValue\n"
+    }
+  ],
+  "confirmation_errors": [],
+  "training_games": 66,
+  "frozen_archive_sha256": "c8f4ac918ff7cc64c79cd30681714f6735b2d4e199e390eb1d8eb19d055ef799",
+  "wall_s": 57.79620983300265,
+  "network_training": false,
+  "step3_3": false,
+  "confirmation_used_for_selection": false,
+  "paired_vs_random_buy4": {
+    "uniform": {
+      "n": 4,
+      "mean_wins": 0,
+      "baseline_mean_wins": 1,
+      "paired_delta": -1,
+      "paired_seed_bootstrap_95": [
+        -1.75,
+        -0.25
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5,
+      "cores": {
+        "__no_equipment__": 3,
+        "Garlic": 1
+      },
+      "damage_families": {
+        "attrition": 4
+      }
+    },
+    "random_buy4": {
+      "n": 4,
+      "mean_wins": 1,
+      "baseline_mean_wins": 1,
+      "paired_delta": 0,
+      "paired_seed_bootstrap_95": [
+        0,
+        0
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 6,
+      "cores": {
+        "Fly Agaric": 1,
+        "Stone": 1,
+        "Claws of Attack": 1,
+        "Hungry Blade": 1
+      },
+      "damage_families": {
+        "poison_pressure": 1,
+        "direct": 3
+      }
+    },
+    "champion": {
+      "n": 4,
+      "mean_wins": 0,
+      "baseline_mean_wins": 1,
+      "paired_delta": -1,
+      "paired_seed_bootstrap_95": [
+        -1.75,
+        -0.25
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5,
+      "cores": {
+        "__no_equipment__": 2,
+        "Banana": 1,
+        "Walrus Tusk": 1
+      },
+      "damage_families": {
+        "attrition": 4
+      }
+    },
+    "portfolio": {
+      "n": 4,
+      "mean_wins": 0,
+      "baseline_mean_wins": 1,
+      "paired_delta": -1,
+      "paired_seed_bootstrap_95": [
+        -1.75,
+        -0.25
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5,
+      "cores": {
+        "Seal the Deal": 1,
+        "__no_equipment__": 1,
+        "Fly Agaric": 1,
+        "Pestilence Flask": 1
+      },
+      "damage_families": {
+        "attrition": 2,
+        "poison_pressure": 2
+      }
+    }
+  },
+  "evolution_history_actual_fights": 50,
+  "evolution_history_search_uses": 90
+}

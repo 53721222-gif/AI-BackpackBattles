@@ -1,0 +1,51 @@
+{
+  "stage": "3.1",
+  "scope": "user-added life/state/objective contract and shop-core prototype",
+  "status": "life_rules_verified_shop_parity_pending",
+  "created_utc": "2026-11-21T09:08:01.280061+00:00",
+  "training_started": false,
+  "purchase_ai_started": false,
+  "purchase_evaluation_ready": false,
+  "resource_repair_default": false,
+  "tests_passed": 82,
+  "new_tests": 28,
+  "original_life_states": 144,
+  "original_life_transitions": 288,
+  "original_life_differences": 0,
+  "native_runs": 8,
+  "native_fights": 40,
+  "native_live_deferred": true,
+  "native_driver": "no shopping; lifecycle only, not policy evaluation",
+  "preserved_outputs": {
+    "stage2": 362,
+    "stage2_1": 199,
+    "stage2_1/step2": 192,
+    "stage2_2": 450,
+    "stage2_warm_start": 807
+  },
+  "models_unchanged": true,
+  "native_unchanged": true,
+  "frozen_solver_sources_unchanged": true,
+  "source_sha256": {
+    "backpack_v2/run_rules.py": "81eca9af8d5632a3ab9a16c1cd1115f20f9f95bd7430bd998ec2f5db32e8eac3",
+    "backpack_v2/shop_catalog.py": "c097d20f569b713e2b67bc59f4380fdee862dbf902c6efa13b2106d8e523b71b",
+    "backpack_v2/shop_env.py": "f6da51bf60b6d06d97fa9560986bc2976fcc881c80886d239edf5a9414030c3d",
+    "backpack_v2/test_run_rules.py": "5a0158d4476b79919c0184ccac1166476166b3b66304a0b338e492402d65dbd4",
+    "backpack_v2/test_shop_env.py": "15cac59036f84abe04e3195d3c3eec135ac0e8f69c417ded48970d0971814954",
+    "tools/check_shop_run_rules.py": "a4ea8355d51e0375b79c46392744bb580eb1541447ee157b260c44b7bfe4db32",
+    "tools/check_shop_lifecycle.py": "a3f0aa46f6794624777db536c6236f802d469d649d79e8309f285917027e6d50"
+  },
+  "artifact_sha256": {
+    "output/backpack_v2/stage3_1/design.md": "0788b77976117b071a7456e1cd9c3a529b6686a4e0765f9e8fe0511302f4327c",
+    "output/backpack_v2/stage3_1/life_oracle/cases.json": "b6ce3ad6dec8b0e6e1f6abc4c12a05fcf3195b7e3acd837cbb6ce5b2ff55d9e3",
+    "output/backpack_v2/stage3_1/life_oracle/godot.log": "1b64a044f2a46c485ba15959fdcfddfa1858d3bdbe3876e2dd604e0a4f37143e",
+    "output/backpack_v2/stage3_1/life_oracle/project.godot": "f641c4a43c5883aab618bb5eb341daf49b915894204d65a7cfc0adc725b43994",
+    "output/backpack_v2/stage3_1/life_oracle/result.json": "d0824f70da8e6f08c2a86289ec7b64cc5f8a820fe1846a4b97e40aab98c0b95e",
+    "output/backpack_v2/stage3_1/life_oracle/rules.gd": "6f4919a7921f8629eec0c5258f97109f08a95ad1970d66c45ad3536bf34f6e3c",
+    "output/backpack_v2/stage3_1/life_oracle/summary.json": "0fe014e62c5cbb34dc2b9f49d56fde7782cfed63eae9841b44757d5023a75f63",
+    "output/backpack_v2/stage3_1/native-lifecycle-smoke.json": "a55b5a502a40476911f14480459402dc2b3ca55bc9d1228d2fae08bfb55b038a",
+    "output/backpack_v2/stage3_1/preservation.json": "a6990c1d301cbde93ca73881e136e71668ec13adbfb588ac28285cee3773b33e",
+    "output/backpack_v2/stage3_1/report.md": "ab42b2eb4ee95bcbcdb77697554b261470aaa81e6e3ac2a6bcc529f82eb33a71",
+    "output/backpack_v2/stage3_1/tests.log": "3a0f4fe8f80de632c4304f24f7ea9fbe5ea11eea383bab0f6f0e523e07b9c4ee"
+  }
+}

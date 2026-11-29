@@ -1,0 +1,2527 @@
+{
+  "case_id": "08-steel-daggers",
+  "name": "钢龙铜指虎锤匕",
+  "seed": 43,
+  "conclusion": "complete_candidates_not_returned_see_status_counts",
+  "generated": 683,
+  "generated_in_budget": 683,
+  "geometry_complete": 105,
+  "mechanism_complete": 105,
+  "invalid_complete": [],
+  "complete_status_counts": {
+    "static_screen_rejected": 95,
+    "race_not_returned": 4,
+    "deduplicated": 6
+  },
+  "complete_ids": [
+    1,
+    10,
+    12,
+    13,
+    24,
+    25,
+    26,
+    34,
+    36,
+    37,
+    41,
+    51,
+    80,
+    97,
+    98,
+    110,
+    114,
+    119,
+    123,
+    124,
+    126,
+    128,
+    131,
+    135,
+    136,
+    138,
+    140,
+    141,
+    144,
+    147,
+    148,
+    151,
+    153,
+    156,
+    160,
+    162,
+    165,
+    166,
+    176,
+    178,
+    181,
+    191,
+    194,
+    196,
+    199,
+    201,
+    202,
+    214,
+    216,
+    230,
+    250,
+    255,
+    267,
+    269,
+    279,
+    284,
+    285,
+    293,
+    309,
+    312,
+    315,
+    319,
+    320,
+    327,
+    344,
+    349,
+    351,
+    360,
+    373,
+    411,
+    412,
+    413,
+    422,
+    424,
+    425,
+    430,
+    432,
+    433,
+    446,
+    448,
+    449,
+    469,
+    470,
+    501,
+    502,
+    508,
+    517,
+    519,
+    526,
+    527,
+    529,
+    552,
+    559,
+    560,
+    573,
+    576,
+    600,
+    601,
+    603,
+    637,
+    645,
+    650,
+    667,
+    671,
+    676
+  ],
+  "first_complete_s": 0.7756533750216477,
+  "returned_geometry": {
+    "passed": false,
+    "checks": [
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Steel Dragon",
+          "dst": [
+            "Spectral Dagger"
+          ],
+          "minimum": 2
+        },
+        "value": 3,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Mana Orb",
+          "dst": [
+            "Spectral Dagger",
+            "Hammer",
+            "Brass Knuckles"
+          ],
+          "minimum": 2
+        },
+        "value": 1,
+        "passed": false
+      }
+    ],
+    "progress": 1.5
+  },
+  "returned_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 13.283333333333573,
+        "counts": {
+          "Evil Cap/Activation": 2,
+          "Protective Purse/Block": 4,
+          "Steel Dragon/Activation": 13,
+          "Spectral Dagger/DealDamage": 42,
+          "Spectral Dagger/Activation": 44,
+          "Steel Dragon/DealDamage": 10,
+          "Hammer/DealDamage": 5,
+          "Hammer/Stun": 3,
+          "Spectral Dagger/MissedAttack": 3,
+          "Mana Orb/Mana": 9,
+          "Hammer/Activation": 6,
+          "Heart Container/Regeneration": 5,
+          "Heart Container/Activation": 5,
+          "Chipped Amethyst/Activation": 3,
+          "Brass Knuckles/DealDamage": 4,
+          "Brass Knuckles/Activation": 4,
+          "Vampiric Gloves/Vampirism": 1,
+          "Vampiric Gloves/Activation": 1,
+          "Spectral Dagger/Mana": 15,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Mana": 2,
+          "Corrupted Crystal/Activation": 3,
+          "Chipped Ruby/DealDamage": 1,
+          "Chipped Ruby/Health": 1,
+          "Chipped Ruby/Activation": 1,
+          "Knife to Meet You/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Toolbox/Health": 31,
+          "Brass Knuckles/Stun": 2,
+          "Chipped Amethyst/Poison": 1,
+          "Hammer/MissedAttack": 1,
+          "Steel Dragon/CriticalDamage": 1,
+          "Chipped Amethyst/Cold": 1
+        },
+        "first_s": {
+          "Evil Cap/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Spectral Dagger/DealDamage": 1.7833333333333319,
+          "Spectral Dagger/Activation": 1.7833333333333319,
+          "Steel Dragon/DealDamage": 2.1333333333333306,
+          "Hammer/DealDamage": 2.3999999999999964,
+          "Hammer/Stun": 2.3999999999999964,
+          "Spectral Dagger/MissedAttack": 2.3999999999999964,
+          "Mana Orb/Mana": 2.3999999999999964,
+          "Hammer/Activation": 2.3999999999999964,
+          "Heart Container/Regeneration": 2.8999999999999946,
+          "Heart Container/Activation": 2.8999999999999946,
+          "Chipped Amethyst/Activation": 3.2333333333333267,
+          "Brass Knuckles/DealDamage": 3.4666666666666592,
+          "Brass Knuckles/Activation": 3.4666666666666592,
+          "Vampiric Gloves/Vampirism": 3.6166666666666587,
+          "Vampiric Gloves/Activation": 3.6166666666666587,
+          "Spectral Dagger/Mana": 3.6333333333333253,
+          "Mana Potion/Mana": 3.6333333333333253,
+          "Mana Potion/TemporaryMaxHealth": 3.6333333333333253,
+          "Heroic Potion/Stamina": 3.6333333333333253,
+          "Heroic Potion/Empower": 3.6333333333333253,
+          "Mana Potion/Activation": 3.6333333333333253,
+          "Potion Belt/Mana": 3.6333333333333253,
+          "Corrupted Crystal/Activation": 3.849999999999991,
+          "Chipped Ruby/DealDamage": 4.799999999999988,
+          "Chipped Ruby/Health": 4.799999999999988,
+          "Chipped Ruby/Activation": 4.799999999999988,
+          "Knife to Meet You/Activation": 4.799999999999988,
+          "Toolbox/BattleRageStart": 5.116666666666654,
+          "Toolbox/Health": 5.23333333333332,
+          "Brass Knuckles/Stun": 6.349999999999983,
+          "Chipped Amethyst/Poison": 6.566666666666649,
+          "Hammer/MissedAttack": 6.583333333333315,
+          "Steel Dragon/CriticalDamage": 8.883333333333354,
+          "Chipped Amethyst/Cold": 10.333333333333426
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 4.583333333333322,
+        "counts": {
+          "Protective Purse/Block": 4,
+          "Steel Dragon/Activation": 5,
+          "Evil Cap/Activation": 2,
+          "Spectral Dagger/DealDamage": 7,
+          "Spectral Dagger/Activation": 7,
+          "Mana Orb/Mana": 2,
+          "Steel Dragon/MissedAttack": 1,
+          "Hammer/DealDamage": 1,
+          "Hammer/Activation": 1,
+          "Spectral Dagger/Mana": 4,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Empower": 1,
+          "Potion Belt/Heat": 1,
+          "Steel Dragon/DealDamage": 2,
+          "Heart Container/Regeneration": 1,
+          "Heart Container/Activation": 1,
+          "Chipped Amethyst/Activation": 1,
+          "Brass Knuckles/DealDamage": 1,
+          "Brass Knuckles/Activation": 1,
+          "Vampiric Gloves/Vampirism": 1,
+          "Vampiric Gloves/Activation": 1,
+          "Corrupted Crystal/Activation": 1
+        },
+        "first_s": {
+          "Protective Purse/Block": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Spectral Dagger/DealDamage": 1.7166666666666655,
+          "Spectral Dagger/Activation": 1.7166666666666655,
+          "Mana Orb/Mana": 1.7833333333333319,
+          "Steel Dragon/MissedAttack": 2.033333333333331,
+          "Hammer/DealDamage": 2.2999999999999967,
+          "Hammer/Activation": 2.2999999999999967,
+          "Spectral Dagger/Mana": 2.3166666666666633,
+          "Mana Potion/Mana": 2.3166666666666633,
+          "Mana Potion/TemporaryMaxHealth": 2.3166666666666633,
+          "Heroic Potion/Stamina": 2.3166666666666633,
+          "Heroic Potion/Empower": 2.3166666666666633,
+          "Mana Potion/Activation": 2.3166666666666633,
+          "Potion Belt/Empower": 2.3166666666666633,
+          "Potion Belt/Heat": 2.3166666666666633,
+          "Steel Dragon/DealDamage": 2.7833333333333283,
+          "Heart Container/Regeneration": 2.966666666666661,
+          "Heart Container/Activation": 2.966666666666661,
+          "Chipped Amethyst/Activation": 3.1999999999999935,
+          "Brass Knuckles/DealDamage": 3.383333333333326,
+          "Brass Knuckles/Activation": 3.383333333333326,
+          "Vampiric Gloves/Vampirism": 3.766666666666658,
+          "Vampiric Gloves/Activation": 3.766666666666658,
+          "Corrupted Crystal/Activation": 3.849999999999991
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 10.033333333333411,
+        "counts": {
+          "Steel Dragon/Activation": 10,
+          "Protective Purse/Block": 4,
+          "Evil Cap/Activation": 2,
+          "Spectral Dagger/DealDamage": 25,
+          "Spectral Dagger/Activation": 27,
+          "Mana Orb/Mana": 7,
+          "Spectral Dagger/Mana": 9,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Regeneration": 1,
+          "Potion Belt/Spikes": 1,
+          "Steel Dragon/DealDamage": 7,
+          "Hammer/DealDamage": 4,
+          "Hammer/Activation": 5,
+          "Spectral Dagger/MissedAttack": 2,
+          "Heart Container/Regeneration": 4,
+          "Heart Container/Activation": 4,
+          "Chipped Amethyst/Activation": 3,
+          "Brass Knuckles/DealDamage": 3,
+          "Brass Knuckles/Activation": 3,
+          "Vampiric Gloves/Vampirism": 2,
+          "Vampiric Gloves/Activation": 1,
+          "Corrupted Crystal/Activation": 2,
+          "Knife to Meet You/Activation": 1,
+          "Hammer/Stun": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Chipped Ruby/DealDamage": 1,
+          "Toolbox/Health": 25,
+          "Chipped Ruby/Health": 1,
+          "Chipped Ruby/Activation": 1,
+          "Brass Knuckles/Stun": 1,
+          "Hammer/MissedAttack": 1,
+          "Steel Dragon/CriticalDamage": 1
+        },
+        "first_s": {
+          "Steel Dragon/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Spectral Dagger/DealDamage": 1.816666666666665,
+          "Spectral Dagger/Activation": 1.816666666666665,
+          "Mana Orb/Mana": 1.816666666666665,
+          "Spectral Dagger/Mana": 1.866666666666665,
+          "Mana Potion/Mana": 1.866666666666665,
+          "Mana Potion/TemporaryMaxHealth": 1.866666666666665,
+          "Heroic Potion/Stamina": 1.866666666666665,
+          "Heroic Potion/Empower": 1.866666666666665,
+          "Mana Potion/Activation": 1.866666666666665,
+          "Potion Belt/Regeneration": 1.866666666666665,
+          "Potion Belt/Spikes": 1.866666666666665,
+          "Steel Dragon/DealDamage": 2.083333333333331,
+          "Hammer/DealDamage": 2.3499999999999965,
+          "Hammer/Activation": 2.3499999999999965,
+          "Spectral Dagger/MissedAttack": 2.366666666666663,
+          "Heart Container/Regeneration": 2.8999999999999946,
+          "Heart Container/Activation": 2.8999999999999946,
+          "Chipped Amethyst/Activation": 3.2333333333333267,
+          "Brass Knuckles/DealDamage": 3.349999999999993,
+          "Brass Knuckles/Activation": 3.349999999999993,
+          "Vampiric Gloves/Vampirism": 3.7166666666666583,
+          "Vampiric Gloves/Activation": 3.7166666666666583,
+          "Corrupted Crystal/Activation": 3.849999999999991,
+          "Knife to Meet You/Activation": 4.583333333333322,
+          "Hammer/Stun": 4.783333333333322,
+          "Toolbox/BattleRageStart": 5.166666666666654,
+          "Chipped Ruby/DealDamage": 5.166666666666654,
+          "Toolbox/Health": 5.166666666666654,
+          "Chipped Ruby/Health": 5.166666666666654,
+          "Chipped Ruby/Activation": 5.166666666666654,
+          "Brass Knuckles/Stun": 6.1499999999999835,
+          "Hammer/MissedAttack": 6.633333333333315,
+          "Steel Dragon/CriticalDamage": 8.766666666666682
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "reference_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 12.616666666666873,
+        "counts": {
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Evil Cap/Activation": 2,
+          "Protective Purse/Block": 4,
+          "Steel Dragon/Activation": 11,
+          "Mana Orb/Mana": 10,
+          "Hammer/DealDamage": 5,
+          "Hammer/Activation": 11,
+          "Spectral Dagger/Mana": 14,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Regeneration": 1,
+          "Spectral Dagger/DealDamage": 44,
+          "Spectral Dagger/Activation": 44,
+          "Steel Dragon/DealDamage": 8,
+          "Hammer/MissedAttack": 3,
+          "Brass Knuckles/DealDamage": 5,
+          "Brass Knuckles/Stun": 3,
+          "Brass Knuckles/Activation": 6,
+          "Heart Container/Regeneration": 3,
+          "Heart Container/Activation": 3,
+          "Vampiric Gloves/Vampirism": 1,
+          "Vampiric Gloves/Activation": 1,
+          "Heroic Potion/Stamina": 4,
+          "Heroic Potion/Empower": 4,
+          "Heroic Potion/Activation": 3,
+          "Potion Belt/Vampirism": 1,
+          "Knife to Meet You/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Toolbox/Health": 38,
+          "Steel Dragon/CriticalDamage": 1,
+          "Hammer/CriticalDamage": 3,
+          "Hammer/Stun": 3,
+          "Strong Heroic Potion/Stamina": 2,
+          "Strong Heroic Potion/Empower": 2,
+          "Brass Knuckles/CriticalDamage": 1,
+          "Spectral Dagger/MissedAttack": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Hammer/DealDamage": 1.3666666666666667,
+          "Hammer/Activation": 1.3666666666666667,
+          "Spectral Dagger/Mana": 1.9999999999999978,
+          "Mana Potion/Mana": 1.9999999999999978,
+          "Mana Potion/TemporaryMaxHealth": 1.9999999999999978,
+          "Mana Potion/Activation": 1.9999999999999978,
+          "Potion Belt/Regeneration": 1.9999999999999978,
+          "Spectral Dagger/DealDamage": 1.9999999999999978,
+          "Spectral Dagger/Activation": 1.9999999999999978,
+          "Steel Dragon/DealDamage": 2.066666666666664,
+          "Hammer/MissedAttack": 2.6499999999999955,
+          "Brass Knuckles/DealDamage": 2.8999999999999946,
+          "Brass Knuckles/Stun": 2.8999999999999946,
+          "Brass Knuckles/Activation": 2.8999999999999946,
+          "Heart Container/Regeneration": 3.349999999999993,
+          "Heart Container/Activation": 3.349999999999993,
+          "Vampiric Gloves/Vampirism": 4.4499999999999895,
+          "Vampiric Gloves/Activation": 4.4499999999999895,
+          "Heroic Potion/Stamina": 5.2166666666666535,
+          "Heroic Potion/Empower": 5.2166666666666535,
+          "Heroic Potion/Activation": 5.2166666666666535,
+          "Potion Belt/Vampirism": 5.2166666666666535,
+          "Knife to Meet You/Activation": 5.366666666666653,
+          "Toolbox/BattleRageStart": 5.733333333333318,
+          "Toolbox/Health": 6.083333333333317,
+          "Steel Dragon/CriticalDamage": 6.2333333333333165,
+          "Hammer/CriticalDamage": 6.249999999999983,
+          "Hammer/Stun": 6.249999999999983,
+          "Strong Heroic Potion/Stamina": 7.14999999999998,
+          "Strong Heroic Potion/Empower": 7.14999999999998,
+          "Brass Knuckles/CriticalDamage": 10.216666666666754,
+          "Spectral Dagger/MissedAttack": 10.800000000000116
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 5.18333333333332,
+        "counts": {
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Protective Purse/Block": 4,
+          "Evil Cap/Activation": 2,
+          "Steel Dragon/Activation": 5,
+          "Mana Orb/Mana": 4,
+          "Hammer/DealDamage": 3,
+          "Hammer/Activation": 4,
+          "Spectral Dagger/Mana": 7,
+          "Mana Potion/Mana": 2,
+          "Mana Potion/TemporaryMaxHealth": 2,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Vampirism": 1,
+          "Spectral Dagger/DealDamage": 11,
+          "Spectral Dagger/Activation": 12,
+          "Steel Dragon/DealDamage": 3,
+          "Hammer/MissedAttack": 1,
+          "Brass Knuckles/DealDamage": 2,
+          "Brass Knuckles/Activation": 2,
+          "Heart Container/Regeneration": 1,
+          "Heart Container/Activation": 1,
+          "Vampiric Gloves/Vampirism": 1,
+          "Vampiric Gloves/Activation": 1,
+          "Hammer/Stun": 1,
+          "Spectral Dagger/MissedAttack": 1,
+          "Strong Heroic Potion/Stamina": 1,
+          "Strong Heroic Potion/Empower": 1,
+          "Strong Heroic Potion/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Knife to Meet You/Activation": 1
+        },
+        "first_s": {
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Hammer/DealDamage": 1.183333333333334,
+          "Hammer/Activation": 1.183333333333334,
+          "Spectral Dagger/Mana": 1.816666666666665,
+          "Mana Potion/Mana": 1.816666666666665,
+          "Mana Potion/TemporaryMaxHealth": 1.816666666666665,
+          "Mana Potion/Activation": 1.816666666666665,
+          "Potion Belt/Vampirism": 1.816666666666665,
+          "Spectral Dagger/DealDamage": 1.816666666666665,
+          "Spectral Dagger/Activation": 1.816666666666665,
+          "Steel Dragon/DealDamage": 1.8499999999999983,
+          "Hammer/MissedAttack": 2.366666666666663,
+          "Brass Knuckles/DealDamage": 2.583333333333329,
+          "Brass Knuckles/Activation": 2.583333333333329,
+          "Heart Container/Regeneration": 2.933333333333328,
+          "Heart Container/Activation": 2.933333333333328,
+          "Vampiric Gloves/Vampirism": 3.483333333333326,
+          "Vampiric Gloves/Activation": 3.483333333333326,
+          "Hammer/Stun": 3.566666666666659,
+          "Spectral Dagger/MissedAttack": 4.016666666666658,
+          "Strong Heroic Potion/Stamina": 4.549999999999989,
+          "Strong Heroic Potion/Empower": 4.549999999999989,
+          "Strong Heroic Potion/Activation": 4.549999999999989,
+          "Toolbox/BattleRageStart": 4.949999999999988,
+          "Knife to Meet You/Activation": 4.983333333333321
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 6.366666666666649,
+        "counts": {
+          "Steel Dragon/Activation": 7,
+          "Mana Orb/Mana": 6,
+          "Evil Cap/Activation": 2,
+          "Protective Purse/Block": 4,
+          "Snowball/Cold": 5,
+          "Snowball/Activation": 4,
+          "Hammer/DealDamage": 4,
+          "Hammer/Stun": 2,
+          "Spectral Dagger/Mana": 10,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Regeneration": 1,
+          "Spectral Dagger/DealDamage": 21,
+          "Spectral Dagger/Activation": 22,
+          "Hammer/Activation": 5,
+          "Steel Dragon/MissedAttack": 1,
+          "Hammer/MissedAttack": 1,
+          "Steel Dragon/DealDamage": 4,
+          "Brass Knuckles/DealDamage": 2,
+          "Brass Knuckles/Activation": 2,
+          "Heart Container/Regeneration": 2,
+          "Heart Container/Activation": 2,
+          "Vampiric Gloves/Vampirism": 1,
+          "Vampiric Gloves/Activation": 1,
+          "Heroic Potion/Stamina": 1,
+          "Heroic Potion/Empower": 1,
+          "Strong Heroic Potion/Stamina": 1,
+          "Strong Heroic Potion/Empower": 1,
+          "Heroic Potion/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Knife to Meet You/Activation": 1,
+          "Toolbox/Health": 10,
+          "Brass Knuckles/Stun": 1,
+          "Spectral Dagger/MissedAttack": 1,
+          "Spectral Dagger/CriticalDamage": 1
+        },
+        "first_s": {
+          "Steel Dragon/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Hammer/DealDamage": 1.2500000000000004,
+          "Hammer/Stun": 1.2500000000000004,
+          "Spectral Dagger/Mana": 1.2500000000000004,
+          "Mana Potion/Mana": 1.2500000000000004,
+          "Mana Potion/TemporaryMaxHealth": 1.2500000000000004,
+          "Mana Potion/Activation": 1.2500000000000004,
+          "Potion Belt/Regeneration": 1.2500000000000004,
+          "Spectral Dagger/DealDamage": 1.2500000000000004,
+          "Spectral Dagger/Activation": 1.2500000000000004,
+          "Hammer/Activation": 1.2500000000000004,
+          "Steel Dragon/MissedAttack": 1.866666666666665,
+          "Hammer/MissedAttack": 2.5166666666666626,
+          "Steel Dragon/DealDamage": 2.833333333333328,
+          "Brass Knuckles/DealDamage": 2.8666666666666614,
+          "Brass Knuckles/Activation": 2.8666666666666614,
+          "Heart Container/Regeneration": 3.0333333333333274,
+          "Heart Container/Activation": 3.0333333333333274,
+          "Vampiric Gloves/Vampirism": 3.8833333333333244,
+          "Vampiric Gloves/Activation": 3.8833333333333244,
+          "Heroic Potion/Stamina": 4.883333333333321,
+          "Heroic Potion/Empower": 4.883333333333321,
+          "Strong Heroic Potion/Stamina": 4.883333333333321,
+          "Strong Heroic Potion/Empower": 4.883333333333321,
+          "Heroic Potion/Activation": 4.883333333333321,
+          "Toolbox/BattleRageStart": 5.083333333333321,
+          "Knife to Meet You/Activation": 5.083333333333321,
+          "Toolbox/Health": 5.18333333333332,
+          "Brass Knuckles/Stun": 5.18333333333332,
+          "Spectral Dagger/MissedAttack": 5.18333333333332,
+          "Spectral Dagger/CriticalDamage": 5.18333333333332
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 12.583333333333538,
+        "counts": {
+          "Protective Purse/Block": 4,
+          "Steel Dragon/Activation": 11,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Evil Cap/Activation": 2,
+          "Hammer/DealDamage": 5,
+          "Hammer/Activation": 7,
+          "Mana Orb/Mana": 11,
+          "Spectral Dagger/Mana": 15,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Spikes": 1,
+          "Spectral Dagger/DealDamage": 38,
+          "Spectral Dagger/Activation": 39,
+          "Steel Dragon/DealDamage": 9,
+          "Spectral Dagger/MissedAttack": 1,
+          "Brass Knuckles/DealDamage": 4,
+          "Brass Knuckles/Activation": 4,
+          "Hammer/Stun": 3,
+          "Heart Container/Regeneration": 3,
+          "Heart Container/Activation": 3,
+          "Hammer/MissedAttack": 2,
+          "Knife to Meet You/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Toolbox/Health": 36,
+          "Brass Knuckles/Stun": 2,
+          "Heroic Potion/Stamina": 3,
+          "Heroic Potion/Empower": 3,
+          "Heroic Potion/Activation": 2,
+          "Potion Belt/Lucky": 1,
+          "Spectral Dagger/CriticalDamage": 1,
+          "Strong Heroic Potion/Stamina": 1,
+          "Strong Heroic Potion/Empower": 1
+        },
+        "first_s": {
+          "Protective Purse/Block": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Hammer/DealDamage": 1.5999999999999992,
+          "Hammer/Activation": 1.5999999999999992,
+          "Mana Orb/Mana": 1.5999999999999992,
+          "Spectral Dagger/Mana": 2.0166666666666644,
+          "Mana Potion/Mana": 2.0166666666666644,
+          "Mana Potion/TemporaryMaxHealth": 2.0166666666666644,
+          "Mana Potion/Activation": 2.0166666666666644,
+          "Potion Belt/Spikes": 2.0166666666666644,
+          "Spectral Dagger/DealDamage": 2.0166666666666644,
+          "Spectral Dagger/Activation": 2.0166666666666644,
+          "Steel Dragon/DealDamage": 2.166666666666664,
+          "Spectral Dagger/MissedAttack": 2.3833333333333298,
+          "Brass Knuckles/DealDamage": 2.9499999999999944,
+          "Brass Knuckles/Activation": 2.9499999999999944,
+          "Hammer/Stun": 3.0666666666666607,
+          "Heart Container/Regeneration": 3.6333333333333253,
+          "Heart Container/Activation": 3.6333333333333253,
+          "Hammer/MissedAttack": 4.633333333333322,
+          "Knife to Meet You/Activation": 4.966666666666654,
+          "Toolbox/BattleRageStart": 5.599999999999985,
+          "Toolbox/Health": 5.866666666666651,
+          "Brass Knuckles/Stun": 5.866666666666651,
+          "Heroic Potion/Stamina": 6.299999999999983,
+          "Heroic Potion/Empower": 6.299999999999983,
+          "Heroic Potion/Activation": 6.299999999999983,
+          "Potion Belt/Lucky": 6.299999999999983,
+          "Spectral Dagger/CriticalDamage": 7.916666666666644,
+          "Strong Heroic Potion/Stamina": 11.250000000000139,
+          "Strong Heroic Potion/Empower": 11.250000000000139
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 5.533333333333319,
+        "counts": {
+          "Evil Cap/Activation": 2,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Protective Purse/Block": 4,
+          "Steel Dragon/Activation": 7,
+          "Hammer/DealDamage": 3,
+          "Hammer/Activation": 3,
+          "Mana Orb/Mana": 5,
+          "Steel Dragon/DealDamage": 4,
+          "Spectral Dagger/DealDamage": 15,
+          "Spectral Dagger/Activation": 17,
+          "Brass Knuckles/DealDamage": 2,
+          "Brass Knuckles/Activation": 2,
+          "Steel Dragon/MissedAttack": 1,
+          "Hammer/Stun": 1,
+          "Spectral Dagger/Mana": 8,
+          "Mana Potion/Mana": 1,
+          "Mana Potion/TemporaryMaxHealth": 1,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Empower": 1,
+          "Heart Container/Regeneration": 1,
+          "Heart Container/Activation": 1,
+          "Spectral Dagger/MissedAttack": 2,
+          "Knife to Meet You/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Toolbox/Health": 7,
+          "Brass Knuckles/Stun": 1
+        },
+        "first_s": {
+          "Evil Cap/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Hammer/DealDamage": 1.35,
+          "Hammer/Activation": 1.35,
+          "Mana Orb/Mana": 1.35,
+          "Steel Dragon/DealDamage": 1.816666666666665,
+          "Spectral Dagger/DealDamage": 1.8499999999999983,
+          "Spectral Dagger/Activation": 1.8499999999999983,
+          "Brass Knuckles/DealDamage": 2.5666666666666624,
+          "Brass Knuckles/Activation": 2.5666666666666624,
+          "Steel Dragon/MissedAttack": 2.6166666666666623,
+          "Hammer/Stun": 2.749999999999995,
+          "Spectral Dagger/Mana": 2.749999999999995,
+          "Mana Potion/Mana": 2.749999999999995,
+          "Mana Potion/TemporaryMaxHealth": 2.749999999999995,
+          "Mana Potion/Activation": 2.749999999999995,
+          "Potion Belt/Empower": 2.749999999999995,
+          "Heart Container/Regeneration": 3.049999999999994,
+          "Heart Container/Activation": 3.049999999999994,
+          "Spectral Dagger/MissedAttack": 4.24999999999999,
+          "Knife to Meet You/Activation": 4.649999999999989,
+          "Toolbox/BattleRageStart": 4.783333333333322,
+          "Toolbox/Health": 5.033333333333321,
+          "Brass Knuckles/Stun": 5.033333333333321
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 7.4666666666666455,
+        "counts": {
+          "Protective Purse/Block": 4,
+          "Snowball/Cold": 5,
+          "Snowball/Activation": 4,
+          "Evil Cap/Activation": 2,
+          "Steel Dragon/Activation": 7,
+          "Mana Orb/Mana": 9,
+          "Hammer/DealDamage": 4,
+          "Hammer/Stun": 2,
+          "Spectral Dagger/Mana": 13,
+          "Mana Potion/Mana": 3,
+          "Mana Potion/TemporaryMaxHealth": 2,
+          "Mana Potion/Activation": 1,
+          "Potion Belt/Vampirism": 1,
+          "Spectral Dagger/DealDamage": 23,
+          "Spectral Dagger/Activation": 24,
+          "Spectral Dagger/MissedAttack": 2,
+          "Hammer/Activation": 5,
+          "Steel Dragon/DealDamage": 5,
+          "Brass Knuckles/DealDamage": 3,
+          "Brass Knuckles/Activation": 3,
+          "Hammer/MissedAttack": 1,
+          "Heart Container/Regeneration": 2,
+          "Heart Container/Activation": 2,
+          "Knife to Meet You/Activation": 1,
+          "Toolbox/BattleRageStart": 1,
+          "Toolbox/Health": 18,
+          "Strong Heroic Potion/Stamina": 1,
+          "Strong Heroic Potion/Empower": 1,
+          "Strong Heroic Potion/Activation": 1,
+          "Brass Knuckles/Stun": 1
+        },
+        "first_s": {
+          "Protective Purse/Block": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Steel Dragon/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Hammer/DealDamage": 1.4166666666666665,
+          "Hammer/Stun": 1.4166666666666665,
+          "Spectral Dagger/Mana": 1.4166666666666665,
+          "Mana Potion/Mana": 1.4166666666666665,
+          "Mana Potion/TemporaryMaxHealth": 1.4166666666666665,
+          "Mana Potion/Activation": 1.4166666666666665,
+          "Potion Belt/Vampirism": 1.4166666666666665,
+          "Spectral Dagger/DealDamage": 1.4166666666666665,
+          "Spectral Dagger/Activation": 1.4166666666666665,
+          "Spectral Dagger/MissedAttack": 1.4166666666666665,
+          "Hammer/Activation": 1.4166666666666665,
+          "Steel Dragon/DealDamage": 1.9833333333333312,
+          "Brass Knuckles/DealDamage": 2.666666666666662,
+          "Brass Knuckles/Activation": 2.666666666666662,
+          "Hammer/MissedAttack": 2.799999999999995,
+          "Heart Container/Regeneration": 3.0333333333333274,
+          "Heart Container/Activation": 3.0333333333333274,
+          "Knife to Meet You/Activation": 4.949999999999988,
+          "Toolbox/BattleRageStart": 5.166666666666654,
+          "Toolbox/Health": 5.2999999999999865,
+          "Strong Heroic Potion/Stamina": 5.6833333333333185,
+          "Strong Heroic Potion/Empower": 5.6833333333333185,
+          "Strong Heroic Potion/Activation": 5.6833333333333185,
+          "Brass Knuckles/Stun": 7.19999999999998
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_kind": "offline_geometric",
+  "witness_shadow_live_dynamic": null,
+  "feasible_witness_verified": true,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:d7580608-09a9-4415-9b31-edd48074f94c",
+      "split": "train",
+      "name": "run_id:d7580608-09a9-4415-9b31-edd48074f94c:r18",
+      "character": "Berserker",
+      "round": 18,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 350,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "items": [
+        {
+          "id": "Toolbox",
+          "gems": [],
+          "at": [
+            1,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            3,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            4,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            4,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Steel Dragon",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 180
+        },
+        {
+          "id": "Hammer",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 180
+        },
+        {
+          "id": "Brass Knuckles",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Vampiric Gloves",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Heart Container",
+          "gems": [],
+          "at": [
+            0,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Knife to Meet You",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 180
+        },
+        {
+          "id": "Dragon Claws",
+          "gems": [],
+          "at": [
+            0,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": [],
+          "at": [
+            1,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": [],
+          "at": [
+            3,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            2,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Regular Topaz",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Topaz",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Topaz",
+          "gems": [],
+          "at": [
+            4,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Evil Cap",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Evil Cap",
+          "gems": [],
+          "at": [
+            5,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Steel Dragon",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "Chipped Ruby",
+          "gems": [],
+          "at": [
+            6,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Heroic Potion",
+          "gems": [],
+          "at": [
+            0,
+            7
+          ],
+          "r": 270
+        },
+        {
+          "id": "Heroic Potion",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 270
+        },
+        {
+          "id": "Mana Potion",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Strong Heroic Potion",
+          "gems": [],
+          "at": [
+            3,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Topaz",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Topaz",
+          "gems": [],
+          "at": [
+            0,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [
+        {
+          "id": "Heroic Potion",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        }
+      ],
+      "group": "run:d7580608-09a9-4415-9b31-edd48074f94c",
+      "date": "2026-09-22",
+      "rating": 401.880552,
+      "prior_wins": 11,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.2727272727272727,
+    "mean_margin": -0.37252129225451525,
+    "eval_count": 44,
+    "surr_score": 1.5785237550735474,
+    "origin": "potion_chain",
+    "lns_rounds": 12,
+    "unique_seen": 633,
+    "total_sims": 900,
+    "elapsed_s": 27.596728750038892,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.1640625
+  },
+  "reference_independent": {
+    "outcomes": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "win_rate": 0.6640625
+  },
+  "representatives": [
+    {
+      "candidate_id": 469,
+      "status": "static_screen_rejected",
+      "outcomes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.1171875,
+      "delta_pp": -4.6875
+    },
+    {
+      "candidate_id": 24,
+      "status": "race_not_returned",
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "win_rate": 0.0859375,
+      "delta_pp": -7.8125
+    },
+    {
+      "candidate_id": 136,
+      "status": "deduplicated",
+      "outcomes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.1328125,
+      "delta_pp": -3.125
+    }
+  ],
+  "panel_metadata": {
+    "available_groups": 149,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 0
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r18",
+      645788587
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r18",
+      645788588
+    ],
+    [
+      "run_id:83e181c5-95fe-4943-99ce-6f2a3edc7d98:r18",
+      645788589
+    ],
+    [
+      "run_id:5525fa2d-ad74-4b32-847b-a5e616dc7b66:r18",
+      645788590
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      645788591
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      645788592
+    ],
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      645788593
+    ],
+    [
+      "run_id:3b121bdc-cbe5-4ef8-b46f-51bbf5ce7538:r18",
+      645788594
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      645788595
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r18",
+      645788596
+    ],
+    [
+      "run_id:0b5ff6d0-04d5-441b-b062-7dfb4910f302:r18",
+      645788597
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      645788598
+    ],
+    [
+      "run_id:78fbbdbd-b936-4488-8328-598842654ee7:r18",
+      645788599
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r18",
+      645788600
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      645788601
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r18",
+      645788602
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      645788603
+    ],
+    [
+      "run_id:4dede2f7-8c17-4b39-85b3-7653a3fa3f3e:r18",
+      645788604
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r18",
+      645788605
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      645788606
+    ],
+    [
+      "run_id:0a0d55af-881f-4603-8dbc-63af8285a31f:r18",
+      645788607
+    ],
+    [
+      "run_id:dd522184-225d-46d0-9194-782d7d9909d9:r18",
+      645788608
+    ],
+    [
+      "run_id:61784093-6989-4d90-a03d-18a8ec1c2e94:r18",
+      645788609
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      645788610
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r18",
+      645788611
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r18",
+      645788612
+    ],
+    [
+      "run_id:0a0d55af-881f-4603-8dbc-63af8285a31f:r18",
+      645788613
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      645788614
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      645788615
+    ],
+    [
+      "run_id:fbc4b2ae-3b90-4dff-8b2a-3212d6bfde8f:r18",
+      645788616
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      645788617
+    ],
+    [
+      "run_id:ffd843e1-3388-43ef-b597-0bf7d8be9473:r18",
+      645788618
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      645788619
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      645788620
+    ],
+    [
+      "run_id:81becb75-d332-4a9e-948c-83a9c6cd267b:r18",
+      645788621
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r18",
+      645788622
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      645788623
+    ],
+    [
+      "run_id:83e181c5-95fe-4943-99ce-6f2a3edc7d98:r18",
+      645788624
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      645788625
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      645788626
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      645788627
+    ],
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r18",
+      645788628
+    ],
+    [
+      "run_id:477ff336-c2c0-4721-94a5-a4bff885cf49:r18",
+      645788629
+    ],
+    [
+      "run_id:fa282e24-ccb1-4a5d-9a7a-bbaa70ac7d73:r18",
+      645788630
+    ],
+    [
+      "run_id:5045ccd5-e94f-4459-952f-a9bf80d8cf42:r18",
+      645788631
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r18",
+      645788632
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r18",
+      645788633
+    ],
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      645788634
+    ],
+    [
+      "run_id:d7d6c341-3079-4d61-b6f8-d9e4bd973fcf:r18",
+      645788635
+    ],
+    [
+      "run_id:20a4cd8a-4c0e-462f-923b-0b9a3395c9a5:r18",
+      645788636
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r18",
+      645788637
+    ],
+    [
+      "run_id:4dede2f7-8c17-4b39-85b3-7653a3fa3f3e:r18",
+      645788638
+    ],
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r18",
+      645788639
+    ],
+    [
+      "run_id:e05f455c-3a76-4a26-b57f-66bda00ea743:r18",
+      645788640
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      645788641
+    ],
+    [
+      "run_id:fbc4b2ae-3b90-4dff-8b2a-3212d6bfde8f:r18",
+      645788642
+    ],
+    [
+      "run_id:0a0d55af-881f-4603-8dbc-63af8285a31f:r18",
+      645788643
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r18",
+      645788644
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      645788645
+    ],
+    [
+      "run_id:5045ccd5-e94f-4459-952f-a9bf80d8cf42:r18",
+      645788646
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r18",
+      645788647
+    ],
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r18",
+      645788648
+    ],
+    [
+      "run_id:4f98ebc8-7979-41a1-90df-8de6fa303b55:r18",
+      645788649
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r18",
+      645788650
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      645788651
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      645788652
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      645788653
+    ],
+    [
+      "run_id:d79266b2-2e2d-4e5b-ae4e-06e4967946bc:r18",
+      645788654
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      645788655
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      645788656
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      645788657
+    ],
+    [
+      "run_id:092866b2-4db5-4f43-934d-3100747f4c65:r18",
+      645788658
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      645788659
+    ],
+    [
+      "run_id:eadb8661-156b-4006-bc17-89381c0b79a1:r18",
+      645788660
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      645788661
+    ],
+    [
+      "run_id:555602ea-e612-49a6-93ef-9fda57c15468:r18",
+      645788662
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r18",
+      645788663
+    ],
+    [
+      "run_id:78fbbdbd-b936-4488-8328-598842654ee7:r18",
+      645788664
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      645788665
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r18",
+      645788666
+    ],
+    [
+      "run_id:2ca74aad-e397-4f59-af3f-9eeb880d20d7:r18",
+      645788667
+    ],
+    [
+      "run_id:ed10d08c-13f7-4abd-bede-41730255230d:r18",
+      645788668
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      645788669
+    ],
+    [
+      "run_id:d79266b2-2e2d-4e5b-ae4e-06e4967946bc:r18",
+      645788670
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      645788671
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      645788672
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      645788673
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r18",
+      645788674
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r18",
+      645788675
+    ],
+    [
+      "run_id:eb5bba17-cbb2-4248-905d-16ca0a516f5c:r18",
+      645788676
+    ],
+    [
+      "run_id:9e7df3cc-e3d8-4a61-b987-4770b58b11ba:r18",
+      645788677
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      645788678
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      645788679
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      645788680
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r18",
+      645788681
+    ],
+    [
+      "run_id:3f7695b1-d32f-4fd9-b1b5-a530fd2b0fe0:r18",
+      645788682
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r18",
+      645788683
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      645788684
+    ],
+    [
+      "run_id:22e86508-b7c0-42d9-94f8-bd4aa0763f82:r18",
+      645788685
+    ],
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r18",
+      645788686
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      645788687
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      645788688
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r18",
+      645788689
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      645788690
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      645788691
+    ],
+    [
+      "run_id:7e01eec1-50c2-4b86-90a1-bcb53c031cb5:r18",
+      645788692
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r18",
+      645788693
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      645788694
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      645788695
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      645788696
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r18",
+      645788697
+    ],
+    [
+      "run_id:ce981bd2-49f0-4f74-8c3b-7108843df679:r18",
+      645788698
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r18",
+      645788699
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      645788700
+    ],
+    [
+      "run_id:81becb75-d332-4a9e-948c-83a9c6cd267b:r18",
+      645788701
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      645788702
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r18",
+      645788703
+    ],
+    [
+      "run_id:bb461f39-05bc-44d6-99c8-a5138d5d2827:r18",
+      645788704
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      645788705
+    ],
+    [
+      "run_id:477ff336-c2c0-4721-94a5-a4bff885cf49:r18",
+      645788706
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      645788707
+    ],
+    [
+      "run_id:55ca01e4-32a8-459b-8358-10751b0a4575:r18",
+      645788708
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      645788709
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r18",
+      645788710
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      645788711
+    ],
+    [
+      "run_id:eadb8661-156b-4006-bc17-89381c0b79a1:r18",
+      645788712
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      645788713
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      645788714
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:1754e201-b0f0-4d3a-9f17-c4f6ee72e0ba:r18",
+      2621805834
+    ],
+    [
+      "run_id:77497757-ccb3-4666-970a-546041f30e4e:r18",
+      2359690000
+    ],
+    [
+      "run_id:1c402985-9d92-4eaa-b1b0-ddd43c3d3139:r18",
+      2616230169
+    ]
+  ],
+  "offline_elapsed_s": 22.221784583991393,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

@@ -38,7 +38,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "decompiled_full", "Sheets", "ItemBook.gd")
+SRC = os.path.join(ROOT, "oracle", "Sheets", "ItemBook.gd")
 OUT = os.path.join(ROOT, "gd_core", "CoreItemBook.gd")
 
 DECL_RE = re.compile(r"^\s*(?:var\s+)?([A-Za-z_]\w*)\s*(?::[^=\n]+?)?\s*=\s*"

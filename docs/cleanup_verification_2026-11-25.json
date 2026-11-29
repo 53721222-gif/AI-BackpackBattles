@@ -1,0 +1,35 @@
+{
+  "v7_rollout": {
+    "terminated": true,
+    "wins": 14,
+    "hearts": 1,
+    "rounds": 18,
+    "wall_s": 16.94656566705089,
+    "error": null
+  },
+  "latest_sha256": "e230a9d47fd63c4c624308880c9db3e40b049367527c1692ff6c4ec090ae87c3",
+  "web": {
+    "items": 519,
+    "opponents": 24272,
+    "http_get_200": [
+      "/",
+      "/api/health",
+      "/api/catalog",
+      "/static/app.js"
+    ],
+    "solve_http_status": 200
+  },
+  "native_parity": {
+    "sample_cases": 4,
+    "mismatches": 0,
+    "truth_comparisons": 2
+  },
+  "unit_tests": {
+    "passed": true,
+    "modules": [
+      "backpack_v2.test_buy_ppo_v7",
+      "backpack_v2.test_human_prior_v7",
+      "backpack_v2.test_live_shop"
+    ]
+  }
+}

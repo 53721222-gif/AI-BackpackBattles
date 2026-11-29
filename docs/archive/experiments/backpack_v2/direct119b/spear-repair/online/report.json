@@ -1,0 +1,147 @@
+{
+  "R13-18": {
+    "inventories": 12,
+    "patch_competed": 11,
+    "patch_won": 0,
+    "slots": {
+      "human": 4.666666666666667,
+      "v3": 3.0833333333333335,
+      "repair": 3.25,
+      "offline_selector": 3.0833333333333335
+    },
+    "repair vs v3": {
+      "mean": -0.0026041666666666665,
+      "ci95": [
+        -0.02734375,
+        0.018880208333333332
+      ],
+      "runs": 12,
+      "states": 12
+    },
+    "repair vs human": {
+      "mean": -0.072265625,
+      "ci95": [
+        -0.12825520833333334,
+        -0.01953125
+      ],
+      "runs": 12,
+      "states": 12
+    },
+    "human vs v3": {
+      "mean": 0.06966145833333333,
+      "ci95": [
+        0.0234375,
+        0.11588541666666667
+      ],
+      "runs": 12,
+      "states": 12
+    },
+    "offline_selector vs v3": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "runs": 12,
+      "states": 12
+    }
+  },
+  "R16-18": {
+    "inventories": 10,
+    "patch_competed": 9,
+    "patch_won": 0,
+    "slots": {
+      "human": 4.4,
+      "v3": 3.1,
+      "repair": 3.4,
+      "offline_selector": 3.1
+    },
+    "repair vs v3": {
+      "mean": -0.003125,
+      "ci95": [
+        -0.03359375,
+        0.02109375
+      ],
+      "runs": 10,
+      "states": 10
+    },
+    "repair vs human": {
+      "mean": -0.07890625,
+      "ci95": [
+        -0.14765625,
+        -0.0171875
+      ],
+      "runs": 10,
+      "states": 10
+    },
+    "human vs v3": {
+      "mean": 0.07578125,
+      "ci95": [
+        0.021875,
+        0.13046875
+      ],
+      "runs": 10,
+      "states": 10
+    },
+    "offline_selector vs v3": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "runs": 10,
+      "states": 10
+    }
+  },
+  "fresh": {
+    "inventories": 3,
+    "patch_competed": 3,
+    "patch_won": 0,
+    "slots": {
+      "human": 5.666666666666667,
+      "v3": 2.6666666666666665,
+      "repair": 3.6666666666666665,
+      "offline_selector": 2.6666666666666665
+    },
+    "repair vs v3": {
+      "mean": 0.018229166666666668,
+      "ci95": [
+        0.0,
+        0.03125
+      ],
+      "runs": 3,
+      "states": 3
+    },
+    "repair vs human": {
+      "mean": -0.09114583333333333,
+      "ci95": [
+        -0.1328125,
+        -0.0703125
+      ],
+      "runs": 3,
+      "states": 3
+    },
+    "human vs v3": {
+      "mean": 0.109375,
+      "ci95": [
+        0.0703125,
+        0.1640625
+      ],
+      "runs": 3,
+      "states": 3
+    },
+    "offline_selector vs v3": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "runs": 3,
+      "states": 3
+    }
+  },
+  "maximum_seconds": {
+    "v3": 25.935866624990012,
+    "repair": 25.776212833006866
+  }
+}

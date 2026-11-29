@@ -1346,11 +1346,11 @@ func playBattleRageAnimation(rageStart):
 #   2.0/2.5/3.0 等 f32 精确值恒等式零影响（timeout1t「2.0 边界 121 间隔全
 #   PASS」即此类）。
 func _setRageTimer(t: float) -> void :
-	if _rage_active:
-		_rage_eng = _f32eng(t + _rage_left)
-	else:
-		_rage_eng = _f32eng(t)
-		_rage_active = true
+	# Original Character.startBattleRage calls Timer.start(fullDur), not
+	# Util.changeTimer. See tools/check_backpack_timer_contract.py: source-extracted
+	# start + recorder driver, executed with a real Godot Timer.
+	_rage_eng = _f32eng(t)
+	_rage_active = true
 
 
 # ★ np25w_f04：引擎 real_t(float32) 存储镜像。gd 侧无 f32 cast，用

@@ -1,0 +1,126 @@
+{
+  "quick": {
+    "transitions": 50,
+    "games": 10,
+    "win_rate": {
+      "cold": 0.185625,
+      "warm": 0.31453125,
+      "human": 0.621875
+    },
+    "paired_delta": {
+      "mean": 0.12890625,
+      "ci95": [
+        0.0615625,
+        0.206875
+      ],
+      "runs": 10,
+      "states": 50
+    },
+    "wall_s": {
+      "cold": {
+        "mean": 0.5338935382990166,
+        "p50": 0.548338958498789,
+        "p95": 0.8211137167061678,
+        "max": 0.891324625001289
+      },
+      "warm": {
+        "mean": 0.6993311658629682,
+        "p50": 0.7033114794758148,
+        "p95": 0.970972912182333,
+        "max": 1.0418909590225667
+      }
+    },
+    "nominal_budget_overruns": {
+      "cold": 0,
+      "warm": 0
+    },
+    "target_overruns": {
+      "cold": 0,
+      "warm": 0
+    },
+    "unassessed": {
+      "cold": 0,
+      "warm": 0
+    },
+    "mean_kept_positions": 22.06,
+    "inherited_seed_raced": 50,
+    "R16-17": {
+      "transitions": 20,
+      "win_rate": {
+        "cold": 0.18671875,
+        "warm": 0.296484375
+      },
+      "paired_delta": {
+        "mean": 0.109765625,
+        "ci95": [
+          0.0140625,
+          0.2140625
+        ],
+        "runs": 10,
+        "states": 20
+      }
+    }
+  },
+  "round": {
+    "transitions": 50,
+    "games": 10,
+    "win_rate": {
+      "cold": 0.2759375,
+      "warm": 0.36703125,
+      "human": 0.621875
+    },
+    "paired_delta": {
+      "mean": 0.09109375,
+      "ci95": [
+        0.0340625,
+        0.15390625
+      ],
+      "runs": 10,
+      "states": 50
+    },
+    "wall_s": {
+      "cold": {
+        "mean": 4.1288360925170124,
+        "p50": 4.084410041483352,
+        "p95": 4.314100987359415,
+        "max": 4.444211459020153
+      },
+      "warm": {
+        "mean": 4.106837064120919,
+        "p50": 4.073290041967994,
+        "p95": 4.345707104046596,
+        "max": 4.450769959017634
+      }
+    },
+    "nominal_budget_overruns": {
+      "cold": 0,
+      "warm": 0
+    },
+    "target_overruns": {
+      "cold": 0,
+      "warm": 0
+    },
+    "unassessed": {
+      "cold": 0,
+      "warm": 0
+    },
+    "mean_kept_positions": 21.92,
+    "inherited_seed_raced": 50,
+    "R16-17": {
+      "transitions": 20,
+      "win_rate": {
+        "cold": 0.27265625,
+        "warm": 0.357421875
+      },
+      "paired_delta": {
+        "mean": 0.084765625,
+        "ci95": [
+          0.011328125,
+          0.166015625
+        ],
+        "runs": 10,
+        "states": 20
+      }
+    }
+  }
+}

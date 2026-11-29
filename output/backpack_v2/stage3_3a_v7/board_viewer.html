@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backpack Battles AI 终局盘面查看器 (stage3_3a_v7)</title>
+<style>
+  :root {
+    --bg: #12151c;
+    --panel: #1a1f2b;
+    --panel2: #222938;
+    --border: #2f384b;
+    --text: #e6ebf5;
+    --muted: #93a0b8;
+    --green: #38c172;
+    --red: #ef5753;
+    --amber: #f59e0b;
+    --blue: #4f9cf9;
+    --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .badge {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #273247;
+    color: #9dc1ff;
+    border: 1px solid #374869;
+  }
+  .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--panel2);
+    color: var(--text);
+    font-size: 13px;
+    cursor: pointer;
+    transition: background .15s, border-color .15s;
+  }
+  .btn:hover { background: #2c3548; border-color: #465470; }
+  .btn.primary {
+    background: #2563eb;
+    border-color: #3b82f6;
+    color: #fff;
+    font-weight: 500;
+  }
+  .btn.primary:hover { background: #1d4ed8; }
+  .btn.success {
+    background: #14532d;
+    border-color: #22c55e;
+    color: #dcfce7;
+  }
+  input[type="file"] { display: none; }
+
+  .layout {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 270px 1fr 340px;
+    min-height: 0;
+  }
+  @media (max-width: 1180px) {
+    .layout { grid-template-columns: 220px 1fr 300px; }
+  }
+
+  /* Left sidebar */
+  .sidebar {
+    background: var(--panel);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .sidebar-controls {
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .filter-row {
+    display: flex;
+    gap: 4px;
+  }
+  .chip {
+    flex: 1;
+    text-align: center;
+    font-size: 12px;
+    padding: 5px 6px;
+    border-radius: 6px;
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .chip.active {
+    background: #283a5e;
+    border-color: var(--blue);
+    color: #fff;
+  }
+  .sort-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .sort-row select {
+    background: var(--panel2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: 12px;
+  }
+  .run-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .run-card {
+    padding: 9px 10px;
+    border-radius: 8px;
+    background: var(--panel2);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: border-color .15s, background .15s;
+  }
+  .run-card:hover { border-color: #4a5a7a; }
+  .run-card.active {
+    border-color: var(--blue);
+    background: #23314d;
+  }
+  .run-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .run-card-sub {
+    margin-top: 4px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .pill {
+    font-size: 11px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .pill.win { background: rgba(56,193,114,.18); color: #6ee7b7; border: 1px solid rgba(56,193,114,.35); }
+  .pill.loss { background: rgba(239,87,83,.18); color: #fca5a5; border: 1px solid rgba(239,87,83,.35); }
+  .pill.warn { background: rgba(245,158,11,.18); color: #fcd34d; border: 1px solid rgba(245,158,11,.35); }
+
+  /* Center board area */
+  .main {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 14px 18px;
+    gap: 12px;
+    align-items: center;
+  }
+  .round-bar {
+    width: 100%;
+    max-width: 760px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .round-bar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .round-title {
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .round-dots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .rdot {
+    width: 30px;
+    height: 24px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--panel2);
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .rdot.won { border-color: rgba(56,193,114,.6); background: rgba(56,193,114,.16); color: #86efac; }
+  .rdot.lost { border-color: rgba(239,87,83,.6); background: rgba(239,87,83,.16); color: #fca5a5; }
+  .rdot.active {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+    transform: translateY(-1px);
+  }
+
+  .board-wrap {
+    background: #181c24;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .board-stage {
+    position: relative;
+    width: 612px;  /* 9 * 68 */
+    height: 476px; /* 7 * 68 */
+    background: #101319;
+    border-radius: 8px;
+    overflow: visible;
+    user-select: none;
+  }
+  .grid-cell {
+    position: absolute;
+    width: 68px;
+    height: 68px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgba(255,255,255,.06);
+  }
+  .grid-cell.empty {
+    background-color: #171c26;
+    background-image: url('../../../oracle/Items/Tiles/PotentialSpace.png');
+    opacity: .65;
+  }
+  .grid-cell.bagged {
+    background-color: #273245;
+    background-image: url('../../../oracle/Items/Tiles/Slot.png');
+    border-color: rgba(148,163,184,.25);
+  }
+  .grid-cell.filled {
+    background-color: #313d54;
+    background-image: url('../../../oracle/Items/Tiles/FilledSlot.png');
+  }
+  .bag-layer, .item-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .board-item {
+    position: absolute;
+    pointer-events: auto;
+    cursor: pointer;
+    transition: filter .12s, transform .12s;
+  }
+  .board-item.is-bag {
+    opacity: .58;
+    z-index: 2;
+  }
+  .board-item.is-item {
+    z-index: 10;
+  }
+  .board-item.highlighted {
+    z-index: 30 !important;
+    filter: drop-shadow(0 0 8px #60a5fa) drop-shadow(0 0 3px #fff);
+  }
+  .board-item.warn-recomb {
+    filter: drop-shadow(0 0 7px #f59e0b);
+  }
+  .board-item img {
+    display: block;
+    pointer-events: none;
+  }
+  .fallback-box {
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,.35);
+    background: rgba(59,130,246,.32);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 11px;
+    padding: 3px;
+    color: #fff;
+    line-height: 1.15;
+    word-break: break-word;
+  }
+  .item-label-tag {
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    right: 2px;
+    font-size: 10px;
+    text-align: center;
+    background: rgba(10,14,22,.78);
+    color: #eef2ff;
+    border-radius: 4px;
+    padding: 1px 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: none;
+  }
+  .crafted-star {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    font-size: 11px;
+    background: rgba(124,58,237,.88);
+    color: #fff;
+    border-radius: 4px;
+    padding: 0 4px;
+    pointer-events: none;
+  }
+  .board-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+  }
+  .board-controls label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .storage-bar {
+    width: 100%;
+    max-width: 760px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+  .storage-items {
+    margin-top: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tag {
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    font-size: 12px;
+  }
+
+  /* Right inspector */
+  .inspector {
+    background: var(--panel);
+    border-left: 1px solid var(--border);
+    overflow-y: auto;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .card {
+    background: var(--panel2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .card h3 {
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    color: #cbd5e1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .kv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 10px;
+    font-size: 12px;
+  }
+  .kv-item {
+    display: flex;
+    flex-direction: column;
+    background: rgba(15,19,28,.55);
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+  .kv-label { color: var(--muted); font-size: 11px; }
+  .kv-val { font-weight: 600; font-size: 13px; margin-top: 2px; }
+  .alert-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .alert {
+    font-size: 12px;
+    padding: 7px 9px;
+    border-radius: 7px;
+    line-height: 1.4;
+  }
+  .alert.danger { background: rgba(239,87,83,.15); border: 1px solid rgba(239,87,83,.4); color: #fecaca; }
+  .alert.warn { background: rgba(245,158,11,.15); border: 1px solid rgba(245,158,11,.4); color: #fde68a; }
+  .alert.ok { background: rgba(56,193,114,.14); border: 1px solid rgba(56,193,114,.35); color: #bbf7d0; }
+
+  .inv-group { margin-bottom: 8px; }
+  .inv-group-title {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+  }
+  .inv-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .inv-pill {
+    font-size: 12px;
+    padding: 3px 7px;
+    border-radius: 6px;
+    background: #171c26;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .inv-pill:hover { border-color: var(--blue); }
+  .inv-pill .cnt {
+    color: #93c5fd;
+    font-weight: 700;
+  }
+  .action-log {
+    max-height: 210px;
+    overflow-y: auto;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .act-line {
+    padding: 4px 7px;
+    border-radius: 5px;
+    background: rgba(15,19,28,.55);
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .act-buy { color: #86efac; }
+  .act-sell { color: #fca5a5; }
+  .act-fuse { color: #c4b5fd; }
+  .act-other { color: var(--muted); }
+
+  .tooltip {
+    position: fixed;
+    z-index: 999;
+    pointer-events: none;
+    background: rgba(15,20,30,.96);
+    border: 1px solid #4b5d82;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+    color: #f1f5f9;
+    box-shadow: 0 8px 20px rgba(0,0,0,.5);
+    display: none;
+    max-width: 240px;
+    line-height: 1.45;
+  }
+  .drop-hint {
+    width: 100%;
+    max-width: 760px;
+    border: 1px dashed #3d4f73;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: #9dc1ff;
+    background: rgba(37,99,235,.08);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>🎒 背包乱斗 AI 终局盘面诊断器</h1>
+    <span class="badge">stage3_3a_v7 · 白银测试集</span>
+    <span class="badge" id="dbStatus">内置物品表（可加载 item_db.json 精准对齐）</span>
+  </div>
+  <div class="toolbar">
+    <label class="btn primary" for="dirInput">📂 导入 confirmation 文件夹（全部24局）</label>
+    <input id="dirInput" type="file" webkitdirectory multiple>
+
+    <label class="btn" for="fileInput">📄 选择单个/多个 JSON</label>
+    <input id="fileInput" type="file" accept=".json" multiple>
+
+    <label class="btn" for="dbInput" title="选择项目里的 assets/item_db.json 以启用 Godot 像素级精确对齐与全部中文名">🎯 加载 item_db.json</label>
+    <input id="dbInput" type="file" accept=".json">
+  </div>
+</header>
+
+<div class="layout">
+  <!-- Left: Run selector -->
+  <aside class="sidebar">
+    <div class="sidebar-controls">
+      <div class="filter-row">
+        <div class="chip active" data-filter="all">全部 (<span id="cntAll">0</span>)</div>
+        <div class="chip" data-filter="survived">R18存活 (<span id="cntSurv">0</span>)</div>
+        <div class="chip" data-filter="failed">出局 (<span id="cntFail">0</span>)</div>
+      </div>
+      <div class="sort-row">
+        <span>排序方式</span>
+        <select id="sortSelect">
+          <option value="wins_desc">胜场从高到低</option>
+          <option value="wins_asc">胜场从低到高</option>
+          <option value="rounds_desc">回合从高到低</option>
+          <option value="seed">按 Seed</option>
+        </select>
+      </div>
+    </div>
+    <div class="run-list" id="runList"></div>
+  </aside>
+
+  <!-- Center: Board -->
+  <main class="main">
+    <div class="drop-hint" id="dropHint">
+      💡 已预载示例局（Seed 919118583）。点击右上角 <b>「📂 导入 confirmation 文件夹」</b> 选择本目录旁的 <code>confirmation</code> 文件夹，即可一键加载全部 24 局完整终局（R18/R17/R16）；也支持直接把 JSON 文件或 <code>assets/item_db.json</code> 拖进页面！
+    </div>
+
+    <div class="round-bar">
+      <div class="round-bar-top">
+        <div class="round-title" id="roundTitle">请选择一局</div>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="btn" id="prevRoundBtn">◀ 上一回合</button>
+          <button class="btn" id="nextRoundBtn">下一回合 ▶</button>
+          <button class="btn primary" id="finalRoundBtn">直达终局</button>
+        </div>
+      </div>
+      <div class="round-dots" id="roundDots"></div>
+    </div>
+
+    <div class="board-wrap">
+      <div class="board-stage" id="boardStage"></div>
+      <div class="board-controls">
+        <label><input type="checkbox" id="showBagsChk" checked> 显示背包底图</label>
+        <label><input type="checkbox" id="showLabelsChk" checked> 显示中文名称标签</label>
+        <label><input type="checkbox" id="highlightRecombChk" checked> 高亮不稳定重组器</label>
+        <span id="alignModeNote" style="color:#93a0b8;"></span>
+      </div>
+    </div>
+
+    <div class="storage-bar">
+      <b>储物箱 / 未上盘物品（Storage & Gem Pool）</b>
+      <div class="storage-items" id="storageItems"></div>
+    </div>
+  </main>
+
+  <!-- Right: Inspector -->
+  <aside class="inspector">
+    <div class="card">
+      <h3>本回合战报 <span id="combatBadge"></span></h3>
+      <div class="kv-grid" id="combatKv"></div>
+    </div>
+
+    <div class="card">
+      <h3>盘面结构诊断</h3>
+      <div class="alert-list" id="diagAlerts"></div>
+    </div>
+
+    <div class="card">
+      <h3>盘面物品清单 <span id="itemTotalBadge" style="font-weight:400;color:var(--muted);"></span></h3>
+      <div id="invBreakdown"></div>
+    </div>
+
+    <div class="card">
+      <h3>本回合商店动作</h3>
+      <div class="action-log" id="actionLog"></div>
+    </div>
+  </aside>
+</div>
+
+<div class="tooltip" id="tooltip"></div>
+
+<script>
+const ROWS = 7, COLS = 9, CELL = 68;
+const SPRITE_BASE = '../../../assets/sprites/';
+
+// 内置常见物品与背包元数据（不加载 item_db.json 也能清晰渲染；加载 item_db.json 后切换为 Godot 像素级精准对齐）
+const BUILTIN_META = {
+  // Bags
+  "Leather Bag": { zh: "皮包", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "LeatherBag.png" },
+  "Fanny Pack": { zh: "腰包", is_bag: true, w: 2, h: 1, cat: "bag", sprite: "FannyPack.png" },
+  "Stamina Sack": { zh: "耐力袋", is_bag: true, w: 1, h: 3, cat: "bag", sprite: "StaminaSack.png" },
+  "Potion Belt": { zh: "药水腰带", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "PotionBelt.png" },
+  "Protective Purse": { zh: "护甲袋", is_bag: true, w: 2, h: 1, cat: "bag", sprite: "ProtectivePurse.png" },
+  "Puzzlebag of Love": { zh: "爱之拼图包", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "PuzzlebagofLove.png" },
+  "Puzzlebag of Improvement": { zh: "进取拼图包", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "PuzzlebagofImprovement.png" },
+  "Puzzlebag of Energy": { zh: "能量拼图包", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "PuzzlebagofEnergy.png" },
+  "Puzzlebag of Ruin": { zh: "毁灭拼图包", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "PuzzlebagofRuin.png" },
+  "Storage Coffin": { zh: "储物棺材", is_bag: true, w: 2, h: 4, cat: "bag", sprite: "StorageCoffin.png" },
+  "Relic Case": { zh: "遗物箱", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "RelicCase.png" },
+  "Box of Prosperity": { zh: "富贵盒", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "BoxofProsperity.png" },
+  "Holdall": { zh: "大旅行袋", is_bag: true, w: 3, h: 2, cat: "bag", sprite: "Holdall.png" },
+  "Utility Pouch": { zh: "工具袋", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "UtilityPouch.png" },
+  "Sewing Case": { zh: "针线盒", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "SewingCase.png" },
+  "Bag of Giving": { zh: "馈赠之袋", is_bag: true, w: 2, h: 2, cat: "bag", sprite: "BagofGiving.png" },
+
+  // Weapons
+  "Wooden Sword": { zh: "木剑", w: 1, h: 2, cat: "weapon", sprite: "WoodenSword.png" },
+  "Broom": { zh: "扫帚", w: 1, h: 3, cat: "weapon", sprite: "Broom.png" },
+  "Shovel": { zh: "铲子", w: 1, h: 3, cat: "weapon", sprite: "Shovel.png" },
+  "Torch": { zh: "火把", w: 1, h: 3, cat: "weapon", sprite: "Torch.png" },
+  "Burning Torch": { zh: "燃烧火把", w: 1, h: 3, cat: "weapon", sprite: "BurningTorch.png" },
+  "Pan": { zh: "平底锅", w: 2, h: 2, cat: "weapon", sprite: "Pan.png" },
+  "Pandamonium": { zh: "锅中大乱斗", w: 2, h: 2, cat: "weapon", sprite: "Pandamonium.png" },
+  "Dagger": { zh: "匕首", w: 1, h: 2, cat: "weapon", sprite: "Dagger.png" },
+  "Poison Dagger": { zh: "剧毒匕首", w: 1, h: 2, cat: "weapon", sprite: "PoisonDagger.png" },
+  "Bloody Dagger": { zh: "嗜血匕首", w: 1, h: 2, cat: "weapon", sprite: "BloodyDagger.png" },
+  "Spectral Dagger": { zh: "幽灵匕首", w: 1, h: 2, cat: "weapon", sprite: "SpectralDagger.png" },
+  "Mana Dagger": { zh: "魔力匕首", w: 1, h: 2, cat: "weapon", sprite: "ManaDagger.png" },
+  "Hero Sword": { zh: "英雄剑", w: 1, h: 3, cat: "weapon", sprite: "HeroSword.png" },
+  "Hero Longsword": { zh: "英雄长剑", w: 1, h: 4, cat: "weapon", sprite: "HeroLongsword.png" },
+  "Death Scythe": { zh: "死神镰刀", w: 2, h: 4, cat: "weapon", sprite: "DeathScythe.png" },
+  "Unhealing Staff": { zh: "禁疗法杖", w: 1, h: 3, cat: "weapon", sprite: "UnhealingStaff.png" },
+  "Staff of Unhealing": { zh: "禁疗法杖", w: 1, h: 3, cat: "weapon", sprite: "StaffofUnhealing.png" },
+  "Magic Staff": { zh: "魔法杖", w: 1, h: 3, cat: "weapon", sprite: "MagicStaff.png" },
+  "Critwood Staff": { zh: "暴击木杖", w: 1, h: 3, cat: "weapon", sprite: "CritwoodStaff.png" },
+  "Darksaber": { zh: "暗影剑", w: 1, h: 3, cat: "weapon", sprite: "Darksaber.png" },
+  "Lightsaber": { zh: "光剑", w: 1, h: 3, cat: "weapon", sprite: "Lightsaber.png" },
+  "Ruby Chonk": { zh: "红宝石幼龙", w: 2, h: 2, cat: "weapon", sprite: "RubyChonk.png" },
+  "Katana": { zh: "武士刀", w: 1, h: 4, cat: "weapon", sprite: "Katana.png" },
+  "Hungry Blade": { zh: "饥饿之刃", w: 1, h: 3, cat: "weapon", sprite: "HungryBlade.png" },
+  "Bloodthorne": { zh: "血棘", w: 2, h: 3, cat: "weapon", sprite: "Bloodthorne.png" },
+  "Thorn Whip": { zh: "荆棘鞭", w: 2, h: 2, cat: "weapon", sprite: "ThornWhip.png" },
+  "Rip Saw Blade": { zh: "锯齿刃", w: 1, h: 3, cat: "weapon", sprite: "RipSawBlade.png" },
+  "Hammer": { zh: "战锤", w: 2, h: 3, cat: "weapon", sprite: "Hammer.png" },
+  "Spear": { zh: "长矛", w: 1, h: 3, cat: "weapon", sprite: "Spear.png" },
+  "Crossblades": { zh: "十字剑", w: 2, h: 3, cat: "weapon", sprite: "Crossblades.png" },
+  "Falcon Blade": { zh: "猎鹰剑", w: 1, h: 3, cat: "weapon", sprite: "FalconBlade.png" },
+  "Frostbite": { zh: "霜咬", w: 1, h: 3, cat: "weapon", sprite: "Frostbite.png" },
+  "Poison Spear": { zh: "剧毒长矛", w: 1, h: 3, cat: "weapon", sprite: "PoisonSpear.png" },
+  "Ruby Whelp": { zh: "红宝石雏龙", w: 2, h: 2, cat: "weapon", sprite: "RubyWhelp.png" },
+  "Shell Totem": { zh: "贝壳图腾", w: 1, h: 2, cat: "weapon", sprite: "ShellTotem.png" },
+  "Spiked Staff": { zh: "尖刺法杖", w: 1, h: 3, cat: "weapon", sprite: "SpikedStaff.png" },
+
+  // Shields / Armor
+  "Wooden Buckler": { zh: "木圆盾", w: 2, h: 2, cat: "defense", sprite: "WoodenBuckler.png" },
+  "Spiked Shield": { zh: "尖刺盾", w: 2, h: 2, cat: "defense", sprite: "SpikedShield.png" },
+  "Moon Shield": { zh: "月亮盾", w: 2, h: 2, cat: "defense", sprite: "MoonShield.png" },
+  "Shield of Valor": { zh: "英勇之盾", w: 2, h: 2, cat: "defense", sprite: "ShieldofValor.png" },
+  "Leather Armor": { zh: "皮甲", w: 2, h: 3, cat: "defense", sprite: "LeatherArmor.png" },
+  "Holy Armor": { zh: "神圣护甲", w: 2, h: 3, cat: "defense", sprite: "HolyArmor.png" },
+  "Corrupted Armor": { zh: "腐化护甲", w: 2, h: 3, cat: "defense", sprite: "CorruptedArmor.png" },
+  "Vampiric Armor": { zh: "吸血护甲", w: 2, h: 3, cat: "defense", sprite: "VampiricArmor.png" },
+  "Cap of Resilience": { zh: "韧性头盔", w: 2, h: 1, cat: "defense", sprite: "CapofResilience.png" },
+  "Cap of Discomfort": { zh: "不适头盔", w: 2, h: 1, cat: "defense", sprite: "CapofDiscomfort.png" },
+  "Stone Helm": { zh: "石盔", w: 2, h: 1, cat: "defense", sprite: "StoneHelm.png" },
+  "Sun Armor": { zh: "太阳护甲", w: 2, h: 3, cat: "defense", sprite: "SunArmor.png" },
+  "Pine Protector": { zh: "松果护卫", w: 2, h: 2, cat: "defense", sprite: "PineProtector.png" },
+
+  // Food / Potions
+  "Garlic": { zh: "大蒜", w: 1, h: 1, cat: "food", sprite: "Garlic.png" },
+  "Banana": { zh: "香蕉", w: 1, h: 2, cat: "food", sprite: "Banana.png" },
+  "Blueberries": { zh: "蓝莓", w: 1, h: 1, cat: "food", sprite: "Blueberries.png" },
+  "Pineapple": { zh: "菠萝", w: 2, h: 2, cat: "food", sprite: "Pineapple.png" },
+  "Fly Agaric": { zh: "毒蝇伞", w: 1, h: 1, cat: "food", sprite: "FlyAgaric.png" },
+  "Doom Cap": { zh: "末日蘑菇", w: 1, h: 1, cat: "food", sprite: "DoomCap.png" },
+  "Health Potion": { zh: "生命药水", w: 1, h: 2, cat: "food", sprite: "HealthPotion.png" },
+  "Strong Health Potion": { zh: "强效生命药水", w: 1, h: 2, cat: "food", sprite: "StrongHealthPotion.png" },
+  "Pestilence Flask": { zh: "瘟疫烧瓶", w: 1, h: 2, cat: "food", sprite: "PestilenceFlask.png" },
+  "Strong Pestilence Flask": { zh: "强效瘟疫烧瓶", w: 1, h: 2, cat: "food", sprite: "StrongPestilenceFlask.png" },
+  "Heroic Potion": { zh: "英勇药水", w: 1, h: 2, cat: "food", sprite: "HeroicPotion.png" },
+  "Demonic Flask": { zh: "恶魔烧瓶", w: 1, h: 2, cat: "food", sprite: "DemonicFlask.png" },
+  "Mana Potion": { zh: "魔力药水", w: 1, h: 2, cat: "food", sprite: "ManaPotion.png" },
+  "Cheese": { zh: "奶酪", w: 1, h: 1, cat: "food", sprite: "Cheese.png" },
+
+  // Utility / Pets / Reaper specials
+  "Unstable Recombobulator": { zh: "不稳定重组器", w: 1, h: 2, cat: "utility", sprite: "UnstableRecombobulator.png" },
+  "Stable Recombobulator": { zh: "稳定重组器", w: 1, h: 2, cat: "utility", sprite: "StableRecombobulator.png" },
+  "Healing Herbs": { zh: "治愈草药", w: 1, h: 1, cat: "utility", sprite: "HealingHerbs.png" },
+  "Shiny Shell": { zh: "闪亮贝壳", w: 1, h: 1, cat: "utility", sprite: "ShinyShell.png" },
+  "Shelly": { zh: "贝壳宝宝", w: 1, h: 2, cat: "utility", sprite: "Shelly.png" },
+  "Mr. Struggles": { zh: "挣扎先生", w: 2, h: 2, cat: "utility", sprite: "MrStruggles.png" },
+  "Mrs. Struggles": { zh: "挣扎女士", w: 1, h: 1, cat: "utility", sprite: "MrsStruggles.png" },
+  "Mr Struggles": { zh: "挣扎先生", w: 2, h: 2, cat: "utility", sprite: "MrStruggles.png" },
+  "Mrs Struggles": { zh: "挣扎女士", w: 1, h: 1, cat: "utility", sprite: "MrsStruggles.png" },
+  "Poison Frog": { zh: "毒蛙", w: 2, h: 2, cat: "utility", sprite: "PoisonFrog.png" },
+  "Poison Goobert": { zh: "剧毒粘粘", w: 2, h: 2, cat: "utility", sprite: "PoisonGoobert.png" },
+  "Goobert": { zh: "粘粘", w: 2, h: 2, cat: "utility", sprite: "Goobert.png" },
+  "Dark Ritual": { zh: "黑暗仪式", w: 2, h: 2, cat: "utility", sprite: "DarkRitual.png" },
+  "False Life": { zh: "虚假生命", w: 2, h: 2, cat: "utility", sprite: "FalseLife.png" },
+  "Cauldron": { zh: "大锅", w: 2, h: 2, cat: "utility", sprite: "Cauldron.png" },
+  "Nocturnal Lock Lifter": { zh: "夜行开锁器", w: 2, h: 2, cat: "utility", sprite: "NocturnalLockLifter.png" },
+  "Hexblade": { zh: "诅咒之刃", w: 1, h: 3, cat: "weapon", sprite: "Hexblade.png" },
+  "Corrupted Crystal": { zh: "腐化水晶", w: 1, h: 1, cat: "gem", sprite: "CorruptedCrystal.png" },
+  "Piggybank": { zh: "存钱罐", w: 2, h: 1, cat: "utility", sprite: "Piggybank.png" },
+  "Whetstone": { zh: "磨刀石", w: 1, h: 1, cat: "utility", sprite: "Whetstone.png" },
+  "Walrus Tusk": { zh: "海象牙", w: 1, h: 1, cat: "utility", sprite: "WalrusTusk.png" },
+  "Pocket Sand": { zh: "口袋沙", w: 1, h: 1, cat: "utility", sprite: "PocketSand.png" },
+  "Lump of Coal": { zh: "煤炭", w: 1, h: 1, cat: "utility", sprite: "LumpofCoal.png" },
+  "Mana Orb": { zh: "魔力球", w: 1, h: 1, cat: "utility", sprite: "ManaOrb.png" },
+  "Gloves of Haste": { zh: "急速手套", w: 2, h: 1, cat: "utility", sprite: "GlovesofHaste.png" },
+  "Vampiric Gloves": { zh: "吸血手套", w: 2, h: 1, cat: "utility", sprite: "VampiricGloves.png" },
+  "Stone Skin Potion": { zh: "石肤药水", w: 1, h: 2, cat: "food", sprite: "StoneSkinPotion.png" },
+  "Customer Card": { zh: "会员卡", w: 1, h: 1, cat: "utility", sprite: "CustomerCard.png" },
+  "Platinum Customer Card": { zh: "白金会员卡", w: 1, h: 1, cat: "utility", sprite: "PlatinumCustomerCard.png" },
+  "Deck of Cards": { zh: "扑克牌组", w: 1, h: 2, cat: "utility", sprite: "DeckofCards.png" },
+  "Blue-Eyes Ultimate Dragon": { zh: "青眼究极龙", w: 2, h: 2, cat: "utility", sprite: "BlueEyesUltimateDragon.png" },
+  "Ruby": { zh: "红宝石", w: 1, h: 1, cat: "gem", sprite: "Ruby.png" },
+  "Emerald": { zh: "绿宝石", w: 1, h: 1, cat: "gem", sprite: "Emerald.png" },
+  "Sapphire": { zh: "蓝宝石", w: 1, h: 1, cat: "gem", sprite: "Sapphire.png" },
+  "Topaz": { zh: "黄宝石", w: 1, h: 1, cat: "gem", sprite: "Topaz.png" },
+  "Amethyst": { zh: "紫宝石", w: 1, h: 1, cat: "gem", sprite: "Amethyst.png" },
+};
+
+// 预载示例局：Seed 919118583（0胜 R5出局，完整5回合）
+const SAMPLE_RUN_919118583 = {
+  seed: 919118583, loadout: 1, wins: 0, rounds: 5, hearts: 0, r18_survived: false, reason: "zero_hearts",
+  core: "Fly Agaric", core_family: "poison_pressure",
+  turns: [
+    {
+      round: 1, before: { round: 1, wins: 0, losses: 0, hearts: 5, gold: 13 },
+      combat: { won: false, combat_time: 18.22, player_hp: 0, opponent_hp: 8, hearts_after: 4, wins_after: 0 },
+      placement: { parked_bags: 0, wall_s: 1.49 },
+      actions: [
+        { action: { type: "buy" }, context: { item: "Wooden Buckler", price: 4 } },
+        { action: { type: "buy" }, context: { item: "Shiny Shell", price: 1 } },
+        { action: { type: "buy" }, context: { item: "Pocket Sand", price: 1 } },
+        { action: { type: "sell" }, context: { item: "Pocket Sand" } },
+        { action: { type: "buy" }, context: { item: "Garlic", price: 2 } },
+        { action: { type: "buy" }, context: { item: "Healing Herbs", price: 4 } }
+      ],
+      successful_fusions: [],
+      board: {
+        items: [
+          { id: "Leather Bag", at: [3, 3], r: 0 }, { id: "Leather Bag", at: [2, 5], r: 0 }, { id: "Relic Case", at: [2, 1], r: 90 },
+          { id: "Wooden Sword", at: [2, 3], r: 90 }, { id: "Garlic", at: [2, 1], r: 90 }, { id: "Shiny Shell", at: [3, 4], r: 0 },
+          { id: "Garlic", at: [4, 3], r: 270 }, { id: "Wooden Buckler", at: [2, 5], r: 0 }, { id: "Healing Herbs", at: [3, 3], r: 0 }
+        ], storage: [], gem_pool: []
+      }
+    },
+    {
+      round: 2, before: { round: 2, wins: 0, losses: 1, hearts: 4, gold: 14 },
+      combat: { won: false, combat_time: 26.02, player_hp: 0, opponent_hp: 43, hearts_after: 3, wins_after: 0 },
+      placement: { parked_bags: 0, wall_s: 1.54 },
+      actions: [
+        { action: { type: "buy" }, context: { item: "Fanny Pack", price: 3 } },
+        { action: { type: "buy" }, context: { item: "Walrus Tusk", price: 4 } },
+        { action: { type: "buy" }, context: { item: "Health Potion", price: 2 } },
+        { action: { type: "buy" }, context: { item: "Leather Bag", price: 4 } }
+      ],
+      successful_fusions: [
+        { base: "Wooden Buckler", ingredients: ["Walrus Tusk"], fused: "Spiked Shield" },
+        { base: "Wooden Sword", ingredients: ["Shiny Shell"], fused: "Shell Totem" }
+      ],
+      board: {
+        items: [
+          { id: "Leather Bag", at: [3, 3], r: 0 }, { id: "Leather Bag", at: [2, 5], r: 0 }, { id: "Relic Case", at: [2, 1], r: 90 },
+          { id: "Fanny Pack", at: [1, 3], r: 0 }, { id: "Leather Bag", at: [3, 1], r: 0 },
+          { id: "Shiny Shell", at: [3, 3], r: 0 }, { id: "Wooden Buckler", at: [2, 5], r: 0 }, { id: "Garlic", at: [4, 2], r: 270 },
+          { id: "Wooden Sword", at: [2, 2], r: 90 }, { id: "Health Potion", at: [3, 1], r: 0 }, { id: "Garlic", at: [1, 4], r: 0 },
+          { id: "Walrus Tusk", at: [3, 4], r: 0 }, { id: "Healing Herbs", at: [1, 3], r: 0 }
+        ], storage: [], gem_pool: []
+      }
+    },
+    {
+      round: 3, before: { round: 3, wins: 0, losses: 2, hearts: 3, gold: 15 },
+      combat: { won: false, combat_time: 24.02, player_hp: 0, opponent_hp: 40, hearts_after: 2, wins_after: 0 },
+      placement: { parked_bags: 0, wall_s: 1.27 },
+      actions: [
+        { action: { type: "buy" }, context: { item: "Healing Herbs", price: 2 } },
+        { action: { type: "buy" }, context: { item: "Leather Bag", price: 2 } },
+        { action: { type: "buy" }, context: { item: "Shiny Shell", price: 2 } }
+      ],
+      successful_fusions: [{ base: "Shiny Shell", ingredients: ["Health Potion"], fused: "Shelly" }],
+      board: {
+        items: [
+          { id: "Leather Bag", at: [3, 6], r: 0 }, { id: "Leather Bag", at: [1, 4], r: 0 }, { id: "Relic Case", at: [4, 2], r: 90 },
+          { id: "Fanny Pack", at: [3, 4], r: 0 }, { id: "Leather Bag", at: [0, 2], r: 0 }, { id: "Leather Bag", at: [2, 2], r: 0 },
+          { id: "Garlic", at: [1, 2], r: 0 }, { id: "Health Potion", at: [4, 6], r: 270 }, { id: "Spiked Shield", at: [3, 2], r: 0, crafted: true },
+          { id: "Healing Herbs", at: [3, 7], r: 0 }, { id: "Healing Herbs", at: [1, 5], r: 0 }, { id: "Shell Totem", at: [3, 4], r: 180, crafted: true },
+          { id: "Garlic", at: [2, 5], r: 180 }, { id: "Shiny Shell", at: [4, 5], r: 0 }
+        ], storage: [], gem_pool: []
+      }
+    },
+    {
+      round: 4, before: { round: 4, wins: 0, losses: 3, hearts: 2, gold: 13 },
+      combat: { won: false, combat_time: 25.33, player_hp: 0, opponent_hp: 76, hearts_after: 1, wins_after: 0 },
+      placement: { parked_bags: 0, wall_s: 1.60 },
+      actions: [
+        { action: { type: "buy" }, context: { item: "Stamina Sack", price: 5 } },
+        { action: { type: "buy" }, context: { item: "Unstable Recombobulator", price: 6 } }
+      ],
+      successful_fusions: [],
+      board: {
+        items: [
+          { id: "Leather Bag", at: [2, 3], r: 0 }, { id: "Relic Case", at: [2, 2], r: 0 }, { id: "Leather Bag", at: [3, 5], r: 0 },
+          { id: "Leather Bag", at: [4, 3], r: 0 }, { id: "Stamina Sack", at: [1, 2], r: 90 }, { id: "Leather Bag", at: [1, 6], r: 0 },
+          { id: "Fanny Pack", at: [3, 7], r: 90 },
+          { id: "Unstable Recombobulator", at: [3, 4], r: 90 }, { id: "Garlic", at: [3, 2], r: 90 }, { id: "Healing Herbs", at: [3, 6], r: 0 },
+          { id: "Shell Totem", at: [4, 6], r: 270, crafted: true }, { id: "Shelly", at: [2, 6], r: 0, crafted: true },
+          { id: "Healing Herbs", at: [1, 7], r: 0 }, { id: "Garlic", at: [4, 4], r: 270 }, { id: "Spiked Shield", at: [1, 3], r: 0, crafted: true }
+        ], storage: [], gem_pool: []
+      }
+    },
+    {
+      round: 5, before: { round: 5, wins: 0, losses: 4, hearts: 1, gold: 11 },
+      combat: { won: false, combat_time: 10.40, player_hp: 0, opponent_hp: 54, hearts_after: 0, wins_after: 0 },
+      placement: { parked_bags: 0, wall_s: 1.52 },
+      actions: [
+        { action: { type: "buy" }, context: { item: "Fanny Pack", price: 2 } },
+        { action: { type: "buy" }, context: { item: "Fly Agaric", price: 3 } },
+        { action: { type: "buy" }, context: { item: "Healing Herbs", price: 2 } }
+      ],
+      successful_fusions: [],
+      board: {
+        items: [
+          { id: "Leather Bag", at: [3, 1], r: 0 }, { id: "Relic Case", at: [1, 3], r: 90 }, { id: "Leather Bag", at: [4, 3], r: 0 },
+          { id: "Leather Bag", at: [4, 5], r: 0 }, { id: "Stamina Sack", at: [0, 2], r: 0 }, { id: "Leather Bag", at: [2, 5], r: 0 },
+          { id: "Fanny Pack", at: [3, 3], r: 0 }, { id: "Fanny Pack", at: [2, 3], r: 0 },
+          { id: "Shell Totem", at: [2, 3], r: 180, crafted: true }, { id: "Shelly", at: [2, 4], r: 270, crafted: true },
+          { id: "Garlic", at: [2, 2], r: 0 }, { id: "Spiked Shield", at: [4, 5], r: 0, crafted: true },
+          { id: "Fly Agaric", at: [4, 2], r: 90 }, { id: "Healing Herbs", at: [2, 6], r: 0 }, { id: "Healing Herbs", at: [1, 6], r: 0 },
+          { id: "Unstable Recombobulator", at: [1, 3], r: 270 }, { id: "Healing Herbs", at: [1, 4], r: 0 }, { id: "Garlic", at: [4, 4], r: 0 }
+        ], storage: [], gem_pool: []
+      }
+    }
+  ]
+};
+
+let itemDb = null; // Loaded from assets/item_db.json if user provides it or via HTTP
+let runs = [SAMPLE_RUN_919118583];
+let filterMode = 'all';
+let selectedSeed = SAMPLE_RUN_919118583.seed;
+let selectedTurnIdx = SAMPLE_RUN_919118583.turns.length - 1;
+let highlightedId = null;
+
+// Try auto-fetching item_db.json if served over HTTP (fails silently on file://)
+fetch('../../../assets/item_db.json')
+  .then(r => r.ok ? r.json() : null)
+  .then(data => {
+    if (data && typeof data === 'object') {
+      itemDb = data;
+      updateDbBadge();
+      renderAll();
+    }
+  })
+  .catch(() => {});
+
+function updateDbBadge() {
+  const el = document.getElementById('dbStatus');
+  if (itemDb) {
+    el.textContent = `✓ 已加载 item_db.json (${Object.keys(itemDb).length} 物品 · Godot 精准对齐)`;
+    el.style.background = '#14532d';
+    el.style.color = '#bbf7d0';
+    el.style.borderColor = '#22c55e';
+  }
+}
+
+function getItemMeta(id) {
+  const dbEnt = itemDb ? itemDb[id] : null;
+  const bi = BUILTIN_META[id] || {};
+  const isBag = dbEnt ? !!dbEnt.is_bag : (bi.is_bag || /Bag|Pack|Sack|Belt|Purse|Coffin|Case|Pouch|Holdall|Box of Prosperity/i.test(id));
+  let zh = bi.zh || id;
+  if (dbEnt && dbEnt.zh) {
+    zh = Array.isArray(dbEnt.zh) ? dbEnt.zh[dbEnt.zh.length - 1] : String(dbEnt.zh);
+  }
+  const sprite = dbEnt && dbEnt.sprite ? dbEnt.sprite : (bi.sprite || (id.replace(/[^a-zA-Z0-9]/g, '') + '.png'));
+  let cat = bi.cat || (isBag ? 'bag' : 'utility');
+  if (!bi.cat && !isBag) {
+    if (/Sword|Dagger|Staff|Scythe|Bow|Axe|Hammer|Blade|Spear|Torch|Broom|Shovel|Pan|Whip|Katana|Saber|Wand|Totem|Chonk|Whelp|Mace|Club|Knife/i.test(id)) cat = 'weapon';
+    else if (/Shield|Buckler|Armor|Helm|Cap of|Robe|Mail/i.test(id)) cat = 'defense';
+    else if (/Potion|Flask|Garlic|Banana|Berry|Berries|Pineapple|Cheese|Agaric|Doom Cap|Food|Chili|Carrot|Broccoli|Egg/i.test(id)) cat = 'food';
+    else if (/Ruby|Emerald|Sapphire|Topaz|Amethyst|Crystal/i.test(id)) cat = 'gem';
+  }
+  return { id, zh, isBag, sprite, cat, dbEnt, w: bi.w || 1, h: bi.h || 1 };
+}
+
+function computeOriginOff(cellPx, rotDeg) {
+  let minX = Infinity, minY = Infinity;
+  for (const [cx, cy] of cellPx) {
+    let nx, ny;
+    if (rotDeg === 0) { nx = cx; ny = cy; }
+    else if (rotDeg === 90) { nx = -(cy + 80); ny = cx; }
+    else if (rotDeg === 180) { nx = -(cx + 80); ny = -(cy + 80); }
+    else { nx = cy; ny = -(cx + 80); }
+    if (nx < minX) minX = nx;
+    if (ny < minY) minY = ny;
+  }
+  return [-minX, -minY];
+}
+
+function computeOccCells(cellPx, rotDeg) {
+  const pts = cellPx.map(([cx, cy]) => {
+    const r = Math.round(cy / 80), c = Math.round(cx / 80);
+    if (rotDeg === 0) return [r, c];
+    if (rotDeg === 90) return [c, -r];
+    if (rotDeg === 180) return [-r, -c];
+    return [-c, r];
+  });
+  const minR = Math.min(...pts.map(p => p[0]));
+  const minC = Math.min(...pts.map(p => p[1]));
+  return pts.map(([r, c]) => [r - minR, c - minC]);
+}
+
+function getFallbackCells(meta, rotDeg) {
+  const w = (rotDeg === 90 || rotDeg === 270) ? meta.h : meta.w;
+  const h = (rotDeg === 90 || rotDeg === 270) ? meta.w : meta.h;
+  const out = [];
+  for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) out.push([r, c]);
+  return { cells: out, w, h };
+}
+
+function getLoadoutName(loadout) {
+  return loadout === 0 ? '储物棺材' : (loadout === 1 ? '遗物箱' : `开局#${loadout}`);
+}
+
+function getFilteredRuns() {
+  const sortMode = document.getElementById('sortSelect').value;
+  let arr = runs.filter(r => {
+    if (filterMode === 'survived') return !!r.r18_survived;
+    if (filterMode === 'failed') return !r.r18_survived;
+    return true;
+  });
+  arr.sort((a, b) => {
+    if (sortMode === 'wins_desc') return (b.wins - a.wins) || (b.rounds - a.rounds) || (b.hearts - a.hearts);
+    if (sortMode === 'wins_asc') return (a.wins - b.wins) || (a.rounds - b.rounds);
+    if (sortMode === 'rounds_desc') return (b.rounds - a.rounds) || (b.wins - a.wins);
+    return a.seed - b.seed;
+  });
+  return arr;
+}
+
+function renderRunList() {
+  document.getElementById('cntAll').textContent = runs.length;
+  document.getElementById('cntSurv').textContent = runs.filter(r => r.r18_survived).length;
+  document.getElementById('cntFail').textContent = runs.filter(r => !r.r18_survived).length;
+
+  const list = document.getElementById('runList');
+  list.innerHTML = '';
+  const filtered = getFilteredRuns();
+  for (const r of filtered) {
+    const card = document.createElement('div');
+    card.className = 'run-card' + (r.seed === selectedSeed ? ' active' : '');
+    const statusPill = r.r18_survived
+      ? `<span class="pill win">R18存活 · ${r.hearts}心</span>`
+      : `<span class="pill loss">R${r.rounds}出局</span>`;
+    card.innerHTML = `
+      <div class="run-card-top">
+        <span>Seed ${r.seed}</span>
+        ${statusPill}
+      </div>
+      <div class="run-card-sub">
+        <span>${getLoadoutName(r.loadout)} · <b>${r.wins}胜</b></span>
+        <span>${r.core ? getItemMeta(r.core).zh : ''}</span>
+      </div>
+    `;
+    card.onclick = () => {
+      selectedSeed = r.seed;
+      selectedTurnIdx = Math.max(0, (r.turns ? r.turns.length : 1) - 1); // 默认直达终局
+      highlightedId = null;
+      renderAll();
+    };
+    list.appendChild(card);
+  }
+}
+
+function renderBoardAndInspector() {
+  const run = runs.find(r => r.seed === selectedSeed) || runs[0];
+  if (!run || !run.turns || !run.turns.length) return;
+  if (selectedTurnIdx >= run.turns.length) selectedTurnIdx = run.turns.length - 1;
+  if (selectedTurnIdx < 0) selectedTurnIdx = 0;
+
+  const turn = run.turns[selectedTurnIdx];
+  const isFinal = selectedTurnIdx === run.turns.length - 1;
+
+  // Round header & dots
+  document.getElementById('roundTitle').innerHTML = `
+    <span>Seed ${run.seed}（${getLoadoutName(run.loadout)}）</span>
+    <span class="pill ${isFinal ? 'warn' : 'win'}">第 ${turn.round} / ${run.rounds} 回合${isFinal ? ' · 终局' : ''}</span>
+  `;
+  const dots = document.getElementById('roundDots');
+  dots.innerHTML = '';
+  run.turns.forEach((t, idx) => {
+    const btn = document.createElement('button');
+    const won = t.combat ? t.combat.won : false;
+    btn.className = `rdot ${won ? 'won' : 'lost'} ${idx === selectedTurnIdx ? 'active' : ''}`;
+    btn.textContent = `R${t.round}`;
+    btn.title = `第 ${t.round} 回合 · ${won ? '胜' : '负'} · 剩余心 ${t.combat ? t.combat.hearts_after : '?'}`;
+    btn.onclick = () => { selectedTurnIdx = idx; highlightedId = null; renderBoardAndInspector(); };
+    dots.appendChild(btn);
+  });
+
+  // Grid occupancy
+  const board = turn.board || { items: [], storage: [], gem_pool: [] };
+  const items = board.items || [];
+  const bagOcc = Array.from({ length: ROWS }, () => Array(COLS).fill(false));
+  const itemOcc = Array.from({ length: ROWS }, () => Array(COLS).fill(false));
+
+  const parsed = items.map((entry, idx) => {
+    const meta = getItemMeta(entry.id);
+    const rot = Number(entry.r || 0);
+    const [r0, c0] = entry.at || [0, 0];
+    let occ, bboxW, bboxH;
+    if (meta.dbEnt && meta.dbEnt.cell_px) {
+      occ = computeOccCells(meta.dbEnt.cell_px, rot);
+      bboxH = Math.max(...occ.map(p => p[0])) + 1;
+      bboxW = Math.max(...occ.map(p => p[1])) + 1;
+    } else {
+      const fb = getFallbackCells(meta, rot);
+      occ = fb.cells; bboxW = fb.w; bboxH = fb.h;
+    }
+    for (const [dr, dc] of occ) {
+      const rr = r0 + dr, cc = c0 + dc;
+      if (rr >= 0 && rr < ROWS && cc >= 0 && cc < COLS) {
+        if (meta.isBag) bagOcc[rr][cc] = true;
+        else itemOcc[rr][cc] = true;
+      }
+    }
+    return { entry, idx, meta, rot, r0, c0, occ, bboxW, bboxH };
+  });
+
+  // Render stage
+  const stage = document.getElementById('boardStage');
+  stage.innerHTML = '';
+  for (let r = 0; r < ROWS; r++) {
+    for (let c = 0; c < COLS; c++) {
+      const cell = document.createElement('div');
+      let cls = 'empty';
+      if (itemOcc[r][c]) cls = 'filled';
+      else if (bagOcc[r][c]) cls = 'bagged';
+      cell.className = `grid-cell ${cls}`;
+      cell.style.left = `${c * CELL}px`;
+      cell.style.top = `${r * CELL}px`;
+      stage.appendChild(cell);
+    }
+  }
+
+  const showBags = document.getElementById('showBagsChk').checked;
+  const showLabels = document.getElementById('showLabelsChk').checked;
+  const hiRecomb = document.getElementById('highlightRecombChk').checked;
+  document.getElementById('alignModeNote').textContent = itemDb ? '当前：Godot 像素级精准对齐' : '当前：网格自适应对齐（加载 item_db.json 可开启像素级对齐）';
+
+  const bagLayer = document.createElement('div');
+  bagLayer.className = 'bag-layer';
+  const itemLayer = document.createElement('div');
+  itemLayer.className = 'item-layer';
+  stage.appendChild(bagLayer);
+  stage.appendChild(itemLayer);
+
+  const scale = CELL / 80.0;
+
+  for (const p of parsed) {
+    if (p.meta.isBag && !showBags) continue;
+    const el = document.createElement('div');
+    const isRecomb = /Recombobulator/i.test(p.meta.id);
+    el.className = 'board-item ' + (p.meta.isBag ? 'is-bag' : 'is-item')
+      + (highlightedId === p.meta.id ? ' highlighted' : '')
+      + (hiRecomb && isRecomb ? ' warn-recomb' : '');
+
+    if (p.meta.dbEnt && p.meta.dbEnt.cell_px && p.meta.dbEnt.origin_px) {
+      // Exact Godot rendering math from web_tool/server.py & app.js
+      const [oxOff, oyOff] = computeOriginOff(p.meta.dbEnt.cell_px, p.rot);
+      const originBoardX = (p.c0 * 80 + oxOff) * scale;
+      const originBoardY = (p.r0 * 80 + oyOff) * scale;
+      const wPx = p.meta.dbEnt.img_w * scale;
+      const hPx = p.meta.dbEnt.img_h * scale;
+      const ox = p.meta.dbEnt.origin_px[0] * scale;
+      const oy = p.meta.dbEnt.origin_px[1] * scale;
+
+      el.style.left = `${originBoardX - ox}px`;
+      el.style.top = `${originBoardY - oy}px`;
+      el.style.width = `${wPx}px`;
+      el.style.height = `${hPx}px`;
+      el.style.transformOrigin = `${ox}px ${oy}px`;
+      el.style.transform = `rotate(${p.rot}deg)`;
+
+      const img = document.createElement('img');
+      img.src = SPRITE_BASE + p.meta.sprite;
+      img.style.width = `${wPx}px`;
+      img.style.height = `${hPx}px`;
+      img.onerror = () => {
+        img.remove();
+        const fb = document.createElement('div');
+        fb.className = 'fallback-box';
+        fb.textContent = p.meta.zh;
+        el.appendChild(fb);
+      };
+      el.appendChild(img);
+    } else {
+      // Clean bounding-box alignment fallback
+      const boxW = p.bboxW * CELL;
+      const boxH = p.bboxH * CELL;
+      el.style.left = `${p.c0 * CELL}px`;
+      el.style.top = `${p.r0 * CELL}px`;
+      el.style.width = `${boxW}px`;
+      el.style.height = `${boxH}px`;
+
+      const img = document.createElement('img');
+      img.src = SPRITE_BASE + p.meta.sprite;
+      const isRot90 = (p.rot === 90 || p.rot === 270);
+      img.style.position = 'absolute';
+      img.style.left = '50%';
+      img.style.top = '50%';
+      img.style.maxWidth = `${(isRot90 ? boxH : boxW) - 4}px`;
+      img.style.maxHeight = `${(isRot90 ? boxW : boxH) - 4}px`;
+      img.style.transform = `translate(-50%, -50%) rotate(${p.rot}deg)`;
+      img.style.objectFit = 'contain';
+      img.onerror = () => {
+        img.remove();
+        const fb = document.createElement('div');
+        fb.className = 'fallback-box';
+        fb.textContent = p.meta.zh;
+        el.appendChild(fb);
+      };
+      el.appendChild(img);
+    }
+
+    if (!p.meta.isBag && showLabels) {
+      const lbl = document.createElement('div');
+      lbl.className = 'item-label-tag';
+      lbl.textContent = p.meta.zh;
+      if (p.meta.dbEnt) lbl.style.transform = `rotate(${-p.rot}deg)`;
+      el.appendChild(lbl);
+    }
+    if (!p.meta.isBag && p.entry.crafted) {
+      const st = document.createElement('div');
+      st.className = 'crafted-star';
+      st.textContent = '合';
+      el.appendChild(st);
+    }
+
+    el.addEventListener('mouseenter', e => showTooltip(e, p));
+    el.addEventListener('mousemove', moveTooltip);
+    el.addEventListener('mouseleave', hideTooltip);
+    el.addEventListener('click', () => {
+      highlightedId = (highlightedId === p.meta.id) ? null : p.meta.id;
+      renderBoardAndInspector();
+    });
+
+    (p.meta.isBag ? bagLayer : itemLayer).appendChild(el);
+  }
+
+  // Storage & gem pool
+  const storageEl = document.getElementById('storageItems');
+  const storageList = [...(board.storage || []), ...(board.gem_pool || []).map(g => ({ id: g, isGem: true }))];
+  if (!storageList.length) {
+    storageEl.innerHTML = '<span style="color:var(--muted);">无溢出物品（全部已上盘）</span>';
+  } else {
+    storageEl.innerHTML = storageList.map(s => {
+      const id = typeof s === 'string' ? s : s.id;
+      const m = getItemMeta(id);
+      return `<span class="tag">${m.zh} <span style="color:var(--muted);">(${id})</span></span>`;
+    }).join('');
+  }
+
+  // Right inspector: Combat report
+  const cb = turn.combat || {};
+  const bf = turn.before || {};
+  const pl = turn.placement || {};
+  const bagCells = bagOcc.flat().filter(Boolean).length;
+  const filledCells = itemOcc.flat().filter(Boolean).length;
+  document.getElementById('combatBadge').innerHTML = cb.won
+    ? '<span class="pill win">本回合胜利</span>'
+    : '<span class="pill loss">本回合战败</span>';
+
+  document.getElementById('combatKv').innerHTML = `
+    <div class="kv-item"><span class="kv-label">我方剩余血量</span><span class="kv-val" style="color:${cb.player_hp > 0 ? '#6ee7b7' : '#fca5a5'}">${Math.round(cb.player_hp || 0)}</span></div>
+    <div class="kv-item"><span class="kv-label">对手剩余血量</span><span class="kv-val" style="color:${cb.opponent_hp > 0 ? '#fca5a5' : '#6ee7b7'}">${Math.round(cb.opponent_hp || 0)}</span></div>
+    <div class="kv-item"><span class="kv-label">战后胜场 / 心数</span><span class="kv-val">${cb.wins_after ?? bf.wins ?? '?'} 胜 · ${cb.hearts_after ?? '?'} 心</span></div>
+    <div class="kv-item"><span class="kv-label">战斗时长</span><span class="kv-val">${(cb.combat_time || 0).toFixed(1)} 秒</span></div>
+    <div class="kv-item"><span class="kv-label">背包格数 / 占用</span><span class="kv-val">${filledCells} / ${bagCells} 格</span></div>
+    <div class="kv-item"><span class="kv-label">停放背包 / 摆盘耗时</span><span class="kv-val">${pl.parked_bags || 0} 个 · ${(pl.wall_s || 0).toFixed(2)}s</span></div>
+  `;
+
+  // Structural diagnostics
+  const nonBags = parsed.filter(p => !p.meta.isBag);
+  const weapons = nonBags.filter(p => p.meta.cat === 'weapon');
+  const recombs = nonBags.filter(p => /Recombobulator/i.test(p.meta.id));
+  const garlics = nonBags.filter(p => p.meta.id === 'Garlic');
+  const herbs = nonBags.filter(p => p.meta.id === 'Healing Herbs');
+  const crafted = nonBags.filter(p => p.entry.crafted);
+
+  const alerts = [];
+  if (weapons.length === 0) {
+    alerts.push({ cls: 'danger', text: '⚠️ <b>零武器盘面</b>：当前盘面没有任何武器，缺少直接输出手段。' });
+  } else {
+    alerts.push({ cls: 'ok', text: `✓ 盘面武器：${weapons.map(w => w.meta.zh).join('、')}（共 ${weapons.length} 件）` });
+  }
+  if (recombs.length >= 2) {
+    alerts.push({ cls: 'warn', text: `⚠️ <b>囤积了 ${recombs.length} 个重组器</b>（${recombs.map(x => x.meta.zh).join('/')}），占格且无直接战斗收益。` });
+  }
+  if (turn.round >= 10 && (garlics.length >= 4 || herbs.length >= 3)) {
+    alerts.push({ cls: 'warn', text: `⚠️ 后期仍保留大量低费初期件：大蒜 ×${garlics.length}、治愈草药 ×${herbs.length}。` });
+  }
+  if ((board.storage || []).length > 0) {
+    alerts.push({ cls: 'warn', text: `⚠️ 储物箱有 ${board.storage.length} 件物品未能摆上盘面。` });
+  }
+  if (crafted.length === 0 && turn.round >= 8) {
+    alerts.push({ cls: 'warn', text: '⚠️ 本回合盘面无任何合成成品。' });
+  }
+  document.getElementById('diagAlerts').innerHTML = alerts.map(a => `<div class="alert ${a.cls}">${a.text}</div>`).join('');
+
+  // Inventory breakdown
+  document.getElementById('itemTotalBadge').textContent = `共 ${parsed.length} 件`;
+  const groups = [
+    { key: 'weapon', title: '武器' },
+    { key: 'defense', title: '护盾与防具' },
+    { key: 'utility', title: '功能 / 宠物 / 特殊' },
+    { key: 'food', title: '食物与药水' },
+    { key: 'gem', title: '宝石 / 水晶' },
+    { key: 'bag', title: '背包' },
+  ];
+  const invEl = document.getElementById('invBreakdown');
+  invEl.innerHTML = '';
+  for (const g of groups) {
+    const itemsInGroup = parsed.filter(p => p.meta.cat === g.key);
+    if (!itemsInGroup.length) continue;
+    const counts = new Map();
+    for (const p of itemsInGroup) {
+      counts.set(p.meta.id, (counts.get(p.meta.id) || 0) + 1);
+    }
+    const sec = document.createElement('div');
+    sec.className = 'inv-group';
+    sec.innerHTML = `<div class="inv-group-title">${g.title} (${itemsInGroup.length})</div>`;
+    const wrap = document.createElement('div');
+    wrap.className = 'inv-list';
+    for (const [id, cnt] of counts.entries()) {
+      const m = getItemMeta(id);
+      const pill = document.createElement('span');
+      pill.className = 'inv-pill';
+      if (highlightedId === id) pill.style.borderColor = '#60a5fa';
+      pill.innerHTML = `${m.zh}${cnt > 1 ? ` <span class="cnt">×${cnt}</span>` : ''}`;
+      pill.title = `${m.zh} (${id}) — 点击高亮盘面位置`;
+      pill.onclick = () => {
+        highlightedId = (highlightedId === id) ? null : id;
+        renderBoardAndInspector();
+      };
+      wrap.appendChild(pill);
+    }
+    sec.appendChild(wrap);
+    invEl.appendChild(sec);
+  }
+
+  // Actions log
+  const logEl = document.getElementById('actionLog');
+  const lines = [];
+  for (const a of (turn.actions || [])) {
+    const t = a.action && a.action.type;
+    const item = a.context && a.context.item;
+    if (t === 'buy' && item) {
+      lines.push(`<div class="act-line"><span class="act-buy">+ 购买 ${getItemMeta(item).zh}</span><span class="act-other">${a.context.price ?? ''}g</span></div>`);
+    } else if (t === 'sell' && item) {
+      lines.push(`<div class="act-line"><span class="act-sell">- 出售 ${getItemMeta(item).zh}</span><span class="act-other">${a.action.location || ''}</span></div>`);
+    }
+  }
+  for (const f of (turn.successful_fusions || [])) {
+    lines.push(`<div class="act-line"><span class="act-fuse">★ 合成 ${getItemMeta(f.fused).zh}</span><span class="act-other">${getItemMeta(f.base).zh}+${(f.ingredients||[]).map(x=>getItemMeta(x).zh).join('+')}</span></div>`);
+  }
+  logEl.innerHTML = lines.length ? lines.join('') : '<span style="color:var(--muted);">本回合无买卖或合成记录</span>';
+}
+
+function showTooltip(e, p) {
+  const tip = document.getElementById('tooltip');
+  const gems = (p.entry.gems || []).filter(Boolean);
+  tip.innerHTML = `
+    <div><b>${p.meta.zh}</b> <span style="color:#93a0b8;">(${p.meta.id})</span></div>
+    <div>坐标: [${p.r0}, ${p.c0}] · 旋转: ${p.rot}°</div>
+    ${p.entry.crafted ? '<div style="color:#c4b5fd;">★ 合成产物</div>' : ''}
+    ${gems.length ? `<div>镶嵌宝石: ${gems.map(g => getItemMeta(g).zh).join('、')}</div>` : ''}
+    <div style="color:#93a0b8;margin-top:3px;">点击可高亮同类物品</div>
+  `;
+  tip.style.display = 'block';
+  moveTooltip(e);
+}
+function moveTooltip(e) {
+  const tip = document.getElementById('tooltip');
+  tip.style.left = Math.min(window.innerWidth - 260, e.clientX + 14) + 'px';
+  tip.style.top = Math.min(window.innerHeight - 120, e.clientY + 14) + 'px';
+}
+function hideTooltip() {
+  document.getElementById('tooltip').style.display = 'none';
+}
+
+function renderAll() {
+  renderRunList();
+  renderBoardAndInspector();
+}
+
+async function handleJsonFiles(fileList) {
+  const loadedRuns = [];
+  let loadedDb = false;
+  for (const f of fileList) {
+    if (!f.name.endsWith('.json')) continue;
+    try {
+      const text = await f.text();
+      const data = JSON.parse(text);
+      if (data && Array.isArray(data.turns) && data.seed !== undefined) {
+        loadedRuns.push(data);
+      } else if (data && data['Leather Bag'] && data['Leather Bag'].cell_px) {
+        itemDb = data;
+        loadedDb = true;
+      }
+    } catch (err) {
+      console.warn('跳过无法解析的 JSON:', f.name, err);
+    }
+  }
+  if (loadedDb) updateDbBadge();
+  if (loadedRuns.length) {
+    // Merge by seed
+    const map = new Map(runs.map(r => [r.seed, r]));
+    for (const r of loadedRuns) map.set(r.seed, r);
+    runs = Array.from(map.values());
+    const sorted = getFilteredRuns();
+    if (sorted.length) {
+      selectedSeed = sorted[0].seed;
+      selectedTurnIdx = Math.max(0, sorted[0].turns.length - 1);
+    }
+    document.getElementById('dropHint').innerHTML = `✅ 已加载 <b>${runs.length}</b> 局测试记录（默认展示每局<b>终局回合</b>，点击上方 R1~R18 可随时回看任意回合）。`;
+  }
+  renderAll();
+}
+
+document.getElementById('dirInput').addEventListener('change', e => handleJsonFiles(e.target.files));
+document.getElementById('fileInput').addEventListener('change', e => handleJsonFiles(e.target.files));
+document.getElementById('dbInput').addEventListener('change', e => handleJsonFiles(e.target.files));
+
+document.getElementById('sortSelect').addEventListener('change', renderRunList);
+document.querySelectorAll('.chip').forEach(ch => {
+  ch.onclick = () => {
+    document.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+    ch.classList.add('active');
+    filterMode = ch.dataset.filter;
+    renderRunList();
+  };
+});
+
+document.getElementById('prevRoundBtn').onclick = () => { selectedTurnIdx--; renderBoardAndInspector(); };
+document.getElementById('nextRoundBtn').onclick = () => { selectedTurnIdx++; renderBoardAndInspector(); };
+document.getElementById('finalRoundBtn').onclick = () => {
+  const run = runs.find(r => r.seed === selectedSeed);
+  if (run) { selectedTurnIdx = run.turns.length - 1; renderBoardAndInspector(); }
+};
+['showBagsChk', 'showLabelsChk', 'highlightRecombChk'].forEach(id => {
+  document.getElementById(id).addEventListener('change', renderBoardAndInspector);
+});
+
+// Drag & drop support
+document.body.addEventListener('dragover', e => e.preventDefault());
+document.body.addEventListener('drop', e => {
+  e.preventDefault();
+  if (e.dataTransfer && e.dataTransfer.files) handleJsonFiles(e.dataTransfer.files);
+});
+
+renderAll();
+</script>
+</body>
+</html>

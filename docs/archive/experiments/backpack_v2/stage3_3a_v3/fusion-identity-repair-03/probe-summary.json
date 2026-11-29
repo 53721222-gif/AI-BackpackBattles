@@ -1,0 +1,14 @@
+{
+  "probe-cases-before": {
+    "n": 64,
+    "errors": 0,
+    "all_canonical_identity_guards_passed": true
+  },
+  "probe-cases": {
+    "n": 64,
+    "errors": 0,
+    "all_canonical_identity_guards_passed": true
+  },
+  "original_failure_not_reliably_reproduced": true,
+  "evidence": "Failed action referenced a UID shown as a physical instance in failed_state but absent from runtime objects; deterministic stale-layout-ID regression added."
+}

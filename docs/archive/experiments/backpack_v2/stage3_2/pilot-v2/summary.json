@@ -1,0 +1,87 @@
+{
+  "generations": [
+    {
+      "generation": 0,
+      "epoch": "d321d5657f945eabd7a2abdc",
+      "cells": 2,
+      "champion": "14ef3d406c98cece99dc",
+      "champion_quality": 0.0,
+      "cores": 2,
+      "damage_families": [
+        "attrition",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "epoch": "2e8539c82af78d62150cf854",
+      "cells": 4,
+      "champion": "a632c3724e2a771791cc",
+      "champion_quality": 1.6666666666666667,
+      "cores": 4,
+      "damage_families": [
+        "attrition",
+        "direct"
+      ]
+    }
+  ],
+  "evaluations": 18,
+  "evolution_errors": [
+    {
+      "seed": 1856665894,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    },
+    {
+      "seed": 1856665894,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    },
+    {
+      "seed": 1502617482,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    },
+    {
+      "seed": 1502617482,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    }
+  ],
+  "confirmation_errors": [
+    {
+      "policy": "random_buy4",
+      "seed": 143302727,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    },
+    {
+      "policy": "random_buy4",
+      "seed": 1823491777,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 76, in run_episode\n    env.fight_against(opponent.board,seed=battle_seed)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 246, in fight_against\n    return super().fight_against(resolve_board(opponent),seed=seed)\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 329, in fight_against\n    outcome=self.settle(bool(result.player_wins))\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 297, in settle\n    if craft:apply_plans(rt,plans)\n             ~~~~~~~~~~~^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_crafting.py\", line 117, in apply_plans\n    rt.objects[plan['base']].finishFusing()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 317, in finishFusing\n    return finish_plan(self.rt,self.rt.current_fusion)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_crafting.py\", line 94, in finish_plan\n    for other in consumed:_remove(rt,other)\n                          ~~~~~~~^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_crafting.py\", line 54, in _remove\n    socket.getItem().entry['gems'][socket.index]=None\n    ~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 535, in getItem\n    def getItem(self):return self.rt.item(next(e for e in self.rt.env.items+self.rt.env.storage if e['_shop_uid']==self.uid))\n                                          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n"
+    },
+    {
+      "policy": "champion",
+      "seed": 143302727,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    },
+    {
+      "policy": "champion",
+      "seed": 576332728,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 323, in addToInventory\n    if self.has_method('onAddToInventory'):self.onAddToInventory()\n                                           ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/ChessBoard.gd\", line 45, in onAddToInventory\n    if item is ChessPiece:\n      ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/Chess/ChessPiece.gd\", line 67, in setBoard\nAttributeError: 'NoneType' object has no attribute 'disappear'\n"
+    },
+    {
+      "policy": "champion",
+      "seed": 1823491777,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    },
+    {
+      "policy": "portfolio",
+      "seed": 576332728,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Core/Character.gd\", line 24, in changeBaseMaxStamina\n    Invulnerable,\n      ^^^^^^^^^^^\nNameError: name 'call_deferred' is not defined. Did you mean: 'self.call_deferred'?\n"
+    }
+  ],
+  "training_games": 54,
+  "frozen_archive_sha256": "48838063e612e15ef2b52bab519235ea7d6ccdf55276f1ada911ae76eefdc88c",
+  "wall_s": 50.64515241596382,
+  "network_training": false,
+  "step3_3": false,
+  "confirmation_used_for_selection": false,
+  "evolution_history_actual_fights": 23,
+  "evolution_history_search_uses": 24
+}

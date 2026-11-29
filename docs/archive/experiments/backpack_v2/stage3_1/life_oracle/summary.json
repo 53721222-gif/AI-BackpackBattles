@@ -1,0 +1,52 @@
+{
+  "failures": [],
+  "health_gain": [
+    10,
+    10,
+    10,
+    10,
+    15,
+    15,
+    15,
+    15,
+    15,
+    20,
+    20,
+    20,
+    20,
+    20,
+    30,
+    30,
+    30,
+    30
+  ],
+  "income": [
+    0,
+    13,
+    15,
+    10,
+    11,
+    11,
+    12,
+    22,
+    13,
+    18,
+    14,
+    14,
+    15,
+    15,
+    16,
+    16,
+    16,
+    16
+  ],
+  "transitions": 288,
+  "active_states": 144,
+  "income_rounds_verified": 18,
+  "health_rounds_verified": 18,
+  "scope": "extracted original pure rules, not full scene/shop parity",
+  "source_sha256": {
+    "oracle/Core/Game.gd": "44d38082b7b194ad5ca8f2a27f83fb6e907c563a69917051f387234f2563bc74",
+    "oracle/Core/Combat.gd": "0fc1605ab939f0d7bff2f497b4f893dfe197c6360ee50c0a08c8dc4b7638e35a"
+  }
+}

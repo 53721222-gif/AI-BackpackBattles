@@ -1,0 +1,104 @@
+{
+  "version": "1.1.9b",
+  "script": "8dcfb9926b26522e424ed606ec74af7fc36575a101eeadb9d15db64bfafd6a62",
+  "families": {
+    "cards": true,
+    "lightsaber": true,
+    "gems": true
+  },
+  "library": "1593d2fff38360f997799df75710c4b70291a1f95a7f361867a32f455e4791e0",
+  "fixtures_digest": "3b45e0c0cbbcd7975b9921abcf15a57789434b8e932eb1250d6016de6194040b",
+  "cases": [
+    {
+      "name": "cards-connected",
+      "family": "cards",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 9,
+      "native_events": 9,
+      "first_divergence": null
+    },
+    {
+      "name": "cards-broken",
+      "family": "cards",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 6,
+      "native_events": 6,
+      "first_divergence": null
+    },
+    {
+      "name": "cards-two-decks",
+      "family": "cards",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 15,
+      "native_events": 15,
+      "first_divergence": null
+    },
+    {
+      "name": "lightsaber-low-regen",
+      "family": "lightsaber",
+      "passed": true,
+      "oracle_winner": "player",
+      "native_winner": "player",
+      "oracle_events": 59,
+      "native_events": 59,
+      "first_divergence": null
+    },
+    {
+      "name": "lightsaber-repeat",
+      "family": "lightsaber",
+      "passed": true,
+      "oracle_winner": "player",
+      "native_winner": "player",
+      "oracle_events": 86,
+      "native_events": 86,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-weapon",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 0,
+      "native_events": 0,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-armor-empty-first",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 23,
+      "native_events": 23,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-loose",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 21,
+      "native_events": 21,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-same-tick",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "player",
+      "native_winner": "player",
+      "oracle_events": 34,
+      "native_events": 34,
+      "first_divergence": null
+    }
+  ],
+  "passed": true
+}

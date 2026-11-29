@@ -1,0 +1,2919 @@
+{
+  "case_id": "07-twine",
+  "name": "猎鹰龙跳",
+  "seed": 17,
+  "conclusion": "complete_candidates_not_returned_see_status_counts",
+  "generated": 420,
+  "generated_in_budget": 420,
+  "geometry_complete": 4,
+  "mechanism_complete": 4,
+  "invalid_complete": [],
+  "complete_status_counts": {
+    "race_not_returned": 2,
+    "static_screen_rejected": 2
+  },
+  "complete_ids": [
+    23,
+    190,
+    248,
+    283
+  ],
+  "first_complete_s": 1.507149874989409,
+  "returned_geometry": {
+    "passed": false,
+    "checks": [
+      {
+        "rule": {
+          "kind": "reciprocal",
+          "src": "Dragon Knight",
+          "dst": [
+            "Twine"
+          ],
+          "minimum": 2
+        },
+        "value": 1,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Falcon Blade",
+          "dst": [
+            "Dragon Knight"
+          ],
+          "minimum": 1
+        },
+        "value": 2,
+        "passed": true
+      }
+    ],
+    "progress": 1.5
+  },
+  "returned_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Fedora/Lucky": 8,
+          "Fedora/Activation": 9,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 47,
+          "Protective Purse/Block": 2,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Piggybank/TemporaryMaxHealth": 3,
+          "Piggybank/Activation": 3,
+          "Amulet of Alchemy/Lucky": 1,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Vampirism": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 10,
+          "Falcon Blade/Activation": 29,
+          "Gloves of Haste/Activation": 1,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 6,
+          "Amulet of Darkness/DealDamage": 11,
+          "Amulet of Darkness/Activation": 11,
+          "Dragon Knight/DealDamage": 41,
+          "Dragon Knight/Health": 41,
+          "Amulet of Darkness/Poison": 12,
+          "Twine/TemporaryMaxHealth": 23,
+          "Twine/Activation": 23,
+          "Falcon Blade/DealDamage": 26,
+          "Fedora/Heat": 8,
+          "Fedora/Spikes": 2,
+          "Girl Power/Empower": 3,
+          "Girl Power/Activation": 7,
+          "Cheese/TemporaryMaxHealth": 8,
+          "Cheese/Regeneration": 3,
+          "Cheese/Activation": 8,
+          "Superior Ring/Vampirism": 8,
+          "Superior Ring/Activation": 9,
+          "Wolpertinger/Mana": 5,
+          "Wolpertinger/Regeneration": 4,
+          "Wolpertinger/Activation": 6,
+          "Flawed Emerald/Regeneration": 1,
+          "Flawed Emerald/Activation": 1,
+          "Blood Goobert/DealDamage": 5,
+          "Blood Goobert/Health": 5,
+          "Amulet of Darkness/Cold": 6,
+          "Magic Ring/Heat": 4,
+          "Magic Ring/Blind": 4,
+          "Fedora/Regeneration": 6,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of the Wild/Activation": 1,
+          "Girl Power/Regeneration": 4,
+          "Dragon Knight/MissedAttack": 4,
+          "Wolpertinger/Lucky": 4,
+          "Amulet of Darkness/Blind": 9,
+          "Falcon Blade/MissedAttack": 2,
+          "Fedora/Vampirism": 4,
+          "Cheese/Mana": 2,
+          "Wolpertinger/Empower": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 4,
+          "Health Potion/Poison": 1,
+          "Health Potion/Activation": 2,
+          "Cheese/Vampirism": 2,
+          "Superior Ring/Blind": 1,
+          "Shelly/Blind": 1,
+          "Shelly/Cold": 1,
+          "Shelly/Health": 1,
+          "Shelly/Activation": 1,
+          "Cheese/Empower": 1,
+          "Magic Ring/Lucky": 1,
+          "Fedora/Empower": 4,
+          "Fedora/Mana": 2
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Amulet of Alchemy/Lucky": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Vampirism": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Amulet of Darkness/DealDamage": 0.0,
+          "Amulet of Darkness/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.7000000000000005,
+          "Dragon Knight/Health": 0.7000000000000005,
+          "Amulet of Darkness/Poison": 0.7000000000000005,
+          "Twine/TemporaryMaxHealth": 0.7000000000000005,
+          "Twine/Activation": 0.7000000000000005,
+          "Falcon Blade/DealDamage": 1.0500000000000012,
+          "Fedora/Heat": 1.8499999999999983,
+          "Fedora/Spikes": 1.8499999999999983,
+          "Girl Power/Empower": 2.083333333333331,
+          "Girl Power/Activation": 2.083333333333331,
+          "Cheese/TemporaryMaxHealth": 2.166666666666664,
+          "Cheese/Regeneration": 2.166666666666664,
+          "Cheese/Activation": 2.166666666666664,
+          "Superior Ring/Vampirism": 2.2999999999999967,
+          "Superior Ring/Activation": 2.2999999999999967,
+          "Wolpertinger/Mana": 2.2999999999999967,
+          "Wolpertinger/Regeneration": 2.2999999999999967,
+          "Wolpertinger/Activation": 2.2999999999999967,
+          "Flawed Emerald/Regeneration": 2.5166666666666626,
+          "Flawed Emerald/Activation": 2.5166666666666626,
+          "Blood Goobert/DealDamage": 2.5166666666666626,
+          "Blood Goobert/Health": 2.5166666666666626,
+          "Amulet of Darkness/Cold": 2.9833333333333276,
+          "Magic Ring/Heat": 3.6999999999999917,
+          "Magic Ring/Blind": 3.7499999999999916,
+          "Fedora/Regeneration": 3.8333333333333246,
+          "Amulet of the Wild/Spikes": 3.866666666666658,
+          "Amulet of the Wild/Activation": 3.866666666666658,
+          "Girl Power/Regeneration": 4.099999999999991,
+          "Dragon Knight/MissedAttack": 4.433333333333323,
+          "Wolpertinger/Lucky": 4.566666666666656,
+          "Amulet of Darkness/Blind": 5.13333333333332,
+          "Falcon Blade/MissedAttack": 5.249999999999987,
+          "Fedora/Vampirism": 5.6833333333333185,
+          "Cheese/Mana": 6.283333333333316,
+          "Wolpertinger/Empower": 6.799999999999981,
+          "Wolf Badge/BattleRageStart": 7.766666666666644,
+          "Wolf Badge/Activation": 7.766666666666644,
+          "Health Potion/Health": 7.766666666666644,
+          "Health Potion/Poison": 7.766666666666644,
+          "Health Potion/Activation": 7.766666666666644,
+          "Cheese/Vampirism": 9.850000000000069,
+          "Superior Ring/Blind": 10.000000000000076,
+          "Shelly/Blind": 10.150000000000084,
+          "Shelly/Cold": 10.150000000000084,
+          "Shelly/Health": 10.150000000000084,
+          "Shelly/Activation": 10.150000000000084,
+          "Cheese/Empower": 11.416666666666814,
+          "Magic Ring/Lucky": 11.850000000000168,
+          "Fedora/Empower": 11.90000000000017,
+          "Fedora/Mana": 11.90000000000017
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Fedora/Lucky": 9,
+          "Fedora/Activation": 9,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Gloves of Haste/Activation": 1,
+          "Piggybank/TemporaryMaxHealth": 3,
+          "Piggybank/Activation": 3,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 6,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 46,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Alchemy/Vampirism": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Protective Purse/Block": 2,
+          "Falcon Blade/Activation": 27,
+          "Twine/TemporaryMaxHealth": 20,
+          "Twine/Activation": 20,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 10,
+          "Dragon Knight/DealDamage": 44,
+          "Dragon Knight/Health": 44,
+          "Falcon Blade/DealDamage": 26,
+          "Amulet of Darkness/DealDamage": 11,
+          "Amulet of Darkness/Activation": 11,
+          "Girl Power/Empower": 4,
+          "Girl Power/Activation": 7,
+          "Superior Ring/Vampirism": 7,
+          "Superior Ring/Activation": 8,
+          "Cheese/TemporaryMaxHealth": 7,
+          "Cheese/Heat": 1,
+          "Cheese/Activation": 7,
+          "Wolpertinger/Mana": 6,
+          "Wolpertinger/Spikes": 2,
+          "Wolpertinger/Regeneration": 2,
+          "Wolpertinger/Activation": 6,
+          "Flawed Emerald/Regeneration": 1,
+          "Flawed Emerald/Activation": 1,
+          "Blood Goobert/DealDamage": 5,
+          "Amulet of Darkness/Poison": 16,
+          "Blood Goobert/Health": 5,
+          "Magic Ring/Heat": 4,
+          "Magic Ring/Blind": 4,
+          "Fedora/Mana": 6,
+          "Fedora/Heat": 4,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of Darkness/Blind": 8,
+          "Amulet of the Wild/Activation": 1,
+          "Cheese/Mana": 1,
+          "Wolpertinger/Lucky": 3,
+          "Amulet of Darkness/Cold": 13,
+          "Fedora/Regeneration": 4,
+          "Cheese/Empower": 2,
+          "Fedora/Empower": 6,
+          "Girl Power/Regeneration": 3,
+          "Cheese/Regeneration": 1,
+          "Magic Ring/Lucky": 1,
+          "Fedora/Spikes": 4,
+          "Shelly/Blind": 1,
+          "Shelly/Cold": 1,
+          "Shelly/Health": 1,
+          "Shelly/Activation": 1,
+          "Cheese/Spikes": 2,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 4,
+          "Health Potion/Activation": 2,
+          "Superior Ring/Blind": 1,
+          "Fedora/Vampirism": 4,
+          "Skull/Health": 1,
+          "Skull/Empower": 1,
+          "Skull/Activation": 1
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Alchemy/Vampirism": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Twine/TemporaryMaxHealth": 0.0,
+          "Twine/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.6666666666666671,
+          "Dragon Knight/Health": 0.6666666666666671,
+          "Falcon Blade/DealDamage": 1.016666666666668,
+          "Amulet of Darkness/DealDamage": 1.1500000000000008,
+          "Amulet of Darkness/Activation": 1.1500000000000008,
+          "Girl Power/Empower": 2.0166666666666644,
+          "Girl Power/Activation": 2.0166666666666644,
+          "Superior Ring/Vampirism": 2.1499999999999972,
+          "Superior Ring/Activation": 2.1499999999999972,
+          "Cheese/TemporaryMaxHealth": 2.166666666666664,
+          "Cheese/Heat": 2.166666666666664,
+          "Cheese/Activation": 2.166666666666664,
+          "Wolpertinger/Mana": 2.2999999999999967,
+          "Wolpertinger/Spikes": 2.2999999999999967,
+          "Wolpertinger/Regeneration": 2.2999999999999967,
+          "Wolpertinger/Activation": 2.2999999999999967,
+          "Flawed Emerald/Regeneration": 2.3999999999999964,
+          "Flawed Emerald/Activation": 2.3999999999999964,
+          "Blood Goobert/DealDamage": 2.466666666666663,
+          "Amulet of Darkness/Poison": 2.466666666666663,
+          "Blood Goobert/Health": 2.466666666666663,
+          "Magic Ring/Heat": 3.7166666666666583,
+          "Magic Ring/Blind": 3.7499999999999916,
+          "Fedora/Mana": 3.7999999999999914,
+          "Fedora/Heat": 3.7999999999999914,
+          "Amulet of the Wild/Spikes": 4.133333333333324,
+          "Amulet of Darkness/Blind": 4.133333333333324,
+          "Amulet of the Wild/Activation": 4.133333333333324,
+          "Cheese/Mana": 4.333333333333323,
+          "Wolpertinger/Lucky": 4.683333333333322,
+          "Amulet of Darkness/Cold": 5.199999999999987,
+          "Fedora/Regeneration": 5.783333333333318,
+          "Cheese/Empower": 6.549999999999982,
+          "Fedora/Empower": 7.733333333333311,
+          "Girl Power/Regeneration": 8.349999999999994,
+          "Cheese/Regeneration": 8.666666666666677,
+          "Magic Ring/Lucky": 8.666666666666677,
+          "Fedora/Spikes": 9.716666666666729,
+          "Shelly/Blind": 10.583333333333439,
+          "Shelly/Cold": 10.583333333333439,
+          "Shelly/Health": 10.583333333333439,
+          "Shelly/Activation": 10.583333333333439,
+          "Cheese/Spikes": 10.766666666666781,
+          "Wolf Badge/BattleRageStart": 12.400000000000196,
+          "Wolf Badge/Activation": 12.400000000000196,
+          "Health Potion/Health": 12.400000000000196,
+          "Health Potion/Activation": 12.400000000000196,
+          "Superior Ring/Blind": 12.400000000000196,
+          "Fedora/Vampirism": 13.30000000000024,
+          "Skull/Health": 14.10000000000028,
+          "Skull/Empower": 14.10000000000028,
+          "Skull/Activation": 14.10000000000028
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 3.4999999999999925,
+        "counts": {
+          "Fedora/Lucky": 3,
+          "Fedora/Activation": 3,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 2,
+          "Piggybank/TemporaryMaxHealth": 3,
+          "Piggybank/Activation": 3,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 14,
+          "Twine/TemporaryMaxHealth": 7,
+          "Twine/Activation": 7,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Alchemy/Vampirism": 1,
+          "Amulet of Alchemy/Activation": 1,
+          "Protective Purse/Block": 2,
+          "Falcon Blade/Activation": 7,
+          "Gloves of Haste/Activation": 1,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 2,
+          "Amulet of Darkness/DealDamage": 3,
+          "Amulet of Darkness/Activation": 3,
+          "Dragon Knight/DealDamage": 12,
+          "Dragon Knight/Health": 12,
+          "Falcon Blade/DealDamage": 6,
+          "Amulet of Darkness/Poison": 3,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 3,
+          "Health Potion/Activation": 2,
+          "Superior Ring/Blind": 1,
+          "Superior Ring/Activation": 3,
+          "Superior Ring/Vampirism": 2,
+          "Fedora/Empower": 2,
+          "Fedora/Heat": 4,
+          "Cheese/TemporaryMaxHealth": 1,
+          "Cheese/Spikes": 1,
+          "Cheese/Activation": 1,
+          "Girl Power/Regeneration": 1,
+          "Girl Power/Activation": 1,
+          "Wolpertinger/Mana": 1,
+          "Wolpertinger/Empower": 1,
+          "Wolpertinger/Spikes": 1,
+          "Wolpertinger/Activation": 1,
+          "Flawed Emerald/Regeneration": 1,
+          "Flawed Emerald/Activation": 1,
+          "Blood Goobert/DealDamage": 1,
+          "Amulet of Darkness/Cold": 2,
+          "Blood Goobert/Health": 1,
+          "Fedora/Spikes": 2,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of the Wild/Activation": 1,
+          "Magic Ring/Heat": 1
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Twine/TemporaryMaxHealth": 0.0,
+          "Twine/Activation": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Alchemy/Vampirism": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Amulet of Darkness/DealDamage": 0.0,
+          "Amulet of Darkness/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.5833333333333335,
+          "Dragon Knight/Health": 0.5833333333333335,
+          "Falcon Blade/DealDamage": 1.0500000000000012,
+          "Amulet of Darkness/Poison": 1.1500000000000008,
+          "Wolf Badge/BattleRageStart": 1.5166666666666662,
+          "Wolf Badge/Activation": 1.5166666666666662,
+          "Health Potion/Health": 1.5166666666666662,
+          "Health Potion/Activation": 1.5166666666666662,
+          "Superior Ring/Blind": 1.5166666666666662,
+          "Superior Ring/Activation": 1.5166666666666662,
+          "Superior Ring/Vampirism": 1.5166666666666662,
+          "Fedora/Empower": 1.7166666666666655,
+          "Fedora/Heat": 1.7166666666666655,
+          "Cheese/TemporaryMaxHealth": 1.949999999999998,
+          "Cheese/Spikes": 1.949999999999998,
+          "Cheese/Activation": 1.949999999999998,
+          "Girl Power/Regeneration": 2.066666666666664,
+          "Girl Power/Activation": 2.066666666666664,
+          "Wolpertinger/Mana": 2.2166666666666637,
+          "Wolpertinger/Empower": 2.2166666666666637,
+          "Wolpertinger/Spikes": 2.2166666666666637,
+          "Wolpertinger/Activation": 2.2166666666666637,
+          "Flawed Emerald/Regeneration": 2.249999999999997,
+          "Flawed Emerald/Activation": 2.249999999999997,
+          "Blood Goobert/DealDamage": 2.28333333333333,
+          "Amulet of Darkness/Cold": 2.28333333333333,
+          "Blood Goobert/Health": 2.28333333333333,
+          "Fedora/Spikes": 3.21666666666666,
+          "Amulet of the Wild/Spikes": 3.2499999999999933,
+          "Amulet of the Wild/Activation": 3.2499999999999933,
+          "Magic Ring/Heat": 3.4499999999999926
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "reference_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 14.783333333333648,
+        "counts": {
+          "Fedora/Lucky": 8,
+          "Fedora/Activation": 9,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Falcon Blade/Activation": 30,
+          "Piggybank/TemporaryMaxHealth": 2,
+          "Piggybank/Activation": 3,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Amulet of Alchemy/Spikes": 1,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 43,
+          "Gloves of Haste/Activation": 1,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 6,
+          "Protective Purse/Block": 2,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 10,
+          "Dragon Knight/DealDamage": 39,
+          "Dragon Knight/Health": 39,
+          "Amulet of Darkness/DealDamage": 21,
+          "Amulet of Darkness/Activation": 21,
+          "Dragon Knight/MissedAttack": 3,
+          "Twine/TemporaryMaxHealth": 18,
+          "Twine/Activation": 18,
+          "Falcon Blade/DealDamage": 29,
+          "Amulet of Darkness/Cold": 16,
+          "Fedora/Empower": 2,
+          "Fedora/Mana": 10,
+          "Amulet of Darkness/Poison": 9,
+          "Girl Power/Regeneration": 4,
+          "Girl Power/Activation": 6,
+          "Blood Goobert/DealDamage": 5,
+          "Blood Goobert/Health": 5,
+          "Superior Ring/Vampirism": 7,
+          "Superior Ring/Activation": 8,
+          "Cheese/TemporaryMaxHealth": 6,
+          "Cheese/Heat": 2,
+          "Cheese/Activation": 6,
+          "Wolpertinger/Regeneration": 3,
+          "Wolpertinger/Mana": 3,
+          "Wolpertinger/Activation": 5,
+          "Magic Ring/Heat": 4,
+          "Magic Ring/Blind": 4,
+          "Fedora/Regeneration": 6,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of the Wild/Activation": 1,
+          "Cheese/Mana": 2,
+          "Wolpertinger/Lucky": 1,
+          "Amulet of Darkness/Blind": 6,
+          "Girl Power/Empower": 2,
+          "Magic Ring/Lucky": 1,
+          "Cheese/Lucky": 1,
+          "Fedora/Heat": 4,
+          "Shelly/Cold": 1,
+          "Shelly/Blind": 1,
+          "Shelly/Health": 1,
+          "Shelly/Activation": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 4,
+          "Health Potion/Activation": 2,
+          "Cheese/Empower": 1,
+          "Superior Ring/Blind": 1
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Amulet of Alchemy/Spikes": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.8000000000000008,
+          "Dragon Knight/Health": 0.8000000000000008,
+          "Amulet of Darkness/DealDamage": 0.8000000000000008,
+          "Amulet of Darkness/Activation": 0.8000000000000008,
+          "Dragon Knight/MissedAttack": 1.016666666666668,
+          "Twine/TemporaryMaxHealth": 1.016666666666668,
+          "Twine/Activation": 1.016666666666668,
+          "Falcon Blade/DealDamage": 1.0833333333333344,
+          "Amulet of Darkness/Cold": 1.5333333333333328,
+          "Fedora/Empower": 1.8999999999999981,
+          "Fedora/Mana": 1.8999999999999981,
+          "Amulet of Darkness/Poison": 2.1833333333333305,
+          "Girl Power/Regeneration": 2.199999999999997,
+          "Girl Power/Activation": 2.199999999999997,
+          "Blood Goobert/DealDamage": 2.199999999999997,
+          "Blood Goobert/Health": 2.199999999999997,
+          "Superior Ring/Vampirism": 2.249999999999997,
+          "Superior Ring/Activation": 2.249999999999997,
+          "Cheese/TemporaryMaxHealth": 2.3833333333333298,
+          "Cheese/Heat": 2.3833333333333298,
+          "Cheese/Activation": 2.3833333333333298,
+          "Wolpertinger/Regeneration": 2.883333333333328,
+          "Wolpertinger/Mana": 2.883333333333328,
+          "Wolpertinger/Activation": 2.883333333333328,
+          "Magic Ring/Heat": 3.433333333333326,
+          "Magic Ring/Blind": 3.6999999999999917,
+          "Fedora/Regeneration": 3.816666666666658,
+          "Amulet of the Wild/Spikes": 4.183333333333324,
+          "Amulet of the Wild/Activation": 4.183333333333324,
+          "Cheese/Mana": 4.599999999999989,
+          "Wolpertinger/Lucky": 5.6833333333333185,
+          "Amulet of Darkness/Blind": 6.3166666666666496,
+          "Girl Power/Empower": 6.666666666666648,
+          "Magic Ring/Lucky": 6.899999999999981,
+          "Cheese/Lucky": 9.166666666666702,
+          "Fedora/Heat": 9.283333333333374,
+          "Shelly/Cold": 9.400000000000047,
+          "Shelly/Blind": 9.400000000000047,
+          "Shelly/Health": 9.400000000000047,
+          "Shelly/Activation": 9.400000000000047,
+          "Wolf Badge/BattleRageStart": 10.033333333333411,
+          "Wolf Badge/Activation": 10.033333333333411,
+          "Health Potion/Health": 10.033333333333411,
+          "Health Potion/Activation": 10.033333333333411,
+          "Cheese/Empower": 11.333333333333476,
+          "Superior Ring/Blind": 11.350000000000144
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 14.516666666666968,
+        "counts": {
+          "Fedora/Lucky": 8,
+          "Fedora/Activation": 8,
+          "Gloves of Haste/Activation": 1,
+          "Piggybank/TemporaryMaxHealth": 2,
+          "Piggybank/Activation": 3,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Protective Purse/Block": 2,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 10,
+          "Falcon Blade/Activation": 28,
+          "Amulet of Darkness/DealDamage": 21,
+          "Amulet of Darkness/Activation": 21,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 6,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 41,
+          "Twine/TemporaryMaxHealth": 18,
+          "Twine/Activation": 18,
+          "Amulet of Alchemy/Vampirism": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Alchemy/Activation": 1,
+          "Dragon Knight/DealDamage": 40,
+          "Dragon Knight/Health": 40,
+          "Falcon Blade/DealDamage": 27,
+          "Fedora/Empower": 4,
+          "Fedora/Spikes": 12,
+          "Girl Power/Regeneration": 3,
+          "Girl Power/Activation": 6,
+          "Superior Ring/Vampirism": 6,
+          "Superior Ring/Activation": 6,
+          "Blood Goobert/DealDamage": 5,
+          "Amulet of Darkness/Poison": 7,
+          "Blood Goobert/Health": 5,
+          "Cheese/TemporaryMaxHealth": 6,
+          "Cheese/Vampirism": 3,
+          "Cheese/Activation": 6,
+          "Wolpertinger/Mana": 3,
+          "Wolpertinger/Lucky": 4,
+          "Wolpertinger/Activation": 5,
+          "Magic Ring/Heat": 4,
+          "Fedora/Regeneration": 6,
+          "Magic Ring/Blind": 4,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of the Wild/Activation": 1,
+          "Girl Power/Empower": 3,
+          "Amulet of Darkness/Blind": 14,
+          "Amulet of Darkness/Cold": 14,
+          "Cheese/Heat": 2,
+          "Magic Ring/Lucky": 1,
+          "Shelly/Cold": 1,
+          "Shelly/Health": 1,
+          "Shelly/Activation": 1,
+          "Fedora/Mana": 2,
+          "Fedora/Heat": 2,
+          "Cheese/Empower": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 3,
+          "Health Potion/Activation": 2
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Amulet of Darkness/DealDamage": 0.0,
+          "Amulet of Darkness/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Twine/TemporaryMaxHealth": 0.0,
+          "Twine/Activation": 0.0,
+          "Amulet of Alchemy/Vampirism": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.7500000000000007,
+          "Dragon Knight/Health": 0.7500000000000007,
+          "Falcon Blade/DealDamage": 1.0666666666666678,
+          "Fedora/Empower": 1.8499999999999983,
+          "Fedora/Spikes": 1.8499999999999983,
+          "Girl Power/Regeneration": 2.1333333333333306,
+          "Girl Power/Activation": 2.1333333333333306,
+          "Superior Ring/Vampirism": 2.1333333333333306,
+          "Superior Ring/Activation": 2.1333333333333306,
+          "Blood Goobert/DealDamage": 2.199999999999997,
+          "Amulet of Darkness/Poison": 2.199999999999997,
+          "Blood Goobert/Health": 2.199999999999997,
+          "Cheese/TemporaryMaxHealth": 2.366666666666663,
+          "Cheese/Vampirism": 2.366666666666663,
+          "Cheese/Activation": 2.366666666666663,
+          "Wolpertinger/Mana": 2.6166666666666623,
+          "Wolpertinger/Lucky": 2.6166666666666623,
+          "Wolpertinger/Activation": 2.6166666666666623,
+          "Magic Ring/Heat": 3.6166666666666587,
+          "Fedora/Regeneration": 3.7166666666666583,
+          "Magic Ring/Blind": 3.7166666666666583,
+          "Amulet of the Wild/Spikes": 4.166666666666657,
+          "Amulet of the Wild/Activation": 4.166666666666657,
+          "Girl Power/Empower": 4.316666666666657,
+          "Amulet of Darkness/Blind": 5.13333333333332,
+          "Amulet of Darkness/Cold": 5.599999999999985,
+          "Cheese/Heat": 7.399999999999979,
+          "Magic Ring/Lucky": 7.816666666666644,
+          "Shelly/Cold": 9.216666666666704,
+          "Shelly/Health": 9.216666666666704,
+          "Shelly/Activation": 9.216666666666704,
+          "Fedora/Mana": 9.550000000000054,
+          "Fedora/Heat": 11.266666666666806,
+          "Cheese/Empower": 11.96666666666684,
+          "Wolf Badge/BattleRageStart": 12.416666666666863,
+          "Wolf Badge/Activation": 12.416666666666863,
+          "Health Potion/Health": 12.416666666666863,
+          "Health Potion/Activation": 12.416666666666863
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 3.1499999999999937,
+        "counts": {
+          "Fedora/Lucky": 2,
+          "Fedora/Activation": 2,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Mana": 1,
+          "Amulet of Alchemy/Activation": 1,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Falcon Blade/Activation": 7,
+          "Gloves of Haste/Activation": 1,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 10,
+          "Protective Purse/Block": 2,
+          "Piggybank/TemporaryMaxHealth": 2,
+          "Piggybank/Activation": 3,
+          "Amulet of Darkness/DealDamage": 6,
+          "Amulet of Darkness/Activation": 6,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 2,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 3,
+          "Dragon Knight/DealDamage": 8,
+          "Dragon Knight/Health": 8,
+          "Falcon Blade/DealDamage": 6,
+          "Amulet of Darkness/Cold": 2,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 3,
+          "Health Potion/Activation": 2,
+          "Superior Ring/Blind": 1,
+          "Superior Ring/Activation": 3,
+          "Twine/TemporaryMaxHealth": 3,
+          "Twine/Activation": 3,
+          "Superior Ring/Vampirism": 2,
+          "Fedora/Empower": 2,
+          "Fedora/Heat": 2,
+          "Amulet of Darkness/Blind": 2,
+          "Girl Power/Regeneration": 1,
+          "Girl Power/Activation": 1,
+          "Blood Goobert/DealDamage": 1,
+          "Blood Goobert/Health": 1,
+          "Cheese/TemporaryMaxHealth": 1,
+          "Cheese/Mana": 1,
+          "Cheese/Activation": 1,
+          "Wolpertinger/Lucky": 1,
+          "Wolpertinger/Empower": 1,
+          "Wolpertinger/Spikes": 1,
+          "Wolpertinger/Activation": 1,
+          "Magic Ring/Heat": 1,
+          "Magic Ring/Blind": 1
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Mana": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Amulet of Darkness/DealDamage": 0.0,
+          "Amulet of Darkness/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.7166666666666672,
+          "Dragon Knight/Health": 0.7166666666666672,
+          "Falcon Blade/DealDamage": 1.0333333333333345,
+          "Amulet of Darkness/Cold": 1.0333333333333345,
+          "Wolf Badge/BattleRageStart": 1.566666666666666,
+          "Wolf Badge/Activation": 1.566666666666666,
+          "Health Potion/Health": 1.566666666666666,
+          "Health Potion/Activation": 1.566666666666666,
+          "Superior Ring/Blind": 1.566666666666666,
+          "Superior Ring/Activation": 1.566666666666666,
+          "Twine/TemporaryMaxHealth": 1.566666666666666,
+          "Twine/Activation": 1.566666666666666,
+          "Superior Ring/Vampirism": 1.566666666666666,
+          "Fedora/Empower": 1.7999999999999985,
+          "Fedora/Heat": 1.7999999999999985,
+          "Amulet of Darkness/Blind": 1.9333333333333313,
+          "Girl Power/Regeneration": 2.1833333333333305,
+          "Girl Power/Activation": 2.1833333333333305,
+          "Blood Goobert/DealDamage": 2.1833333333333305,
+          "Blood Goobert/Health": 2.1833333333333305,
+          "Cheese/TemporaryMaxHealth": 2.2166666666666637,
+          "Cheese/Mana": 2.2166666666666637,
+          "Cheese/Activation": 2.2166666666666637,
+          "Wolpertinger/Lucky": 2.4833333333333294,
+          "Wolpertinger/Empower": 2.4833333333333294,
+          "Wolpertinger/Spikes": 2.4833333333333294,
+          "Wolpertinger/Activation": 2.4833333333333294,
+          "Magic Ring/Heat": 2.966666666666661,
+          "Magic Ring/Blind": 2.9833333333333276
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 14.783333333333648,
+        "counts": {
+          "Fedora/Lucky": 8,
+          "Fedora/Activation": 9,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Falcon Blade/Activation": 30,
+          "Piggybank/TemporaryMaxHealth": 2,
+          "Piggybank/Activation": 3,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Amulet of Alchemy/Spikes": 1,
+          "Amulet of Alchemy/Empower": 1,
+          "Amulet of Alchemy/Activation": 2,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 43,
+          "Gloves of Haste/Activation": 1,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 6,
+          "Protective Purse/Block": 2,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 10,
+          "Dragon Knight/DealDamage": 39,
+          "Dragon Knight/Health": 39,
+          "Amulet of Darkness/DealDamage": 21,
+          "Amulet of Darkness/Activation": 21,
+          "Dragon Knight/MissedAttack": 3,
+          "Twine/TemporaryMaxHealth": 18,
+          "Twine/Activation": 18,
+          "Falcon Blade/DealDamage": 29,
+          "Amulet of Darkness/Cold": 16,
+          "Fedora/Empower": 2,
+          "Fedora/Mana": 10,
+          "Amulet of Darkness/Poison": 9,
+          "Girl Power/Regeneration": 4,
+          "Girl Power/Activation": 6,
+          "Blood Goobert/DealDamage": 5,
+          "Blood Goobert/Health": 5,
+          "Superior Ring/Vampirism": 7,
+          "Superior Ring/Activation": 8,
+          "Cheese/TemporaryMaxHealth": 6,
+          "Cheese/Heat": 2,
+          "Cheese/Activation": 6,
+          "Wolpertinger/Regeneration": 3,
+          "Wolpertinger/Mana": 3,
+          "Wolpertinger/Activation": 5,
+          "Magic Ring/Heat": 4,
+          "Magic Ring/Blind": 4,
+          "Fedora/Regeneration": 6,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of the Wild/Activation": 1,
+          "Cheese/Mana": 2,
+          "Wolpertinger/Lucky": 1,
+          "Amulet of Darkness/Blind": 6,
+          "Girl Power/Empower": 2,
+          "Magic Ring/Lucky": 1,
+          "Cheese/Lucky": 1,
+          "Fedora/Heat": 4,
+          "Shelly/Cold": 1,
+          "Shelly/Blind": 1,
+          "Shelly/Health": 1,
+          "Shelly/Activation": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 4,
+          "Health Potion/Activation": 2,
+          "Cheese/Empower": 1,
+          "Superior Ring/Blind": 1
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Amulet of Alchemy/Spikes": 0.0,
+          "Amulet of Alchemy/Empower": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.8000000000000008,
+          "Dragon Knight/Health": 0.8000000000000008,
+          "Amulet of Darkness/DealDamage": 0.8000000000000008,
+          "Amulet of Darkness/Activation": 0.8000000000000008,
+          "Dragon Knight/MissedAttack": 1.016666666666668,
+          "Twine/TemporaryMaxHealth": 1.016666666666668,
+          "Twine/Activation": 1.016666666666668,
+          "Falcon Blade/DealDamage": 1.0833333333333344,
+          "Amulet of Darkness/Cold": 1.5333333333333328,
+          "Fedora/Empower": 1.8999999999999981,
+          "Fedora/Mana": 1.8999999999999981,
+          "Amulet of Darkness/Poison": 2.1833333333333305,
+          "Girl Power/Regeneration": 2.199999999999997,
+          "Girl Power/Activation": 2.199999999999997,
+          "Blood Goobert/DealDamage": 2.199999999999997,
+          "Blood Goobert/Health": 2.199999999999997,
+          "Superior Ring/Vampirism": 2.249999999999997,
+          "Superior Ring/Activation": 2.249999999999997,
+          "Cheese/TemporaryMaxHealth": 2.3833333333333298,
+          "Cheese/Heat": 2.3833333333333298,
+          "Cheese/Activation": 2.3833333333333298,
+          "Wolpertinger/Regeneration": 2.883333333333328,
+          "Wolpertinger/Mana": 2.883333333333328,
+          "Wolpertinger/Activation": 2.883333333333328,
+          "Magic Ring/Heat": 3.433333333333326,
+          "Magic Ring/Blind": 3.6999999999999917,
+          "Fedora/Regeneration": 3.816666666666658,
+          "Amulet of the Wild/Spikes": 4.183333333333324,
+          "Amulet of the Wild/Activation": 4.183333333333324,
+          "Cheese/Mana": 4.599999999999989,
+          "Wolpertinger/Lucky": 5.6833333333333185,
+          "Amulet of Darkness/Blind": 6.3166666666666496,
+          "Girl Power/Empower": 6.666666666666648,
+          "Magic Ring/Lucky": 6.899999999999981,
+          "Cheese/Lucky": 9.166666666666702,
+          "Fedora/Heat": 9.283333333333374,
+          "Shelly/Cold": 9.400000000000047,
+          "Shelly/Blind": 9.400000000000047,
+          "Shelly/Health": 9.400000000000047,
+          "Shelly/Activation": 9.400000000000047,
+          "Wolf Badge/BattleRageStart": 10.033333333333411,
+          "Wolf Badge/Activation": 10.033333333333411,
+          "Health Potion/Health": 10.033333333333411,
+          "Health Potion/Activation": 10.033333333333411,
+          "Cheese/Empower": 11.333333333333476,
+          "Superior Ring/Blind": 11.350000000000144
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 14.516666666666968,
+        "counts": {
+          "Fedora/Lucky": 8,
+          "Fedora/Activation": 8,
+          "Gloves of Haste/Activation": 1,
+          "Piggybank/TemporaryMaxHealth": 2,
+          "Piggybank/Activation": 3,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Protective Purse/Block": 2,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 10,
+          "Falcon Blade/Activation": 28,
+          "Amulet of Darkness/DealDamage": 21,
+          "Amulet of Darkness/Activation": 21,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 6,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 41,
+          "Twine/TemporaryMaxHealth": 18,
+          "Twine/Activation": 18,
+          "Amulet of Alchemy/Vampirism": 1,
+          "Amulet of Alchemy/Regeneration": 1,
+          "Amulet of Alchemy/Activation": 1,
+          "Dragon Knight/DealDamage": 40,
+          "Dragon Knight/Health": 40,
+          "Falcon Blade/DealDamage": 27,
+          "Fedora/Empower": 4,
+          "Fedora/Spikes": 12,
+          "Girl Power/Regeneration": 3,
+          "Girl Power/Activation": 6,
+          "Superior Ring/Vampirism": 6,
+          "Superior Ring/Activation": 6,
+          "Blood Goobert/DealDamage": 5,
+          "Amulet of Darkness/Poison": 7,
+          "Blood Goobert/Health": 5,
+          "Cheese/TemporaryMaxHealth": 6,
+          "Cheese/Vampirism": 3,
+          "Cheese/Activation": 6,
+          "Wolpertinger/Mana": 3,
+          "Wolpertinger/Lucky": 4,
+          "Wolpertinger/Activation": 5,
+          "Magic Ring/Heat": 4,
+          "Fedora/Regeneration": 6,
+          "Magic Ring/Blind": 4,
+          "Amulet of the Wild/Spikes": 1,
+          "Amulet of the Wild/Activation": 1,
+          "Girl Power/Empower": 3,
+          "Amulet of Darkness/Blind": 14,
+          "Amulet of Darkness/Cold": 14,
+          "Cheese/Heat": 2,
+          "Magic Ring/Lucky": 1,
+          "Shelly/Cold": 1,
+          "Shelly/Health": 1,
+          "Shelly/Activation": 1,
+          "Fedora/Mana": 2,
+          "Fedora/Heat": 2,
+          "Cheese/Empower": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 3,
+          "Health Potion/Activation": 2
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Amulet of Darkness/DealDamage": 0.0,
+          "Amulet of Darkness/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Twine/TemporaryMaxHealth": 0.0,
+          "Twine/Activation": 0.0,
+          "Amulet of Alchemy/Vampirism": 0.0,
+          "Amulet of Alchemy/Regeneration": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.7500000000000007,
+          "Dragon Knight/Health": 0.7500000000000007,
+          "Falcon Blade/DealDamage": 1.0666666666666678,
+          "Fedora/Empower": 1.8499999999999983,
+          "Fedora/Spikes": 1.8499999999999983,
+          "Girl Power/Regeneration": 2.1333333333333306,
+          "Girl Power/Activation": 2.1333333333333306,
+          "Superior Ring/Vampirism": 2.1333333333333306,
+          "Superior Ring/Activation": 2.1333333333333306,
+          "Blood Goobert/DealDamage": 2.199999999999997,
+          "Amulet of Darkness/Poison": 2.199999999999997,
+          "Blood Goobert/Health": 2.199999999999997,
+          "Cheese/TemporaryMaxHealth": 2.366666666666663,
+          "Cheese/Vampirism": 2.366666666666663,
+          "Cheese/Activation": 2.366666666666663,
+          "Wolpertinger/Mana": 2.6166666666666623,
+          "Wolpertinger/Lucky": 2.6166666666666623,
+          "Wolpertinger/Activation": 2.6166666666666623,
+          "Magic Ring/Heat": 3.6166666666666587,
+          "Fedora/Regeneration": 3.7166666666666583,
+          "Magic Ring/Blind": 3.7166666666666583,
+          "Amulet of the Wild/Spikes": 4.166666666666657,
+          "Amulet of the Wild/Activation": 4.166666666666657,
+          "Girl Power/Empower": 4.316666666666657,
+          "Amulet of Darkness/Blind": 5.13333333333332,
+          "Amulet of Darkness/Cold": 5.599999999999985,
+          "Cheese/Heat": 7.399999999999979,
+          "Magic Ring/Lucky": 7.816666666666644,
+          "Shelly/Cold": 9.216666666666704,
+          "Shelly/Health": 9.216666666666704,
+          "Shelly/Activation": 9.216666666666704,
+          "Fedora/Mana": 9.550000000000054,
+          "Fedora/Heat": 11.266666666666806,
+          "Cheese/Empower": 11.96666666666684,
+          "Wolf Badge/BattleRageStart": 12.416666666666863,
+          "Wolf Badge/Activation": 12.416666666666863,
+          "Health Potion/Health": 12.416666666666863,
+          "Health Potion/Activation": 12.416666666666863
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 3.1499999999999937,
+        "counts": {
+          "Fedora/Lucky": 2,
+          "Fedora/Activation": 2,
+          "Amulet of Alchemy/Heat": 1,
+          "Amulet of Alchemy/Mana": 1,
+          "Amulet of Alchemy/Activation": 1,
+          "Blood Amulet/Vampirism": 3,
+          "Blood Amulet/TemporaryMaxHealth": 3,
+          "Blood Amulet/Activation": 3,
+          "Falcon Blade/Activation": 7,
+          "Gloves of Haste/Activation": 1,
+          "Dragon Knight/Heat": 2,
+          "Dragon Knight/Activation": 10,
+          "Protective Purse/Block": 2,
+          "Piggybank/TemporaryMaxHealth": 2,
+          "Piggybank/Activation": 3,
+          "Amulet of Darkness/DealDamage": 6,
+          "Amulet of Darkness/Activation": 6,
+          "Blood Goobert/Vampirism": 1,
+          "Blood Goobert/Activation": 2,
+          "Snowball/Cold": 2,
+          "Snowball/Activation": 2,
+          "Magic Ring/Vampirism": 1,
+          "Magic Ring/Activation": 3,
+          "Dragon Knight/DealDamage": 8,
+          "Dragon Knight/Health": 8,
+          "Falcon Blade/DealDamage": 6,
+          "Amulet of Darkness/Cold": 2,
+          "Wolf Badge/BattleRageStart": 1,
+          "Wolf Badge/Activation": 1,
+          "Health Potion/Health": 3,
+          "Health Potion/Activation": 2,
+          "Superior Ring/Blind": 1,
+          "Superior Ring/Activation": 3,
+          "Twine/TemporaryMaxHealth": 3,
+          "Twine/Activation": 3,
+          "Superior Ring/Vampirism": 2,
+          "Fedora/Empower": 2,
+          "Fedora/Heat": 2,
+          "Amulet of Darkness/Blind": 2,
+          "Girl Power/Regeneration": 1,
+          "Girl Power/Activation": 1,
+          "Blood Goobert/DealDamage": 1,
+          "Blood Goobert/Health": 1,
+          "Cheese/TemporaryMaxHealth": 1,
+          "Cheese/Mana": 1,
+          "Cheese/Activation": 1,
+          "Wolpertinger/Lucky": 1,
+          "Wolpertinger/Empower": 1,
+          "Wolpertinger/Spikes": 1,
+          "Wolpertinger/Activation": 1,
+          "Magic Ring/Heat": 1,
+          "Magic Ring/Blind": 1
+        },
+        "first_s": {
+          "Fedora/Lucky": 0.0,
+          "Fedora/Activation": 0.0,
+          "Amulet of Alchemy/Heat": 0.0,
+          "Amulet of Alchemy/Mana": 0.0,
+          "Amulet of Alchemy/Activation": 0.0,
+          "Blood Amulet/Vampirism": 0.0,
+          "Blood Amulet/TemporaryMaxHealth": 0.0,
+          "Blood Amulet/Activation": 0.0,
+          "Falcon Blade/Activation": 0.0,
+          "Gloves of Haste/Activation": 0.0,
+          "Dragon Knight/Heat": 0.0,
+          "Dragon Knight/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Piggybank/TemporaryMaxHealth": 0.0,
+          "Piggybank/Activation": 0.0,
+          "Amulet of Darkness/DealDamage": 0.0,
+          "Amulet of Darkness/Activation": 0.0,
+          "Blood Goobert/Vampirism": 0.0,
+          "Blood Goobert/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Magic Ring/Vampirism": 0.0,
+          "Magic Ring/Activation": 0.0,
+          "Dragon Knight/DealDamage": 0.7166666666666672,
+          "Dragon Knight/Health": 0.7166666666666672,
+          "Falcon Blade/DealDamage": 1.0333333333333345,
+          "Amulet of Darkness/Cold": 1.0333333333333345,
+          "Wolf Badge/BattleRageStart": 1.566666666666666,
+          "Wolf Badge/Activation": 1.566666666666666,
+          "Health Potion/Health": 1.566666666666666,
+          "Health Potion/Activation": 1.566666666666666,
+          "Superior Ring/Blind": 1.566666666666666,
+          "Superior Ring/Activation": 1.566666666666666,
+          "Twine/TemporaryMaxHealth": 1.566666666666666,
+          "Twine/Activation": 1.566666666666666,
+          "Superior Ring/Vampirism": 1.566666666666666,
+          "Fedora/Empower": 1.7999999999999985,
+          "Fedora/Heat": 1.7999999999999985,
+          "Amulet of Darkness/Blind": 1.9333333333333313,
+          "Girl Power/Regeneration": 2.1833333333333305,
+          "Girl Power/Activation": 2.1833333333333305,
+          "Blood Goobert/DealDamage": 2.1833333333333305,
+          "Blood Goobert/Health": 2.1833333333333305,
+          "Cheese/TemporaryMaxHealth": 2.2166666666666637,
+          "Cheese/Mana": 2.2166666666666637,
+          "Cheese/Activation": 2.2166666666666637,
+          "Wolpertinger/Lucky": 2.4833333333333294,
+          "Wolpertinger/Empower": 2.4833333333333294,
+          "Wolpertinger/Spikes": 2.4833333333333294,
+          "Wolpertinger/Activation": 2.4833333333333294,
+          "Magic Ring/Heat": 2.966666666666661,
+          "Magic Ring/Blind": 2.9833333333333276
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_kind": "human_reference",
+  "witness_shadow_live_dynamic": null,
+  "feasible_witness_verified": true,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:43de12a6-4785-45ff-9e0a-d23db1a109a4",
+      "split": "train",
+      "name": "run_id:43de12a6-4785-45ff-9e0a-d23db1a109a4:r17",
+      "character": "Adventurer",
+      "round": 17,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 320,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 8.0,
+      "class_modifiers": {
+        "stamina": 8.0
+      },
+      "items": [
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            4,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            4,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Sewing Case",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 180
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            6,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Falcon Blade",
+          "gems": [],
+          "at": [
+            2,
+            4
+          ],
+          "r": 270
+        },
+        {
+          "id": "Dragon Knight",
+          "gems": [],
+          "at": [
+            3,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "Dragon Knight",
+          "gems": [],
+          "at": [
+            1,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Wolpertinger",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fedora",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Girl Power",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Blood Goobert",
+          "gems": [],
+          "at": [
+            5,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Cheese",
+          "gems": [],
+          "at": [
+            3,
+            6
+          ],
+          "r": 180
+        },
+        {
+          "id": "Shelly",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Superior Ring",
+          "gems": [],
+          "effects": [
+            {
+              "triggerType": 2,
+              "stackType": 109
+            },
+            {
+              "triggerType": 2,
+              "stackType": 103
+            },
+            {
+              "triggerType": 1,
+              "stackType": 103
+            }
+          ],
+          "pd": "f`P",
+          "at": [
+            3,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "King of the Bling",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 180
+        },
+        {
+          "id": "Wolf Badge",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Twine",
+          "gems": [],
+          "at": [
+            1,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Twine",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 270
+        },
+        {
+          "id": "Amulet of the Wild",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Magic Ring",
+          "gems": [],
+          "effects": [
+            {
+              "triggerType": 3,
+              "stackType": 101
+            },
+            {
+              "triggerType": 1,
+              "stackType": 109
+            }
+          ],
+          "pd": "nV",
+          "at": [
+            1,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Magic Ring",
+          "gems": [],
+          "effects": [
+            {
+              "triggerType": 1,
+              "stackType": 107
+            },
+            {
+              "triggerType": 0,
+              "stackType": 103
+            }
+          ],
+          "pd": "T@",
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Skull",
+          "gems": [],
+          "at": [
+            6,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Tiger Rune",
+          "gems": [],
+          "at": [
+            6,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Tiger Rune",
+          "gems": [],
+          "at": [
+            6,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Amulet of Alchemy",
+          "gems": [],
+          "at": [
+            3,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Piggybank",
+          "gems": [],
+          "at": [
+            4,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Piggybank",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Piggybank",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Health Potion",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 270
+        },
+        {
+          "id": "Health Potion",
+          "gems": [],
+          "at": [
+            0,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Amulet of Darkness",
+          "gems": [],
+          "at": [
+            6,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Emerald",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Blood Amulet",
+          "gems": [],
+          "at": [
+            6,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Blood Amulet",
+          "gems": [],
+          "at": [
+            0,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Blood Amulet",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        }
+      ],
+      "group": "run:43de12a6-4785-45ff-9e0a-d23db1a109a4",
+      "date": "2026-09-18",
+      "rating": 354.027469,
+      "prior_wins": 11,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.29545454545454547,
+    "mean_margin": -0.34282556383602825,
+    "eval_count": 44,
+    "surr_score": 1.4794363975524902,
+    "origin": "policy_restart",
+    "lns_rounds": 7,
+    "unique_seen": 393,
+    "total_sims": 828,
+    "elapsed_s": 29.084139249986038,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.3828125
+  },
+  "reference_independent": {
+    "outcomes": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "win_rate": 0.5859375
+  },
+  "representatives": [
+    {
+      "candidate_id": 283,
+      "status": "static_screen_rejected",
+      "outcomes": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.265625,
+      "delta_pp": -11.71875
+    },
+    {
+      "candidate_id": 190,
+      "status": "race_not_returned",
+      "outcomes": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.3359375,
+      "delta_pp": -4.6875
+    }
+  ],
+  "panel_metadata": {
+    "available_groups": 149,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 0
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:1d751fae-8ab3-4309-9d08-59e30e15f13e:r17",
+      3582109256
+    ],
+    [
+      "run_id:3f6c85ed-5b80-456e-9d4c-7d295018019c:r17",
+      3582109257
+    ],
+    [
+      "run_id:850230f7-a8c2-4acc-8b5e-c0fd967f09da:r17",
+      3582109258
+    ],
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r17",
+      3582109259
+    ],
+    [
+      "run_id:570ef73a-094e-4100-9b2e-65e029a22078:r17",
+      3582109260
+    ],
+    [
+      "run_id:981449a6-f14e-431e-9f20-e60ddf12cd0f:r17",
+      3582109261
+    ],
+    [
+      "run_id:ab89d765-fdae-4492-b9b8-9704ca516a4d:r17",
+      3582109262
+    ],
+    [
+      "run_id:147ffabc-baf9-457a-9bab-a0478a03827f:r17",
+      3582109263
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r17",
+      3582109264
+    ],
+    [
+      "run_id:6122d576-351c-486a-a0d1-55913eb48f13:r17",
+      3582109265
+    ],
+    [
+      "run_id:850230f7-a8c2-4acc-8b5e-c0fd967f09da:r17",
+      3582109266
+    ],
+    [
+      "run_id:7ce7b56d-96ae-4f92-9c9f-a3a02620eeb1:r17",
+      3582109267
+    ],
+    [
+      "run_id:a161c73d-c442-431a-b8a7-3511321fc4d2:r17",
+      3582109268
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      3582109269
+    ],
+    [
+      "run_id:f2035be3-8201-4576-a7d4-caec299b9176:r17",
+      3582109270
+    ],
+    [
+      "run_id:57905721-298b-47e0-aae2-6c2b6a019953:r17",
+      3582109271
+    ],
+    [
+      "run_id:7815d111-fda3-4ed9-90ca-840b1054b8f5:r17",
+      3582109272
+    ],
+    [
+      "run_id:8b090629-d8ba-4f3e-93c3-6871e4188f67:r17",
+      3582109273
+    ],
+    [
+      "run_id:b2030dd0-636f-4fa6-815f-e08b93529d87:r17",
+      3582109274
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r17",
+      3582109275
+    ],
+    [
+      "run_id:57905721-298b-47e0-aae2-6c2b6a019953:r17",
+      3582109276
+    ],
+    [
+      "run_id:ab89d765-fdae-4492-b9b8-9704ca516a4d:r17",
+      3582109277
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r17",
+      3582109278
+    ],
+    [
+      "run_id:99500fd1-cd83-47cc-b31f-18b67cddfadc:r17",
+      3582109279
+    ],
+    [
+      "run_id:514690d8-e182-4702-b053-6749fca0f091:r17",
+      3582109280
+    ],
+    [
+      "run_id:7fb2d227-ee52-4243-aed0-86695de13b41:r17",
+      3582109281
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r17",
+      3582109282
+    ],
+    [
+      "run_id:91907bc2-d354-46ed-9cb4-c29bafb14ad4:r17",
+      3582109283
+    ],
+    [
+      "run_id:5ee74272-7768-4ec3-9ab4-ef08b8d71850:r17",
+      3582109284
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r17",
+      3582109285
+    ],
+    [
+      "run_id:98f1412f-8a98-478e-887c-c7852fe64879:r17",
+      3582109286
+    ],
+    [
+      "run_id:c247ba96-6b35-4bfb-9ffc-36d27a900d67:r17",
+      3582109287
+    ],
+    [
+      "run_id:7fb2d227-ee52-4243-aed0-86695de13b41:r17",
+      3582109288
+    ],
+    [
+      "run_id:1d751fae-8ab3-4309-9d08-59e30e15f13e:r17",
+      3582109289
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      3582109290
+    ],
+    [
+      "run_id:728edc42-4262-4bc0-be92-1456ecc26bb7:r17",
+      3582109291
+    ],
+    [
+      "run_id:f81df7a3-4710-4877-be8d-3874bfdf26d0:r17",
+      3582109292
+    ],
+    [
+      "run_id:a7a1b32f-68f4-4bbe-a83d-a42bfdd0d24d:r17",
+      3582109293
+    ],
+    [
+      "run_id:68db679c-950f-4759-862b-acaf8438f770:r17",
+      3582109294
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      3582109295
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r17",
+      3582109296
+    ],
+    [
+      "run_id:b1414b8c-0809-428d-9af8-f5fb6ca66332:r17",
+      3582109297
+    ],
+    [
+      "run_id:f722db59-9ecd-4501-be04-f21150a76f8d:r17",
+      3582109298
+    ],
+    [
+      "run_id:6122d576-351c-486a-a0d1-55913eb48f13:r17",
+      3582109299
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r17",
+      3582109300
+    ],
+    [
+      "run_id:a7a1b32f-68f4-4bbe-a83d-a42bfdd0d24d:r17",
+      3582109301
+    ],
+    [
+      "run_id:d3690a25-6d1d-4d9c-aec3-2bd30e52a362:r17",
+      3582109302
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r17",
+      3582109303
+    ],
+    [
+      "run_id:5ab55fb5-dc85-4083-a099-a430b79fce99:r17",
+      3582109304
+    ],
+    [
+      "run_id:e95851fd-acf6-46d4-b37c-866ac588af4a:r17",
+      3582109305
+    ],
+    [
+      "run_id:0e8ba7b2-4cbe-4790-82fa-5550733ca099:r17",
+      3582109306
+    ],
+    [
+      "run_id:570ef73a-094e-4100-9b2e-65e029a22078:r17",
+      3582109307
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r17",
+      3582109308
+    ],
+    [
+      "run_id:fe6e8e09-e67d-4bab-8630-58ac7d4b89ec:r17",
+      3582109309
+    ],
+    [
+      "run_id:f2035be3-8201-4576-a7d4-caec299b9176:r17",
+      3582109310
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r17",
+      3582109311
+    ],
+    [
+      "run_id:77e4bda5-b7d1-488f-bf06-a40a6771ab34:r17",
+      3582109312
+    ],
+    [
+      "run_id:a637f9d5-5291-4f75-9f0e-48a301a1f426:r17",
+      3582109313
+    ],
+    [
+      "run_id:e6ab5820-0fa5-4bc3-bbc8-f4d05071e194:r17",
+      3582109314
+    ],
+    [
+      "run_id:a7a1b32f-68f4-4bbe-a83d-a42bfdd0d24d:r17",
+      3582109315
+    ],
+    [
+      "run_id:f2035be3-8201-4576-a7d4-caec299b9176:r17",
+      3582109316
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r17",
+      3582109317
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      3582109318
+    ],
+    [
+      "run_id:f7de8cf1-6ece-42ee-b339-54bff27f9115:r17",
+      3582109319
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r17",
+      3582109320
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r17",
+      3582109321
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r17",
+      3582109322
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r17",
+      3582109323
+    ],
+    [
+      "run_id:99500fd1-cd83-47cc-b31f-18b67cddfadc:r17",
+      3582109324
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r17",
+      3582109325
+    ],
+    [
+      "run_id:f7de8cf1-6ece-42ee-b339-54bff27f9115:r17",
+      3582109326
+    ],
+    [
+      "run_id:7fb2d227-ee52-4243-aed0-86695de13b41:r17",
+      3582109327
+    ],
+    [
+      "run_id:147ffabc-baf9-457a-9bab-a0478a03827f:r17",
+      3582109328
+    ],
+    [
+      "run_id:0939b94b-5abf-4a92-91af-05d42a6074f5:r17",
+      3582109329
+    ],
+    [
+      "run_id:7fb2d227-ee52-4243-aed0-86695de13b41:r17",
+      3582109330
+    ],
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r17",
+      3582109331
+    ],
+    [
+      "run_id:fe93efb8-cf96-4de4-a363-106c4da46697:r17",
+      3582109332
+    ],
+    [
+      "run_id:5db766eb-92c0-44d0-a905-4125229cf8d9:r17",
+      3582109333
+    ],
+    [
+      "run_id:a3d2d2fe-b2de-45bd-9d17-a83d0d814832:r17",
+      3582109334
+    ],
+    [
+      "run_id:7ce7b56d-96ae-4f92-9c9f-a3a02620eeb1:r17",
+      3582109335
+    ],
+    [
+      "run_id:c247ba96-6b35-4bfb-9ffc-36d27a900d67:r17",
+      3582109336
+    ],
+    [
+      "run_id:f81df7a3-4710-4877-be8d-3874bfdf26d0:r17",
+      3582109337
+    ],
+    [
+      "run_id:147ffabc-baf9-457a-9bab-a0478a03827f:r17",
+      3582109338
+    ],
+    [
+      "run_id:728edc42-4262-4bc0-be92-1456ecc26bb7:r17",
+      3582109339
+    ],
+    [
+      "run_id:a3d2d2fe-b2de-45bd-9d17-a83d0d814832:r17",
+      3582109340
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r17",
+      3582109341
+    ],
+    [
+      "run_id:570ef73a-094e-4100-9b2e-65e029a22078:r17",
+      3582109342
+    ],
+    [
+      "run_id:7815d111-fda3-4ed9-90ca-840b1054b8f5:r17",
+      3582109343
+    ],
+    [
+      "run_id:e1c649a1-903f-4163-ba6e-e1fec2338727:r17",
+      3582109344
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r17",
+      3582109345
+    ],
+    [
+      "run_id:f722db59-9ecd-4501-be04-f21150a76f8d:r17",
+      3582109346
+    ],
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r17",
+      3582109347
+    ],
+    [
+      "run_id:39860704-01fe-4185-b90e-e0cbf8f293fa:r17",
+      3582109348
+    ],
+    [
+      "run_id:6b5cd7bd-ec19-4407-a666-82ffa5395377:r17",
+      3582109349
+    ],
+    [
+      "run_id:147ffabc-baf9-457a-9bab-a0478a03827f:r17",
+      3582109350
+    ],
+    [
+      "run_id:3f6c85ed-5b80-456e-9d4c-7d295018019c:r17",
+      3582109351
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r17",
+      3582109352
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r17",
+      3582109353
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r17",
+      3582109354
+    ],
+    [
+      "run_id:84ef4efa-2abf-4799-82e0-ce886af3a898:r17",
+      3582109355
+    ],
+    [
+      "run_id:7fb2d227-ee52-4243-aed0-86695de13b41:r17",
+      3582109356
+    ],
+    [
+      "run_id:fe93efb8-cf96-4de4-a363-106c4da46697:r17",
+      3582109357
+    ],
+    [
+      "run_id:e95851fd-acf6-46d4-b37c-866ac588af4a:r17",
+      3582109358
+    ],
+    [
+      "run_id:6c2ece94-9614-4a63-b29a-4684b0e93d21:r17",
+      3582109359
+    ],
+    [
+      "run_id:7fb2d227-ee52-4243-aed0-86695de13b41:r17",
+      3582109360
+    ],
+    [
+      "run_id:b2030dd0-636f-4fa6-815f-e08b93529d87:r17",
+      3582109361
+    ],
+    [
+      "run_id:b2030dd0-636f-4fa6-815f-e08b93529d87:r17",
+      3582109362
+    ],
+    [
+      "run_id:a7a1b32f-68f4-4bbe-a83d-a42bfdd0d24d:r17",
+      3582109363
+    ],
+    [
+      "run_id:d3690a25-6d1d-4d9c-aec3-2bd30e52a362:r17",
+      3582109364
+    ],
+    [
+      "run_id:e5dd805a-6bc3-4be9-81f0-15834b493faa:r17",
+      3582109365
+    ],
+    [
+      "run_id:8b090629-d8ba-4f3e-93c3-6871e4188f67:r17",
+      3582109366
+    ],
+    [
+      "run_id:6b5cd7bd-ec19-4407-a666-82ffa5395377:r17",
+      3582109367
+    ],
+    [
+      "run_id:0df13e67-132c-4809-b7c0-d5046053b1b0:r17",
+      3582109368
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r17",
+      3582109369
+    ],
+    [
+      "run_id:5ee74272-7768-4ec3-9ab4-ef08b8d71850:r17",
+      3582109370
+    ],
+    [
+      "run_id:995d8eb8-f4b0-4357-9611-16de63e7a86f:r17",
+      3582109371
+    ],
+    [
+      "run_id:3f6c85ed-5b80-456e-9d4c-7d295018019c:r17",
+      3582109372
+    ],
+    [
+      "run_id:39860704-01fe-4185-b90e-e0cbf8f293fa:r17",
+      3582109373
+    ],
+    [
+      "run_id:e5dd805a-6bc3-4be9-81f0-15834b493faa:r17",
+      3582109374
+    ],
+    [
+      "run_id:7815d111-fda3-4ed9-90ca-840b1054b8f5:r17",
+      3582109375
+    ],
+    [
+      "run_id:0df13e67-132c-4809-b7c0-d5046053b1b0:r17",
+      3582109376
+    ],
+    [
+      "run_id:a3d2d2fe-b2de-45bd-9d17-a83d0d814832:r17",
+      3582109377
+    ],
+    [
+      "run_id:77e4bda5-b7d1-488f-bf06-a40a6771ab34:r17",
+      3582109378
+    ],
+    [
+      "run_id:147ffabc-baf9-457a-9bab-a0478a03827f:r17",
+      3582109379
+    ],
+    [
+      "run_id:f7de8cf1-6ece-42ee-b339-54bff27f9115:r17",
+      3582109380
+    ],
+    [
+      "run_id:57905721-298b-47e0-aae2-6c2b6a019953:r17",
+      3582109381
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      3582109382
+    ],
+    [
+      "run_id:fe6e8e09-e67d-4bab-8630-58ac7d4b89ec:r17",
+      3582109383
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:5bb110c7-1c12-43c8-b19c-ba166c76fb09:r17",
+      555834688
+    ],
+    [
+      "run_id:c1d86dcd-7809-4c0f-b850-3f35e9a8bfd2:r17",
+      2259875326
+    ],
+    [
+      "run_id:1dc7e392-c962-49dd-b626-20873a895852:r17",
+      936878053
+    ]
+  ],
+  "offline_elapsed_s": 16.550643042020965,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

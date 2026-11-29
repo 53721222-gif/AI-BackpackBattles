@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "script": "f03073d899dc212a8216610bc1a54ddaca5d6d5afb81b689ac6b5dd5b88a2845",
+  "cases": [
+    {
+      "name": "charge",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "production_winner": "opponent",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 74,
+      "production_activations": 74,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "opponent",
+        "time": 27.016666666666413,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "empty-star",
+      "passed": true,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 19.583333,
+      "production_time": 19.583333333333503,
+      "oracle_activations": 58,
+      "production_activations": 58,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "player",
+        "time": 19.583333333333503,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "potions",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "production_winner": "opponent",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 71,
+      "production_activations": 71,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "opponent",
+        "time": 27.016666666666413,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "chess",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "production_winner": "opponent",
+      "oracle_time": 28.016667,
+      "production_time": 28.016666666666357,
+      "oracle_activations": 73,
+      "production_activations": 73,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "opponent",
+        "time": 28.016666666666357,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "cooldown",
+      "passed": true,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 27.533333,
+      "production_time": 27.53333333333305,
+      "oracle_activations": 95,
+      "production_activations": 95,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "player",
+        "time": 27.53333333333305,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "storage-order",
+      "passed": true,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 102,
+      "production_activations": 102,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "player",
+        "time": 27.016666666666413,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "repeat-order-reversed",
+      "passed": true,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 102,
+      "production_activations": 102,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "player",
+        "time": 27.016666666666413,
+        "complete": true,
+        "first_divergence": null
+      }
+    },
+    {
+      "name": "dense-fatigue",
+      "passed": true,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 36.016667,
+      "production_time": 36.016666666665905,
+      "oracle_activations": 115,
+      "production_activations": 115,
+      "first_divergence": null,
+      "oracle_state_and_order_replay": {
+        "winner": "player",
+        "time": 36.016666666665905,
+        "complete": true,
+        "first_divergence": null
+      }
+    }
+  ],
+  "fingerprints": {
+    "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+    "rules": "a9cbfce8a7967e47834b70943c5779da1dfb4e64d752f539da8c9e658aee92ea",
+    "search": "4cf0dfdd1e004ef5bbfe2ba82e5585d5be2c7473906d9f7f7fc4fc66ea439b8e",
+    "pipeline": "c8bc6aa4265b770280c13893d3e0c98e3c40950b52121d6cab313f4caccc07ae",
+    "oracle": "550d6a7920d25595116c5af1e8b1c08246af6d34d730d54bc02316cf1bf10a1b"
+  },
+  "native_order": "ffb7bbf783d716ddbca41d1a224109676fb27dacafd2fc4fe876521889031907"
+}

@@ -1,0 +1,122 @@
+{
+  "phase": "completed",
+  "experiment": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round5/experiment",
+  "split_digest": "6a5485203ee244755c94a006ad5b6d44ec1c245711908a6d03825eed080ef93a",
+  "source_runs": 52924,
+  "eligible_runs": 17978,
+  "human_train_rounds": 162045,
+  "human_validation_rounds": 25905,
+  "train_grandma_runs": 52,
+  "train_grandma_rounds": 816,
+  "seed": 701,
+  "policy_kind": "autoregressive-joint-repair-v2",
+  "rank_weights": {
+    "diamond": 1,
+    "master": 2,
+    "grandmaster": 4,
+    "grandma": 8
+  },
+  "sampling": "class uniform, run rank-weighted, round uniform within run",
+  "human_ablation": {
+    "initialization": "output/backpack_ai/checkpoints/repair-policy-stage4.pt",
+    "epochs": 3,
+    "draws_per_epoch": 24000,
+    "batch_size": 32,
+    "device": "mps"
+  },
+  "teacher": {
+    "train_states": 128,
+    "validation_states": 32,
+    "max_seconds_per_state": 120,
+    "human_warm_start": "training only",
+    "independent_label_fights_requested": 64,
+    "teacher_fraction": 0.25
+  },
+  "development": {
+    "initial_diagnostic_states": 28,
+    "locked_states": 128,
+    "fights_per_method_state": 128,
+    "seed": 647,
+    "inference_seconds": 30
+  },
+  "formal_test_evaluated": false,
+  "search_version": "cold-lns-v4-joint",
+  "fingerprints": {
+    "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+    "rules": "ae9cf9355be34837cf51867ea5b4a77e208eba3722e1023923ff2a8c4dc85b14",
+    "search": "e65c3702ffa9bc9aee57aa3ce4abbdcf556e079768d6cdc67a52147305e73f08",
+    "pipeline": "f1012d0d88c8d62c0aa0c8a83e6040039a7a98665f0113917d420d887b252a74"
+  },
+  "unit_tests_passed": 71,
+  "static_predicate_comparisons_passed": 9969,
+  "invalidated_diagnostics": [
+    "development-unweighted-pre-static-fix.states"
+  ],
+  "training_opponents": {
+    "retained": 8064,
+    "source_runs": 11275,
+    "source_valid_rounds": 154157
+  },
+  "baseline_reuse": "only exact same roles/schedule/rules/weights; AI results never reused",
+  "ablation_source_archive": "output/backpack_ai/round5/sources-ablation",
+  "chosen_teacher_policy": "output/backpack_ai/checkpoints/joint-round5-ranked.pt",
+  "environment": {
+    "python": "3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "machine": "arm64",
+    "macos": "27.2",
+    "mps_available": true,
+    "learner_torch_threads": 4,
+    "offline_inventory_workers": 4,
+    "online_combat_workers": 4
+  },
+  "pending_steps": [],
+  "teacher_audit": {
+    "passed": true,
+    "errors": [],
+    "states": 160,
+    "candidates": 1280,
+    "split_digest": "6a5485203ee244755c94a006ad5b6d44ec1c245711908a6d03825eed080ef93a",
+    "human_floor_states": 128,
+    "promoted": 2,
+    "candidate_fight_counts": {
+      "64": 1160,
+      "27": 8,
+      "55": 8,
+      "53": 16,
+      "49": 8,
+      "46": 8,
+      "40": 16,
+      "31": 8,
+      "56": 8,
+      "13": 8,
+      "57": 8,
+      "38": 8,
+      "50": 8,
+      "62": 8
+    },
+    "paired_comparisons": 4480,
+    "supported_pairs": 1325
+  },
+  "teacher_source_archive": "output/backpack_ai/round5/sources-teacher",
+  "value_checkpoint": "output/backpack_ai/checkpoints/value-round5.pt",
+  "value_best_epoch": 13,
+  "value_feature_cache_parity": true,
+  "selected_policy": "output/backpack_ai/checkpoints/joint-round5-control.pt",
+  "selected_value": null,
+  "selection_reason": "highest 28-state independent mean among the five variants; teacher and value gains not established",
+  "best_checkpoint": "output/backpack_ai/checkpoints/layout-policy-round5-best.pt",
+  "full_development_gate_passed": true,
+  "human_noninferiority_passed": false,
+  "teacher_expansion_executed": false,
+  "teacher_expansion_decision": "defer: teacher transfer has no demonstrated incremental gain",
+  "inference_config": "output/backpack_ai/round5/inference-config.json",
+  "report": "docs/round5_report.md",
+  "evaluation_fingerprints": {
+    "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+    "rules": "ae9cf9355be34837cf51867ea5b4a77e208eba3722e1023923ff2a8c4dc85b14",
+    "search": "e65c3702ffa9bc9aee57aa3ce4abbdcf556e079768d6cdc67a52147305e73f08",
+    "pipeline": "e1e10f9e173a4735e0591ca848474218d090b395f53f2faf4a39a88099baa640"
+  }
+}

@@ -51,24 +51,31 @@ def main() -> int:
     name2path = build_name_map(args.root)
     memo = {}
 
-    def base_scene(path):
+    def scene_meta(path):
         txt = io.open(path, encoding="utf-8", errors="replace").read()
         ext = {}
         for m in re.finditer(r'\[ext_resource path="([^"]+)" type="PackedScene" id=(\d+)\]', txt):
             ext[m.group(2)] = m.group(1)
-        m = re.search(r'\[node name=[^\]]+ instance=ExtResource\( ?(\d+) ?\)\]', txt)
-        return ext.get(m.group(1)) if m else None
+        m = re.search(r'(\[node name=[^\]]+\].*?)(?=\n\[|\Z)', txt, re.S)
+        root_block = m.group(1) if m else ""
+        im = re.search(r'instance=ExtResource\( ?(\d+) ?\)', root_block)
+        # Godot only re-runs Item.gd member initializers (BalancedRng.new) when a scene
+        # attaches a script on its root node; e.g. Coins.tscn instances Item.tscn without
+        # `script =`, so actual chanceRng constructor depth is 1 instead of 2.
+        has_script = re.search(r'(?m)^script\s*=\s*ExtResource\(', root_block) is not None
+        return (ext.get(im.group(1)) if im else None), has_script
 
     def depth(path):
         if path in memo:
             return memo[path]
         memo[path] = 1
-        d = 1
-        b = base_scene(path)
+        b, has_script = scene_meta(path)
+        d = 1 if has_script else 0
         if b:
             rp = os.path.join(args.root, b.replace("res://", ""))
             if os.path.exists(rp):
-                d = 1 + depth(rp)
+                d += depth(rp)
+        d = max(1, d)
         memo[path] = d
         return d
 

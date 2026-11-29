@@ -1,0 +1,3396 @@
+{
+  "panels": 32,
+  "full_candidate_id": 411,
+  "boards": {
+    "human": {
+      "winrate128": 0.5703125,
+      "winrate32": 0.71875,
+      "combat_time": {
+        "n": 32,
+        "mean": 9.267187500000054,
+        "median": 8.616666666666674,
+        "total": 296.5500000000017
+      },
+      "loss_time": {
+        "n": 9,
+        "mean": 8.735185185185223,
+        "median": 7.399999999999979,
+        "total": 78.61666666666702
+      },
+      "first15": {
+        "Djinn Lamp": {
+          "activations": {
+            "n": 32,
+            "mean": 20.96875,
+            "median": 20.0,
+            "total": 671
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 1.375,
+            "median": 1.0,
+            "total": 44
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 2.5,
+            "median": 2.0,
+            "total": 80.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "King Goobert": {
+          "activations": {
+            "n": 32,
+            "mean": 3.40625,
+            "median": 3.0,
+            "total": 109
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 70.90625,
+            "median": 72.5,
+            "total": 2269.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 1.96875,
+            "median": 2.0,
+            "total": 63
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 326.8125,
+            "median": 297.0,
+            "total": 10458.0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "War Scythe": {
+          "activations": {
+            "n": 32,
+            "mean": 15.65625,
+            "median": 14.0,
+            "total": 501
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 630.96875,
+            "median": 646.5,
+            "total": 20191.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 7.28125,
+            "median": 7.0,
+            "total": 233.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0005208333333333592,
+            "median": 0.0,
+            "total": 0.016666666666667496
+          }
+        },
+        "Snake": {
+          "activations": {
+            "n": 32,
+            "mean": 7.71875,
+            "median": 7.0,
+            "total": 247
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Poison Frog": {
+          "activations": {
+            "n": 32,
+            "mean": 9.78125,
+            "median": 9.0,
+            "total": 313
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 2.53125,
+            "median": 3.0,
+            "total": 81
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 7.3125,
+            "median": 7.0,
+            "total": 234.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 11.84375,
+            "median": 11.0,
+            "total": 379.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Mana Orb": {
+          "activations": {
+            "n": 32,
+            "mean": 0.0625,
+            "median": 0.0,
+            "total": 2
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 13.34375,
+            "median": 13.0,
+            "total": 427
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 10.75,
+            "median": 11.0,
+            "total": 344.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "first_wish_s_conditional_on_firing": {
+          "n": 32,
+          "mean": 5.60729166666666,
+          "median": 5.124999999999988,
+          "total": 179.4333333333331
+        },
+        "never_fired": 0,
+        "wish_count": {
+          "n": 32,
+          "mean": 1.375,
+          "median": 1.0,
+          "total": 44
+        },
+        "observed_s": {
+          "n": 32,
+          "mean": 9.250520833333375,
+          "median": 8.616666666666674,
+          "total": 296.016666666668
+        },
+        "poison": {
+          "self": {
+            "final": {
+              "n": 32,
+              "mean": 12.4375,
+              "median": 0.0,
+              "total": 398.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 12.5625,
+              "median": 0.0,
+              "total": 402.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 6.8796359418937545,
+              "median": 0.0,
+              "total": 220.14835014060014
+            }
+          },
+          "opponent": {
+            "final": {
+              "n": 32,
+              "mean": 81.28125,
+              "median": 73.5,
+              "total": 2601.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 85.28125,
+              "median": 77.5,
+              "total": 2729.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 33.469096344490744,
+              "median": 30.19235468928291,
+              "total": 1071.0110830237038
+            }
+          }
+        }
+      },
+      "whole": {
+        "Djinn Lamp": {
+          "activations": {
+            "n": 32,
+            "mean": 21,
+            "median": 20.0,
+            "total": 672
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 1.375,
+            "median": 1.0,
+            "total": 44
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 2.5,
+            "median": 2.0,
+            "total": 80.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "King Goobert": {
+          "activations": {
+            "n": 32,
+            "mean": 3.40625,
+            "median": 3.0,
+            "total": 109
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 70.90625,
+            "median": 72.5,
+            "total": 2269.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 1.96875,
+            "median": 2.0,
+            "total": 63
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 327.375,
+            "median": 297.0,
+            "total": 10476.0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "War Scythe": {
+          "activations": {
+            "n": 32,
+            "mean": 15.6875,
+            "median": 14.0,
+            "total": 502
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 664.625,
+            "median": 646.5,
+            "total": 21268.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 7.28125,
+            "median": 7.0,
+            "total": 233.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0005208333333333592,
+            "median": 0.0,
+            "total": 0.016666666666667496
+          }
+        },
+        "Snake": {
+          "activations": {
+            "n": 32,
+            "mean": 7.71875,
+            "median": 7.0,
+            "total": 247
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Poison Frog": {
+          "activations": {
+            "n": 32,
+            "mean": 9.78125,
+            "median": 9.0,
+            "total": 313
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 2.53125,
+            "median": 3.0,
+            "total": 81
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 7.3125,
+            "median": 7.0,
+            "total": 234.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 11.84375,
+            "median": 11.0,
+            "total": 379.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Mana Orb": {
+          "activations": {
+            "n": 32,
+            "mean": 0.0625,
+            "median": 0.0,
+            "total": 2
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 13.375,
+            "median": 13.0,
+            "total": 428
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 10.78125,
+            "median": 11.0,
+            "total": 345.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "first_wish_s_conditional_on_firing": {
+          "n": 32,
+          "mean": 5.60729166666666,
+          "median": 5.124999999999988,
+          "total": 179.4333333333331
+        },
+        "never_fired": 0,
+        "wish_count": {
+          "n": 32,
+          "mean": 1.375,
+          "median": 1.0,
+          "total": 44
+        },
+        "observed_s": {
+          "n": 32,
+          "mean": 9.267187500000054,
+          "median": 8.616666666666674,
+          "total": 296.5500000000017
+        },
+        "poison": {
+          "self": {
+            "final": {
+              "n": 32,
+              "mean": 12.4375,
+              "median": 0.0,
+              "total": 398.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 12.5625,
+              "median": 0.0,
+              "total": 402.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 6.8796359418937545,
+              "median": 0.0,
+              "total": 220.14835014060014
+            }
+          },
+          "opponent": {
+            "final": {
+              "n": 32,
+              "mean": 81.25,
+              "median": 73.5,
+              "total": 2600.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 85.28125,
+              "median": 77.5,
+              "total": 2729.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 33.62933358817229,
+              "median": 30.19235468928291,
+              "total": 1076.1386748215132
+            }
+          }
+        }
+      },
+      "structure": {
+        "speed_bags": [
+          {
+            "index": 1,
+            "id": "Fanny Pack",
+            "at": [
+              6,
+              3
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 42,
+                "id": "Fanfare",
+                "overlap_fraction": 0.6666666865348816,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "id": "Fanny Pack",
+            "at": [
+              1,
+              1
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 21,
+                "id": "Djinn Lamp",
+                "overlap_fraction": 0.5,
+                "compatible": true
+              },
+              {
+                "index": 38,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 10,
+            "id": "Fanny Pack",
+            "at": [
+              3,
+              2
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 38,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              },
+              {
+                "index": 39,
+                "id": "Snake",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 11,
+            "id": "Fanny Pack",
+            "at": [
+              2,
+              2
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 19,
+                "id": "Poison Frog",
+                "overlap_fraction": 1.0,
+                "compatible": true
+              },
+              {
+                "index": 38,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 13,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              3
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 30,
+                "id": "Smithing For Dummies",
+                "overlap_fraction": 1.0,
+                "compatible": false
+              },
+              {
+                "index": 38,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 14,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              1
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 23,
+                "id": "Mana Orb",
+                "overlap_fraction": 1.0,
+                "compatible": false
+              },
+              {
+                "index": 38,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 18,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              4
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 38,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              },
+              {
+                "index": 44,
+                "id": "Poison Goobert",
+                "overlap_fraction": 0.25,
+                "compatible": false
+              }
+            ]
+          }
+        ],
+        "king_watchers": [
+          {
+            "index": 45,
+            "neighbors": [
+              {
+                "index": 20,
+                "id": "Toad",
+                "at": [
+                  3,
+                  5
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.25644022059375127,
+                  "median": 0.2616284597004675,
+                  "total": 8.20608705900004
+                }
+              },
+              {
+                "index": 32,
+                "id": "Chipped Amethyst",
+                "at": [
+                  3,
+                  6
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.2584510639485396,
+                  "median": 0.2664261635815254,
+                  "total": 8.270434046353268
+                }
+              },
+              {
+                "index": 37,
+                "id": "Crown",
+                "at": [
+                  6,
+                  6
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.6169427859170917,
+                  "median": 0.6138960339773823,
+                  "total": 19.742169149346935
+                }
+              },
+              {
+                "index": 40,
+                "id": "Poison Frog",
+                "at": [
+                  3,
+                  4
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.4997988671665157,
+                  "median": 0.49097452780179895,
+                  "total": 15.993563749328503
+                }
+              },
+              {
+                "index": 41,
+                "id": "Blueberries",
+                "at": [
+                  6,
+                  5
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.24625745665924706,
+                  "median": 0.24999999999999853,
+                  "total": 7.880238613095906
+                }
+              },
+              {
+                "index": 42,
+                "id": "Fanfare",
+                "at": [
+                  6,
+                  2
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.5641431298498569,
+                  "median": 0.5680481328358726,
+                  "total": 18.05258015519542
+                }
+              }
+            ],
+            "mean_activation_hz_per_watched_item": 0.4070055873558337,
+            "mean_total_watched_activation_hz": 2.4420335241350024
+          }
+        ],
+        "gems": [
+          {
+            "index": 32,
+            "id": "Chipped Amethyst",
+            "at": [
+              3,
+              6
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 38,
+            "id": "War Scythe",
+            "at": [
+              0,
+              2
+            ],
+            "gems": [
+              "Flawless Sapphire",
+              "Chipped Topaz",
+              "Chipped Topaz",
+              "Chipped Topaz"
+            ],
+            "stored": false
+          },
+          {
+            "index": 45,
+            "id": "King Goobert",
+            "at": [
+              4,
+              4
+            ],
+            "gems": [
+              "Corrupted Crystal",
+              "Corrupted Crystal"
+            ],
+            "stored": false
+          }
+        ],
+        "gem_pool": [],
+        "storage": [],
+        "fixed_bags_weapon_speed_count_upper_bound": 6,
+        "upper_bound_note": "Ignoring all other items; no candidate generated; proves only a geometric capacity bound"
+      }
+    },
+    "returned": {
+      "winrate128": 0.3515625,
+      "winrate32": 0.40625,
+      "combat_time": {
+        "n": 32,
+        "mean": 9.122395833333393,
+        "median": 8.641666666666676,
+        "total": 291.91666666666856
+      },
+      "loss_time": {
+        "n": 19,
+        "mean": 8.537719298245662,
+        "median": 7.349999999999979,
+        "total": 162.21666666666758
+      },
+      "first15": {
+        "Djinn Lamp": {
+          "activations": {
+            "n": 32,
+            "mean": 22.6875,
+            "median": 23.0,
+            "total": 726
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 1.40625,
+            "median": 1.5,
+            "total": 45
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 5.21875,
+            "median": 5.0,
+            "total": 167.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "King Goobert": {
+          "activations": {
+            "n": 32,
+            "mean": 4.125,
+            "median": 4.0,
+            "total": 132
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 94.4375,
+            "median": 98.0,
+            "total": 3022.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 2.15625,
+            "median": 2.0,
+            "total": 69
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 134.71875,
+            "median": 130.5,
+            "total": 4311.0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "War Scythe": {
+          "activations": {
+            "n": 32,
+            "mean": 11.375,
+            "median": 11.0,
+            "total": 364
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 507.21875,
+            "median": 522.5,
+            "total": 16231.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Snake": {
+          "activations": {
+            "n": 32,
+            "mean": 7.3125,
+            "median": 7.0,
+            "total": 234
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Poison Frog": {
+          "activations": {
+            "n": 32,
+            "mean": 9.375,
+            "median": 9.0,
+            "total": 300
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 3.21875,
+            "median": 3.0,
+            "total": 103
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 8.53125,
+            "median": 9.0,
+            "total": 273.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 12.53125,
+            "median": 12.5,
+            "total": 401.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Mana Orb": {
+          "activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 5,
+            "median": 5.0,
+            "total": 160
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 4.25,
+            "median": 4.0,
+            "total": 136.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "first_wish_s_conditional_on_firing": {
+          "n": 29,
+          "mean": 5.640229885057463,
+          "median": 5.516666666666652,
+          "total": 163.5666666666664
+        },
+        "never_fired": 3,
+        "wish_count": {
+          "n": 32,
+          "mean": 1.40625,
+          "median": 1.5,
+          "total": 45
+        },
+        "observed_s": {
+          "n": 32,
+          "mean": 9.122395833333384,
+          "median": 8.641666666666676,
+          "total": 291.9166666666683
+        },
+        "poison": {
+          "self": {
+            "final": {
+              "n": 32,
+              "mean": 14.0625,
+              "median": 0.0,
+              "total": 450.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 14.1875,
+              "median": 0.0,
+              "total": 454.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 7.252652594173121,
+              "median": 0.0,
+              "total": 232.08488301353987
+            }
+          },
+          "opponent": {
+            "final": {
+              "n": 32,
+              "mean": 44.40625,
+              "median": 45.0,
+              "total": 1421.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 52.0625,
+              "median": 51.0,
+              "total": 1666.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 19.371223085707065,
+              "median": 16.696949234327676,
+              "total": 619.8791387426261
+            }
+          }
+        }
+      },
+      "whole": {
+        "Djinn Lamp": {
+          "activations": {
+            "n": 32,
+            "mean": 22.6875,
+            "median": 23.0,
+            "total": 726
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 1.40625,
+            "median": 1.5,
+            "total": 45
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 5.21875,
+            "median": 5.0,
+            "total": 167.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "King Goobert": {
+          "activations": {
+            "n": 32,
+            "mean": 4.125,
+            "median": 4.0,
+            "total": 132
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 94.4375,
+            "median": 98.0,
+            "total": 3022.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 2.15625,
+            "median": 2.0,
+            "total": 69
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 134.71875,
+            "median": 130.5,
+            "total": 4311.0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "War Scythe": {
+          "activations": {
+            "n": 32,
+            "mean": 11.375,
+            "median": 11.0,
+            "total": 364
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 507.21875,
+            "median": 522.5,
+            "total": 16231.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Snake": {
+          "activations": {
+            "n": 32,
+            "mean": 7.3125,
+            "median": 7.0,
+            "total": 234
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Poison Frog": {
+          "activations": {
+            "n": 32,
+            "mean": 9.375,
+            "median": 9.0,
+            "total": 300
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 3.21875,
+            "median": 3.0,
+            "total": 103
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 8.53125,
+            "median": 9.0,
+            "total": 273.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 12.53125,
+            "median": 12.5,
+            "total": 401.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Mana Orb": {
+          "activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 5,
+            "median": 5.0,
+            "total": 160
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 4.25,
+            "median": 4.0,
+            "total": 136.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "first_wish_s_conditional_on_firing": {
+          "n": 29,
+          "mean": 5.640229885057463,
+          "median": 5.516666666666652,
+          "total": 163.5666666666664
+        },
+        "never_fired": 3,
+        "wish_count": {
+          "n": 32,
+          "mean": 1.40625,
+          "median": 1.5,
+          "total": 45
+        },
+        "observed_s": {
+          "n": 32,
+          "mean": 9.122395833333393,
+          "median": 8.641666666666676,
+          "total": 291.91666666666856
+        },
+        "poison": {
+          "self": {
+            "final": {
+              "n": 32,
+              "mean": 14.0625,
+              "median": 0.0,
+              "total": 450.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 14.1875,
+              "median": 0.0,
+              "total": 454.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 7.252652594173121,
+              "median": 0.0,
+              "total": 232.08488301353987
+            }
+          },
+          "opponent": {
+            "final": {
+              "n": 32,
+              "mean": 44.40625,
+              "median": 45.0,
+              "total": 1421.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 52.0625,
+              "median": 51.0,
+              "total": 1666.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 19.371223085707104,
+              "median": 16.696949234327676,
+              "total": 619.8791387426273
+            }
+          }
+        }
+      },
+      "structure": {
+        "speed_bags": [
+          {
+            "index": 11,
+            "id": "Fanny Pack",
+            "at": [
+              6,
+              7
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 38,
+                "id": "Snake",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              },
+              {
+                "index": 48,
+                "id": "Blueberries",
+                "overlap_fraction": 1.0,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 12,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              8
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 39,
+                "id": "Paradise Birb",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              },
+              {
+                "index": 49,
+                "id": "Crown",
+                "overlap_fraction": 0.5,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 13,
+            "id": "Fanny Pack",
+            "at": [
+              1,
+              2
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 27,
+                "id": "Djinn Lamp",
+                "overlap_fraction": 0.5,
+                "compatible": true
+              },
+              {
+                "index": 34,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 14,
+            "id": "Fanny Pack",
+            "at": [
+              5,
+              4
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 31,
+                "id": "King Goobert",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": false
+              },
+              {
+                "index": 32,
+                "id": "Fanfare",
+                "overlap_fraction": 0.3333333432674408,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 15,
+            "id": "Fanny Pack",
+            "at": [
+              6,
+              5
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 32,
+                "id": "Fanfare",
+                "overlap_fraction": 0.3333333432674408,
+                "compatible": true
+              },
+              {
+                "index": 38,
+                "id": "Snake",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 16,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              2
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 34,
+                "id": "War Scythe",
+                "overlap_fraction": 0.3333333432674408,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 17,
+            "id": "Fanny Pack",
+            "at": [
+              3,
+              5
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 20,
+                "id": "Poison Goobert",
+                "overlap_fraction": 0.25,
+                "compatible": false
+              },
+              {
+                "index": 40,
+                "id": "Lucky Cat",
+                "overlap_fraction": 0.5,
+                "compatible": false
+              }
+            ]
+          }
+        ],
+        "king_watchers": [
+          {
+            "index": 31,
+            "neighbors": [
+              {
+                "index": 20,
+                "id": "Poison Goobert",
+                "at": [
+                  2,
+                  4
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.34433612586473383,
+                  "median": 0.3495198344022508,
+                  "total": 11.018756027671483
+                }
+              },
+              {
+                "index": 22,
+                "id": "Poison Frog",
+                "at": [
+                  3,
+                  3
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.4985636513946294,
+                  "median": 0.5016736436774822,
+                  "total": 15.95403684462814
+                }
+              },
+              {
+                "index": 32,
+                "id": "Fanfare",
+                "at": [
+                  6,
+                  3
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.7435341561723,
+                  "median": 0.7549310341188534,
+                  "total": 23.7930929975136
+                }
+              },
+              {
+                "index": 33,
+                "id": "Flawless Sapphire",
+                "at": [
+                  6,
+                  2
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.11840708652899477,
+                  "median": 0.11571938699598262,
+                  "total": 3.7890267689278327
+                }
+              },
+              {
+                "index": 34,
+                "id": "War Scythe",
+                "at": [
+                  0,
+                  2
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 1.2282437377979831,
+                  "median": 1.2679487179487172,
+                  "total": 39.30379960953546
+                }
+              }
+            ],
+            "mean_activation_hz_per_watched_item": 0.5866169515517282,
+            "mean_total_watched_activation_hz": 2.933084757758641
+          }
+        ],
+        "gems": [
+          {
+            "index": 25,
+            "id": "Chipped Topaz",
+            "at": [
+              4,
+              8
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 31,
+            "id": "King Goobert",
+            "at": [
+              4,
+              2
+            ],
+            "gems": [
+              "Corrupted Crystal",
+              null
+            ],
+            "stored": false
+          },
+          {
+            "index": 33,
+            "id": "Flawless Sapphire",
+            "at": [
+              6,
+              2
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 35,
+            "id": "Corrupted Crystal",
+            "at": [
+              3,
+              0
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 44,
+            "id": "Chipped Amethyst",
+            "at": [
+              6,
+              1
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 45,
+            "id": "Chipped Topaz",
+            "at": [
+              0,
+              0
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 46,
+            "id": "Chipped Topaz",
+            "at": [
+              0,
+              1
+            ],
+            "gems": [],
+            "stored": false
+          }
+        ],
+        "gem_pool": [],
+        "storage": [
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "fixed_bags_weapon_speed_count_upper_bound": 3,
+        "upper_bound_note": "Ignoring all other items; no candidate generated; proves only a geometric capacity bound"
+      }
+    },
+    "full": {
+      "winrate128": 0.34375,
+      "winrate32": 0.46875,
+      "combat_time": {
+        "n": 32,
+        "mean": 9.838020833333426,
+        "median": 9.766666666666731,
+        "total": 314.8166666666696
+      },
+      "loss_time": {
+        "n": 17,
+        "mean": 8.6803921568628,
+        "median": 7.233333333333313,
+        "total": 147.5666666666676
+      },
+      "first15": {
+        "Djinn Lamp": {
+          "activations": {
+            "n": 32,
+            "mean": 21.28125,
+            "median": 22.0,
+            "total": 681
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 1.25,
+            "median": 1.0,
+            "total": 40
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 3.90625,
+            "median": 4.0,
+            "total": 125.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "King Goobert": {
+          "activations": {
+            "n": 32,
+            "mean": 4.0625,
+            "median": 4.0,
+            "total": 130
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 92.78125,
+            "median": 90.0,
+            "total": 2969.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 2.09375,
+            "median": 2.0,
+            "total": 67
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 134.15625,
+            "median": 135.0,
+            "total": 4293.0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "War Scythe": {
+          "activations": {
+            "n": 32,
+            "mean": 11.3125,
+            "median": 11.5,
+            "total": 362
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 479.03125,
+            "median": 513.0,
+            "total": 15329.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Snake": {
+          "activations": {
+            "n": 32,
+            "mean": 7.0625,
+            "median": 7.0,
+            "total": 226
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Poison Frog": {
+          "activations": {
+            "n": 32,
+            "mean": 10.0625,
+            "median": 10.0,
+            "total": 322
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 2.53125,
+            "median": 3.0,
+            "total": 81
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 5.65625,
+            "median": 4.5,
+            "total": 181.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 12.90625,
+            "median": 13.5,
+            "total": 413.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Mana Orb": {
+          "activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 5.03125,
+            "median": 5.0,
+            "total": 161
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 4.15625,
+            "median": 4.0,
+            "total": 133.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "first_wish_s_conditional_on_firing": {
+          "n": 29,
+          "mean": 6.547701149425292,
+          "median": 6.1499999999999835,
+          "total": 189.88333333333344
+        },
+        "never_fired": 3,
+        "wish_count": {
+          "n": 32,
+          "mean": 1.25,
+          "median": 1.0,
+          "total": 40
+        },
+        "observed_s": {
+          "n": 32,
+          "mean": 9.784895833333392,
+          "median": 9.766666666666731,
+          "total": 313.11666666666855
+        },
+        "poison": {
+          "self": {
+            "final": {
+              "n": 32,
+              "mean": 16.25,
+              "median": 0.0,
+              "total": 520.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 16.5625,
+              "median": 0.0,
+              "total": 530.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 8.301150153079504,
+              "median": 0.0,
+              "total": 265.63680489854414
+            }
+          },
+          "opponent": {
+            "final": {
+              "n": 32,
+              "mean": 52.46875,
+              "median": 54.5,
+              "total": 1679.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 58.5625,
+              "median": 57.0,
+              "total": 1874.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 21.838084755663754,
+              "median": 21.777823683272025,
+              "total": 698.8187121812401
+            }
+          }
+        }
+      },
+      "whole": {
+        "Djinn Lamp": {
+          "activations": {
+            "n": 32,
+            "mean": 21.40625,
+            "median": 22.0,
+            "total": 685
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 1.25,
+            "median": 1.0,
+            "total": 40
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 3.90625,
+            "median": 4.0,
+            "total": 125.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "King Goobert": {
+          "activations": {
+            "n": 32,
+            "mean": 4.0625,
+            "median": 4.0,
+            "total": 130
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 92.78125,
+            "median": 90.0,
+            "total": 2969.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 2.09375,
+            "median": 2.0,
+            "total": 67
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 135.0,
+            "median": 135.0,
+            "total": 4320.0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "War Scythe": {
+          "activations": {
+            "n": 32,
+            "mean": 11.375,
+            "median": 11.5,
+            "total": 364
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 532.59375,
+            "median": 513.0,
+            "total": 17043.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Snake": {
+          "activations": {
+            "n": 32,
+            "mean": 7.09375,
+            "median": 7.0,
+            "total": 227
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Poison Frog": {
+          "activations": {
+            "n": 32,
+            "mean": 10.1875,
+            "median": 10.0,
+            "total": 326
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 2.53125,
+            "median": 3.0,
+            "total": 81
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 5.65625,
+            "median": 4.5,
+            "total": 181.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 13.0625,
+            "median": 13.5,
+            "total": 418.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "Mana Orb": {
+          "activations": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "mini_activations": {
+            "n": 32,
+            "mean": 5.03125,
+            "median": 5.0,
+            "total": 161
+          },
+          "damage": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "healing": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          },
+          "damage_buff_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "invulnerability_start_events": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "gem_armor": {
+            "n": 32,
+            "mean": 0,
+            "median": 0.0,
+            "total": 0
+          },
+          "produced_mana": {
+            "n": 32,
+            "mean": 4.15625,
+            "median": 4.0,
+            "total": 133.0
+          },
+          "stamina_failure_seconds": {
+            "n": 32,
+            "mean": 0.0,
+            "median": 0.0,
+            "total": 0.0
+          }
+        },
+        "first_wish_s_conditional_on_firing": {
+          "n": 29,
+          "mean": 6.547701149425292,
+          "median": 6.1499999999999835,
+          "total": 189.88333333333344
+        },
+        "never_fired": 3,
+        "wish_count": {
+          "n": 32,
+          "mean": 1.25,
+          "median": 1.0,
+          "total": 40
+        },
+        "observed_s": {
+          "n": 32,
+          "mean": 9.838020833333426,
+          "median": 9.766666666666731,
+          "total": 314.8166666666696
+        },
+        "poison": {
+          "self": {
+            "final": {
+              "n": 32,
+              "mean": 16.25,
+              "median": 0.0,
+              "total": 520.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 16.5625,
+              "median": 0.0,
+              "total": 530.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 8.301150153079504,
+              "median": 0.0,
+              "total": 265.63680489854414
+            }
+          },
+          "opponent": {
+            "final": {
+              "n": 32,
+              "mean": 52.3125,
+              "median": 54.5,
+              "total": 1674.0
+            },
+            "peak": {
+              "n": 32,
+              "mean": 58.5625,
+              "median": 57.0,
+              "total": 1874.0
+            },
+            "time_average": {
+              "n": 32,
+              "mean": 21.994938155644718,
+              "median": 21.777823683272025,
+              "total": 703.838020980631
+            }
+          }
+        }
+      },
+      "structure": {
+        "speed_bags": [
+          {
+            "index": 11,
+            "id": "Fanny Pack",
+            "at": [
+              6,
+              7
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 39,
+                "id": "Snake",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              },
+              {
+                "index": 48,
+                "id": "Blueberries",
+                "overlap_fraction": 1.0,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 12,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              8
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 32,
+                "id": "Lucky Cat",
+                "overlap_fraction": 0.5,
+                "compatible": false
+              },
+              {
+                "index": 49,
+                "id": "Crown",
+                "overlap_fraction": 0.5,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 13,
+            "id": "Fanny Pack",
+            "at": [
+              1,
+              2
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 26,
+                "id": "Djinn Lamp",
+                "overlap_fraction": 0.5,
+                "compatible": true
+              },
+              {
+                "index": 35,
+                "id": "War Scythe",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 14,
+            "id": "Fanny Pack",
+            "at": [
+              5,
+              4
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 20,
+                "id": "King Goobert",
+                "overlap_fraction": 0.1666666716337204,
+                "compatible": false
+              },
+              {
+                "index": 40,
+                "id": "Fanfare",
+                "overlap_fraction": 0.3333333432674408,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 15,
+            "id": "Fanny Pack",
+            "at": [
+              6,
+              5
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 39,
+                "id": "Snake",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              },
+              {
+                "index": 40,
+                "id": "Fanfare",
+                "overlap_fraction": 0.3333333432674408,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 16,
+            "id": "Fanny Pack",
+            "at": [
+              0,
+              2
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 35,
+                "id": "War Scythe",
+                "overlap_fraction": 0.3333333432674408,
+                "compatible": true
+              }
+            ]
+          },
+          {
+            "index": 17,
+            "id": "Fanny Pack",
+            "at": [
+              3,
+              5
+            ],
+            "speed": 0.1,
+            "covered": [
+              {
+                "index": 19,
+                "id": "Poison Goobert",
+                "overlap_fraction": 0.25,
+                "compatible": false
+              },
+              {
+                "index": 30,
+                "id": "Paradise Birb",
+                "overlap_fraction": 0.25,
+                "compatible": true
+              }
+            ]
+          }
+        ],
+        "king_watchers": [
+          {
+            "index": 20,
+            "neighbors": [
+              {
+                "index": 19,
+                "id": "Poison Goobert",
+                "at": [
+                  2,
+                  4
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.3002660758457001,
+                  "median": 0.32202006624741825,
+                  "total": 9.608514427062403
+                }
+              },
+              {
+                "index": 22,
+                "id": "Poison Frog",
+                "at": [
+                  3,
+                  3
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.49490712151778077,
+                  "median": 0.5261700998823509,
+                  "total": 15.837027888568985
+                }
+              },
+              {
+                "index": 35,
+                "id": "War Scythe",
+                "at": [
+                  0,
+                  2
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 1.127343385677829,
+                  "median": 1.1516357206012362,
+                  "total": 36.07498834169053
+                }
+              },
+              {
+                "index": 40,
+                "id": "Fanfare",
+                "at": [
+                  6,
+                  3
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.583920413009216,
+                  "median": 0.5857843137254817,
+                  "total": 18.685453216294913
+                }
+              },
+              {
+                "index": 44,
+                "id": "Flawless Sapphire",
+                "at": [
+                  6,
+                  2
+                ],
+                "activation_hz": {
+                  "n": 32,
+                  "mean": 0.110978230035763,
+                  "median": 0.10244755244755177,
+                  "total": 3.551303361144416
+                }
+              }
+            ],
+            "mean_activation_hz_per_watched_item": 0.5234830452172577,
+            "mean_total_watched_activation_hz": 2.617415226086289
+          }
+        ],
+        "gems": [
+          {
+            "index": 20,
+            "id": "King Goobert",
+            "at": [
+              4,
+              2
+            ],
+            "gems": [
+              "Corrupted Crystal",
+              null
+            ],
+            "stored": false
+          },
+          {
+            "index": 24,
+            "id": "Chipped Topaz",
+            "at": [
+              4,
+              8
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 36,
+            "id": "Corrupted Crystal",
+            "at": [
+              3,
+              0
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 43,
+            "id": "Chipped Amethyst",
+            "at": [
+              6,
+              1
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 44,
+            "id": "Flawless Sapphire",
+            "at": [
+              6,
+              2
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 45,
+            "id": "Chipped Topaz",
+            "at": [
+              0,
+              0
+            ],
+            "gems": [],
+            "stored": false
+          },
+          {
+            "index": 46,
+            "id": "Chipped Topaz",
+            "at": [
+              0,
+              1
+            ],
+            "gems": [],
+            "stored": false
+          }
+        ],
+        "gem_pool": [],
+        "storage": [
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "fixed_bags_weapon_speed_count_upper_bound": 3,
+        "upper_bound_note": "Ignoring all other items; no candidate generated; proves only a geometric capacity bound"
+      }
+    }
+  },
+  "seconds": 6.935504583991133,
+  "live_deferred": true,
+  "notes": [
+    "First wish median excludes non-firing games; non-firing count is explicit.",
+    "Whole-fight totals have unequal exposure because survival differs. First15 stops on earlier death.",
+    "Combat time is exact loss time for loser; winner is alive/censored at fight end.",
+    "Poison is sampled per physics tick; direct damage excludes indirect poison attribution."
+  ]
+}

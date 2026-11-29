@@ -1,0 +1,83 @@
+{
+  "R13-18": {
+    "repair vs v3": {
+      "mean": 0.0068359375,
+      "ci95": [
+        -0.013671875,
+        0.03125
+      ],
+      "runs": 8,
+      "states": 8
+    },
+    "repair vs prefix": {
+      "mean": -0.0048828125,
+      "ci95": [
+        -0.0234375,
+        0.01171875
+      ],
+      "runs": 8,
+      "states": 8
+    },
+    "human vs v3": {
+      "mean": 0.072265625,
+      "ci95": [
+        -0.01953125,
+        0.16015625
+      ],
+      "runs": 8,
+      "states": 8
+    },
+    "repair vs human": {
+      "mean": -0.0654296875,
+      "ci95": [
+        -0.1396484375,
+        0.0107421875
+      ],
+      "runs": 8,
+      "states": 8
+    }
+  },
+  "R16-18": {
+    "repair vs v3": {
+      "mean": -0.001953125,
+      "ci95": [
+        -0.0234375,
+        0.01953125
+      ],
+      "runs": 4,
+      "states": 4
+    },
+    "repair vs prefix": {
+      "mean": -0.009765625,
+      "ci95": [
+        -0.04296875,
+        0.0234375
+      ],
+      "runs": 4,
+      "states": 4
+    },
+    "human vs v3": {
+      "mean": 0.0859375,
+      "ci95": [
+        -0.0859375,
+        0.22265625
+      ],
+      "runs": 4,
+      "states": 4
+    },
+    "repair vs human": {
+      "mean": -0.087890625,
+      "ci95": [
+        -0.19921875,
+        0.05859375
+      ],
+      "runs": 4,
+      "states": 4
+    }
+  },
+  "seconds_max": {
+    "v3": 25.326374833006412,
+    "repair": 25.973633666988462
+  },
+  "scope": "previously used development and validation single-deck inventories"
+}

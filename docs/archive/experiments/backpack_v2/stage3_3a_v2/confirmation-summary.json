@@ -1,0 +1,51 @@
+{
+  "n": 24,
+  "mean_wins": 8.833333333333334,
+  "mean_rounds": 14.791666666666666,
+  "max_round": 18,
+  "clear10": 10,
+  "r12": 22,
+  "r16": 10,
+  "fusion_two": 95,
+  "fusion_three_plus": 0,
+  "mean_wall_s": 44.62152950695357,
+  "max_wall_s": 89.0321508339839,
+  "forward_mean_ms": 0.454292124643409,
+  "core_diversity": 9,
+  "cores": {
+    "Hungry Blade": 5,
+    "Dark Ritual": 2,
+    "Poison Frog": 2,
+    "Death Scythe": 1,
+    "Fly Agaric": 7,
+    "Pandamonium": 1,
+    "Spear": 1,
+    "Doom Cap": 4,
+    "Mr Struggles": 1
+  },
+  "core_families": {
+    "direct": 7,
+    "poison_pressure": 17
+  },
+  "mean_decisions": 184.91666666666666,
+  "entropy": 1.4212779224765166,
+  "actions": {
+    "buy": 1304,
+    "sell": 337,
+    "reroll": 722,
+    "lock": 1614,
+    "end": 355,
+    "active_fusions": 106
+  },
+  "errors": 0,
+  "action_audit": {
+    "repeated_switches": 0,
+    "immediate_inverse_pairs": 0,
+    "budget_forced_ends": 5,
+    "economic_cap_rounds": 34,
+    "switch_cap_rounds": 0,
+    "hard_cap_rounds": 0,
+    "total_actions_ge_12_rounds": 166
+  },
+  "wall_s": 402.4651247910224
+}

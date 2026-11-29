@@ -1,0 +1,96 @@
+{
+  "fitness_episodes": 96,
+  "fitness_fights": 889,
+  "distinct_numeric_macro_parameters": 8,
+  "champion_fitness_mean": 3.875,
+  "confirmation_episodes": 96,
+  "confirmation_fights": 621,
+  "all_actual_episodes_terminal_under_real_lives": true,
+  "fitness_preview_errors": [
+    {
+      "round": 10,
+      "actions": [
+        {
+          "type": "buy",
+          "slot": 2
+        }
+      ],
+      "error": "AttributeError('Oil Lamp: shop API/field addDynamicType')",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 169, in add\n    arrangements=self._prepare(env,actions,panel,ctx,seed)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 110, in _prepare\n    return self._arrangements(child,panel,ctx,seed)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 103, in _arrangements\n    child=clone_env(env);child.adopt_layout(board)\n                         ~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 204, in adopt_layout\n    rt.flush()\n    ~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 458, in flush\n    self.flush_deferred()\n    ~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 388, in flush_deferred\n    getattr(target,name)(*args);count+=1\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/BuytheHolyLight.gd\", line 62, in onAddToInventory_deferred\n    func onItemRoll(descr):\n        ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 207, in __getattr__\n    raise AttributeError(f'{self.entry[\"id\"]}: shop API/field {key}')\nAttributeError: Oil Lamp: shop API/field addDynamicType\n"
+    },
+    {
+      "round": 10,
+      "actions": [
+        {
+          "type": "buy",
+          "slot": 4
+        }
+      ],
+      "error": "AttributeError('Oil Lamp: shop API/field addDynamicType')",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 169, in add\n    arrangements=self._prepare(env,actions,panel,ctx,seed)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 110, in _prepare\n    return self._arrangements(child,panel,ctx,seed)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 103, in _arrangements\n    child=clone_env(env);child.adopt_layout(board)\n                         ~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 204, in adopt_layout\n    rt.flush()\n    ~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 458, in flush\n    self.flush_deferred()\n    ~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 388, in flush_deferred\n    getattr(target,name)(*args);count+=1\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/BuytheHolyLight.gd\", line 62, in onAddToInventory_deferred\n    func onItemRoll(descr):\n        ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 207, in __getattr__\n    raise AttributeError(f'{self.entry[\"id\"]}: shop API/field {key}')\nAttributeError: Oil Lamp: shop API/field addDynamicType\n"
+    },
+    {
+      "round": 10,
+      "actions": [
+        {
+          "type": "buy",
+          "slot": 4
+        }
+      ],
+      "error": "AttributeError('Oil Lamp: shop API/field addDynamicType')",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 169, in add\n    arrangements=self._prepare(env,actions,panel,ctx,seed)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 110, in _prepare\n    return self._arrangements(child,panel,ctx,seed)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_lookahead.py\", line 103, in _arrangements\n    child=clone_env(env);child.adopt_layout(board)\n                         ~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 204, in adopt_layout\n    rt.flush()\n    ~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 458, in flush\n    self.flush_deferred()\n    ~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 388, in flush_deferred\n    getattr(target,name)(*args);count+=1\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/Exclusive/BuytheHolyLight.gd\", line 62, in onAddToInventory_deferred\n    func onItemRoll(descr):\n        ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_runtime.py\", line 207, in __getattr__\n    raise AttributeError(f'{self.entry[\"id\"]}: shop API/field {key}')\nAttributeError: Oil Lamp: shop API/field addDynamicType\n"
+    }
+  ],
+  "confirmation_preview_errors": 3,
+  "tests_passed": 154,
+  "original_rule_checks": 6286,
+  "original_rule_mismatches": 0,
+  "hook_checks": 3108,
+  "hook_errors": 0,
+  "preserved": {
+    "stage1": 14,
+    "stage2": 362,
+    "stage2_1": 199,
+    "stage2_1/step2": 192,
+    "stage2_2": 450,
+    "stage2_warm_start": 807,
+    "stage3_1_alignment": 86,
+    "stage3_2": 506
+  },
+  "preserved_count": 2616,
+  "frozen_sources_checked": 23,
+  "mismatches": [],
+  "changed_prior_code": [
+    "backpack_v2/shop_scripts.py"
+  ],
+  "frozen_sha256": {
+    "backpack_v2/solver.py": "5d7a6bbd71092a32c0a8565b596f2eaffece5fa4b5dc7ea4afedfe3908bf6747",
+    "backpack_v2/lns.py": "bc77d6ec8458abc9c6e5fea85e4a31a803eaaf8709ce8ced7e3caea317418d9b",
+    "backpack_v2/board_ops.py": "61a8036f5b9328a4d4ca9c6213feaba251d2dd99f0fbf71d1a4bb722a6ced7b8",
+    "backpack_v2/warm_start.py": "3733c509457af60a7b22e6e2fd7e5a5a97004c1f5564d263b24d2300124c3eb6",
+    "backpack_v2/gems.py": "a0662efbb5bc0f14900bf3b62e5c973728f4248c5a0183ee5984c0b5a34bf82b",
+    "backpack_v2/semantics.py": "5e9722bd36e3bc2a193acb926d5733ff9491c4ab28ace7da26e415784ef8c986",
+    "backpack_v2/resource_repair21.py": "db4e655edb374c0ecfa726c82fe874d13c7ec7b1c5b572fe4cae54f430476204",
+    "backpack_v2/resource_profiles.py": "5ceffc51416249f44ae95be97f2c042ef243480ee61adfbca31cd07e426b497e",
+    "backpack_v2/resource_repair.py": "c9a8012a8f1a5ed850958ab1438e846416425275c483724cc929dd2a20da0c8a",
+    "backpack_v2/stage0_diagnose.py": "a5b111677d551790d8f6f3d5e97b409d9eb32e5f45f5442008ea0ba60e16db3d",
+    "backpack_v2/stage0_benchmark.py": "a4a5a6477753614450f1bd197bb4a6522143719694cc10e8b72d1efd2d85daa8",
+    "backpack_v2/candidate_audit.py": "adabbc4f66159c8ed12ad4fb39e72da15553aeb80cda44c462bb8bc9ea399d79",
+    "assets/item_index_map_live.json": "e0fbcf594c37c2aa696036c83cfd88e0751533c2e1a06eac9c88928f566a7305",
+    "output/backpack_v2/stage1/resource-profiles.json": "a18b05136f955536df9a0c9a7f44a23c04d2db87864a7775b8e2185826964c73",
+    "native_sim/libgdcore.dylib": "31d85d77ac909d5b2350a0ef7bcbc2e51573a3c0e01f644153d7e850e67f0ab7",
+    "native_sim/sim.py": "3b7c41d0b49404a68aad0fd5746be6a5cf0a5a2f850912b518126df642300c36",
+    "output/backpack_v2/checkpoints/surrogate_v4_best.pt": "9b4161fcd7d50d69dbde8cdbe553e59aaf44a78706eed5950915a116459cf3d9",
+    "output/backpack_v2/checkpoints/policy_v4.pt": "9794bd76e5a0dee1aa8d6901d40c75183bcb7cbdee98f228ed39e8b3c57f656a",
+    "output/backpack_v2/late119b/frozen/search-development.json": "6d332ebc30fb4d32146182f8aa9752b10c5f3961a569a5451c33ad351c10ef49",
+    "output/backpack_v2/late119b/frozen/confirmation-development.json": "816350c6a4fc05c58e014ebe23785b094128c355b5b80c5eec4ac555a2ccc454",
+    "output/backpack_v2/stage2_warm_start/sequences.json": "6f24f892fb9a31a8b6b7a7eada25bd6251798075647d11ffd1cbf1f7b9bb483f",
+    "output/backpack_v2/stage2_warm_start/initials.json": "73713e41ed624dee29004b4ed43d6a1557b1f09836538498ea7b1c974a471c7b",
+    "output/backpack_v2/stage2_warm_start/evaluate.py": "faf943ec00b22a67d7fb1d1f5dceed2d3d694ccb518606e5cb4c6e0756961f94"
+  },
+  "online_item_name_literals": [],
+  "neural_training": false,
+  "step3_3_started": false,
+  "champion_chosen_on_confirmation": false,
+  "deployed_to_default": false
+}

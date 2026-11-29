@@ -1,0 +1,229 @@
+{
+  "n": 24,
+  "mean_wins": 8.458333333333334,
+  "mean_rounds": 14.208333333333334,
+  "max_round": 18,
+  "clear10": 10,
+  "r12": 18,
+  "r16": 10,
+  "fusion_two": 174,
+  "fusion_three_plus": 1,
+  "mean_wall_s": 34.104706151027735,
+  "max_wall_s": 49.93089258298278,
+  "forward_mean_ms": 1.5478120758116571,
+  "core_diversity": 8,
+  "cores": {
+    "Torch": 3,
+    "Doom Cap": 9,
+    "Pandamonium": 5,
+    "Snake": 1,
+    "Poison Frog": 1,
+    "Burning Torch": 2,
+    "Fly Agaric": 2,
+    "Cthulhu": 1
+  },
+  "core_families": {
+    "direct": 8,
+    "poison_pressure": 16
+  },
+  "mean_decisions": 124.95833333333333,
+  "entropy": 0.6034193675509895,
+  "actions": {
+    "buy": 1004,
+    "reroll": 903,
+    "lock": 510,
+    "end": 341,
+    "active_fusions": 188,
+    "sell": 53
+  },
+  "errors": 0,
+  "action_audit": {
+    "repeated_switches": 0,
+    "immediate_inverse_pairs": 0,
+    "budget_forced_ends": 0,
+    "economic_cap_rounds": 0,
+    "switch_cap_rounds": 0,
+    "hard_cap_rounds": 0,
+    "total_actions_ge_12_rounds": 10
+  },
+  "r18_survived": 6,
+  "r18_survival_rate": 0.25,
+  "late_battles": 51,
+  "late_wins": 19,
+  "late_win_rate": 0.37254901960784315,
+  "early_battles": 275,
+  "early_wins": 179,
+  "early_win_rate": 0.6509090909090909,
+  "mean_parked_bags": 0.03519061583577713,
+  "mean_parked_bags_r10": 0.08661417322834646,
+  "mean_late_sales": 1.375,
+  "mean_late_locks": 5.5,
+  "mean_rank_return": 9.625,
+  "mean_terminal_bonus": 1.1666666666666667,
+  "mean_forward_total_s": 0.18680600438771458,
+  "terminal_bins": {
+    "deathbelow7": 9,
+    "alive_after18": 6,
+    "death10plus": 4,
+    "death7to9": 5
+  },
+  "r8_subclasses": {
+    "Cursed Dagger": 1,
+    "Cursed Hair Comb": 6,
+    "Mr Struggles": 2,
+    "Snake": 1,
+    "Cauldron": 13
+  },
+  "mean_shaping_total": -0.1018036855907604,
+  "by_loadout": {
+    "0": {
+      "n": 12,
+      "mean_wins": 10.25,
+      "mean_rounds": 15.916666666666666,
+      "max_round": 18,
+      "clear10": 8,
+      "r12": 10,
+      "r16": 8,
+      "fusion_two": 99,
+      "fusion_three_plus": 1,
+      "mean_wall_s": 39.5256396944072,
+      "max_wall_s": 49.93089258298278,
+      "forward_mean_ms": 1.4478962322432023,
+      "core_diversity": 4,
+      "cores": {
+        "Doom Cap": 6,
+        "Pandamonium": 3,
+        "Poison Frog": 1,
+        "Fly Agaric": 2
+      },
+      "core_families": {
+        "poison_pressure": 11,
+        "direct": 1
+      },
+      "mean_decisions": 139.0,
+      "entropy": 0.5885001199578395,
+      "actions": {
+        "buy": 552,
+        "reroll": 511,
+        "active_fusions": 106,
+        "end": 191,
+        "lock": 271,
+        "sell": 37
+      },
+      "errors": 0,
+      "action_audit": {
+        "repeated_switches": 0,
+        "immediate_inverse_pairs": 0,
+        "budget_forced_ends": 0,
+        "economic_cap_rounds": 0,
+        "switch_cap_rounds": 0,
+        "hard_cap_rounds": 0,
+        "total_actions_ge_12_rounds": 5
+      },
+      "r18_survived": 5,
+      "r18_survival_rate": 0.4166666666666667,
+      "late_battles": 40,
+      "late_wins": 16,
+      "late_win_rate": 0.4,
+      "early_battles": 141,
+      "early_wins": 103,
+      "early_win_rate": 0.7304964539007093,
+      "mean_parked_bags": 0.05759162303664921,
+      "mean_parked_bags_r10": 0.13253012048192772,
+      "mean_late_sales": 1.9166666666666667,
+      "mean_late_locks": 7.416666666666667,
+      "mean_rank_return": 13.5,
+      "mean_terminal_bonus": 3.25,
+      "mean_forward_total_s": 0.1863240838671724,
+      "terminal_bins": {
+        "deathbelow7": 2,
+        "alive_after18": 5,
+        "death10plus": 3,
+        "death7to9": 2
+      },
+      "r8_subclasses": {
+        "Cursed Hair Comb": 4,
+        "Mr Struggles": 1,
+        "Cauldron": 7
+      },
+      "mean_shaping_total": -0.0728534016672145
+    },
+    "1": {
+      "n": 12,
+      "mean_wins": 6.666666666666667,
+      "mean_rounds": 12.5,
+      "max_round": 18,
+      "clear10": 2,
+      "r12": 8,
+      "r16": 2,
+      "fusion_two": 75,
+      "fusion_three_plus": 0,
+      "mean_wall_s": 28.68377260764828,
+      "max_wall_s": 43.72566879191436,
+      "forward_mean_ms": 1.6477279193801124,
+      "core_diversity": 6,
+      "cores": {
+        "Torch": 3,
+        "Pandamonium": 2,
+        "Snake": 1,
+        "Doom Cap": 3,
+        "Burning Torch": 2,
+        "Cthulhu": 1
+      },
+      "core_families": {
+        "direct": 7,
+        "poison_pressure": 5
+      },
+      "mean_decisions": 110.91666666666667,
+      "entropy": 0.6183386151441396,
+      "actions": {
+        "buy": 452,
+        "reroll": 392,
+        "lock": 239,
+        "end": 150,
+        "active_fusions": 82,
+        "sell": 16
+      },
+      "errors": 0,
+      "action_audit": {
+        "repeated_switches": 0,
+        "immediate_inverse_pairs": 0,
+        "budget_forced_ends": 0,
+        "economic_cap_rounds": 0,
+        "switch_cap_rounds": 0,
+        "hard_cap_rounds": 0,
+        "total_actions_ge_12_rounds": 5
+      },
+      "r18_survived": 1,
+      "r18_survival_rate": 0.08333333333333333,
+      "late_battles": 11,
+      "late_wins": 3,
+      "late_win_rate": 0.2727272727272727,
+      "early_battles": 134,
+      "early_wins": 76,
+      "early_win_rate": 0.5671641791044776,
+      "mean_parked_bags": 0.006666666666666667,
+      "mean_parked_bags_r10": 0.0,
+      "mean_late_sales": 0.8333333333333334,
+      "mean_late_locks": 3.5833333333333335,
+      "mean_rank_return": 5.75,
+      "mean_terminal_bonus": -0.9166666666666666,
+      "mean_forward_total_s": 0.18728792490825677,
+      "terminal_bins": {
+        "deathbelow7": 7,
+        "alive_after18": 1,
+        "death7to9": 3,
+        "death10plus": 1
+      },
+      "r8_subclasses": {
+        "Cursed Dagger": 1,
+        "Mr Struggles": 1,
+        "Snake": 1,
+        "Cauldron": 6,
+        "Cursed Hair Comb": 2
+      },
+      "mean_shaping_total": -0.1307539695143063
+    }
+  },
+  "wall_s": 305.1277981250314
+}

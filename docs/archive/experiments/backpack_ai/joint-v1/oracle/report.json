@@ -1,0 +1,382 @@
+{
+  "passed": false,
+  "script": "b11efa69888cc49bed4a9fe6ad32045c6411e17a6d1b41402bafa35f7d3c4de0",
+  "cases": [
+    {
+      "name": "charge",
+      "passed": false,
+      "oracle_winner": "opponent",
+      "production_winner": "opponent",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 74,
+      "production_activations": 75,
+      "first_divergence": {
+        "index": 2,
+        "oracle": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.266667
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            1.283333
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.466667
+          ]
+        ],
+        "production": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.3000000000000003
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            1.3000000000000003
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.4333333333333331
+          ]
+        ]
+      }
+    },
+    {
+      "name": "empty-star",
+      "passed": false,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 19.583333,
+      "production_time": 19.78333333333349,
+      "oracle_activations": 58,
+      "production_activations": 59,
+      "first_divergence": {
+        "index": 2,
+        "oracle": [
+          [
+            "player",
+            "Holy Spear",
+            1.833333
+          ],
+          [
+            "opponent",
+            "Carrot",
+            2.5
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            2.55
+          ]
+        ],
+        "production": [
+          [
+            "player",
+            "Holy Spear",
+            1.733333333333332
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            2.499999999999996
+          ],
+          [
+            "opponent",
+            "Carrot",
+            2.533333333333329
+          ]
+        ]
+      }
+    },
+    {
+      "name": "potions",
+      "passed": false,
+      "oracle_winner": "opponent",
+      "production_winner": "opponent",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 71,
+      "production_activations": 73,
+      "first_divergence": {
+        "index": 2,
+        "oracle": [
+          [
+            "player",
+            "Wooden Sword",
+            1.4
+          ],
+          [
+            "opponent",
+            "Carrot",
+            2.45
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            2.566667
+          ]
+        ],
+        "production": [
+          [
+            "player",
+            "Wooden Sword",
+            1.3666666666666667
+          ],
+          [
+            "opponent",
+            "Carrot",
+            2.3999999999999964
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            2.583333333333329
+          ]
+        ]
+      }
+    },
+    {
+      "name": "chess",
+      "passed": false,
+      "oracle_winner": "opponent",
+      "production_winner": "opponent",
+      "oracle_time": 28.016667,
+      "production_time": 28.016666666666357,
+      "oracle_activations": 73,
+      "production_activations": 73,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.25
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            1.3
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.466667
+          ]
+        ],
+        "production": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.2833333333333337
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            1.3333333333333335
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.4
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cooldown",
+      "passed": false,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 27.533333,
+      "production_time": 28.016666666666357,
+      "oracle_activations": 95,
+      "production_activations": 98,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.266667
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            1.316667
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.383333
+          ]
+        ],
+        "production": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.2000000000000006
+          ],
+          [
+            "opponent",
+            "Wooden Sword",
+            1.2333333333333338
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.4166666666666665
+          ]
+        ]
+      }
+    },
+    {
+      "name": "storage-order",
+      "passed": false,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 102,
+      "production_activations": 102,
+      "first_divergence": {
+        "index": 1,
+        "oracle": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.266667
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.35
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.35
+          ]
+        ],
+        "production": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.3000000000000003
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.4
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.4333333333333331
+          ]
+        ]
+      }
+    },
+    {
+      "name": "repeat-order-reversed",
+      "passed": false,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 27.016667,
+      "production_time": 27.016666666666413,
+      "oracle_activations": 102,
+      "production_activations": 101,
+      "first_divergence": {
+        "index": 1,
+        "oracle": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.266667
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.35
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.366667
+          ]
+        ],
+        "production": [
+          [
+            "opponent",
+            "Wooden Sword",
+            1.3000000000000003
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.35
+          ],
+          [
+            "player",
+            "Wooden Sword",
+            1.4
+          ]
+        ]
+      }
+    },
+    {
+      "name": "dense-fatigue",
+      "passed": false,
+      "oracle_winner": "player",
+      "production_winner": "player",
+      "oracle_time": 36.016667,
+      "production_time": 36.016666666665905,
+      "oracle_activations": 115,
+      "production_activations": 116,
+      "first_divergence": {
+        "index": 2,
+        "oracle": [
+          [
+            "opponent",
+            "Carrot",
+            2.033333
+          ],
+          [
+            "player",
+            "Carrot",
+            2.1
+          ],
+          [
+            "player",
+            "Carrot",
+            2.683333
+          ]
+        ],
+        "production": [
+          [
+            "player",
+            "Carrot",
+            1.9999999999999978
+          ],
+          [
+            "opponent",
+            "Carrot",
+            2.033333333333331
+          ],
+          [
+            "player",
+            "Carrot",
+            2.6499999999999955
+          ]
+        ]
+      }
+    }
+  ]
+}

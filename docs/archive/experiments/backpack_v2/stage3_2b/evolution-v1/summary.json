@@ -1,0 +1,152 @@
+{
+  "wall_s": 6071.959274624998,
+  "evaluations": [
+    {
+      "generation": 0,
+      "weights": "1e6ebc382d0b866e344e",
+      "quality": 3.875,
+      "niche": [
+        "Bloody Dagger",
+        "direct"
+      ]
+    },
+    {
+      "generation": 0,
+      "weights": "375dd691aa951652a145",
+      "quality": 4.75,
+      "niche": [
+        "Onion Cutter",
+        "direct"
+      ]
+    },
+    {
+      "generation": 0,
+      "weights": "12946ce9648071815498",
+      "quality": 4,
+      "niche": [
+        "Poison Frog",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 0,
+      "weights": "5f94cab2b880713394a0",
+      "quality": 4,
+      "niche": [
+        "Broom",
+        "direct"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "1e6ebc382d0b866e344e",
+      "quality": 3.25,
+      "niche": [
+        "Fly Agaric",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "375dd691aa951652a145",
+      "quality": 2.75,
+      "niche": [
+        "Fly Agaric",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "12946ce9648071815498",
+      "quality": 2.75,
+      "niche": [
+        "Broom",
+        "direct"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "5f94cab2b880713394a0",
+      "quality": 3.5,
+      "niche": [
+        "Fly Agaric",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "63e783d21bb48c0db8ce",
+      "quality": 3,
+      "niche": [
+        "Critical Poison",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "de50687254eeefb5af34",
+      "quality": 3.875,
+      "niche": [
+        "Blood Goobert",
+        "direct"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "4018c823be7260dbe612",
+      "quality": 3.625,
+      "niche": [
+        "Burning Torch",
+        "direct"
+      ]
+    },
+    {
+      "generation": 1,
+      "weights": "2ccbb3dbbb955a25ad2b",
+      "quality": 3.5,
+      "niche": [
+        "Darksaber",
+        "direct"
+      ]
+    }
+  ],
+  "champion": {
+    "identifier": "de50687254eeefb5af34",
+    "features": [
+      "delta_wr",
+      "delta_surrogate",
+      "conditional_fusion_wr",
+      "recipe_closeness",
+      "ready_recipes",
+      "resource_supply",
+      "future_static_gold",
+      "bag_capacity",
+      "discount",
+      "socket_support",
+      "liquidity",
+      "low_hearts_wr",
+      "late_round_wr",
+      "shop_option"
+    ],
+    "values": [
+      1.0,
+      0.023826835961425978,
+      0.6,
+      0.04186695547861582,
+      0.05,
+      0.08,
+      0.025,
+      0.05435432483572947,
+      0.025,
+      0.05,
+      0.03272771511637271,
+      0.8,
+      0.2,
+      0.03919376560551094
+    ]
+  },
+  "niches": 6,
+  "confirmation_used_for_selection": false,
+  "network_training": false,
+  "step3_3": false
+}

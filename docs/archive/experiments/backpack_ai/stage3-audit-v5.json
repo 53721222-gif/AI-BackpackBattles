@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "replay": "output/backpack_ai/stage3-cold-pilot-v5",
+  "states": 184,
+  "candidates": 5888,
+  "splits": {
+    "train": 128,
+    "validation": 24,
+    "test": 32
+  },
+  "methods": {
+    "cold_heuristic": 184,
+    "cold_random": 2928,
+    "cold_policy": 2776
+  },
+  "overlap": {
+    "output/backpack_ai/stage2-pilot": 0,
+    "output/backpack_ai/stage3-cold-pilot-v3": 0,
+    "output/backpack_ai/stage3-cold-pilot-v4": 0
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "arguments": {
+    "output": "output/backpack_v2/stage3_2b/confirmation-final-v1",
+    "phase": "compare",
+    "workers": 6,
+    "threads": 2,
+    "count": 2,
+    "quick": 0.25,
+    "final": 3.0,
+    "max_actions": 12,
+    "fitness_runs": 8,
+    "weights": "output/backpack_v2/stage3_2b/evolution-v1/champion.json"
+  },
+  "config": {
+    "quick_budget_s": 0.25,
+    "final_budget_s": 3.0,
+    "fights": 16,
+    "max_actions": 12,
+    "refresh_samples": 2,
+    "max_refreshes": 3,
+    "sale_targets": 2,
+    "recipe_proposals": 1
+  },
+  "objective": "actual terminal total wins under original life rules",
+  "confirmation_source": "exact saved Step3.2 24 shop seeds and actual opponents; saved searches extended to 16 distinct search-only opponents",
+  "shared_final_placement": true,
+  "preview_hidden_rng_resampled": true,
+  "network_training": false,
+  "step3_3": false,
+  "created_utc": "2026-11-21T16:56:15.071761+00:00"
+}

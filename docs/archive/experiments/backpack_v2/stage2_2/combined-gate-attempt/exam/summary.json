@@ -1,0 +1,204 @@
+{
+  "R13-18": {
+    "inventories": 10,
+    "wins": {
+      "control": 0.3078125,
+      "resource": 0.35390625,
+      "human": 0.559375
+    },
+    "paired_delta": {
+      "mean": 0.04609375,
+      "ci95": [
+        0.003125,
+        0.09296875
+      ],
+      "runs": 10,
+      "states": 10
+    }
+  },
+  "R16-18": {
+    "inventories": 10,
+    "wins": {
+      "control": 0.3078125,
+      "resource": 0.35390625,
+      "human": 0.559375
+    },
+    "paired_delta": {
+      "mean": 0.04609375,
+      "ci95": [
+        0.003125,
+        0.09296875
+      ],
+      "runs": 10,
+      "states": 10
+    }
+  },
+  "all": {
+    "inventories": 10,
+    "wins": {
+      "control": 0.3078125,
+      "resource": 0.35390625,
+      "human": 0.559375
+    },
+    "paired_delta": {
+      "mean": 0.04609375,
+      "ci95": [
+        0.003125,
+        0.09296875
+      ],
+      "runs": 10,
+      "states": 10
+    }
+  },
+  "timing": {
+    "control": {
+      "max_s": 25.384516792022623,
+      "over_budget": 0
+    },
+    "resource": {
+      "max_s": 25.458058750024065,
+      "over_budget": 0
+    }
+  },
+  "repairs": {
+    "inventories_offered": 1,
+    "offered": 3,
+    "evaluated": 3,
+    "direct_winners": 0
+  },
+  "exam": {
+    "control": {
+      "geometry_recalled": 7,
+      "mechanism_recalled": 7,
+      "mechanism_all_probes": 6
+    },
+    "resource": {
+      "geometry_recalled": 10,
+      "mechanism_recalled": 10,
+      "mechanism_all_probes": 8
+    }
+  },
+  "all_solve_pairs": 12,
+  "stage22": {
+    "generated": 3,
+    "duplicates": 0,
+    "internally_filtered_duplicates": 0,
+    "attempted_bundles": 3,
+    "evaluated": 3,
+    "repaired_winners": 1,
+    "max_repair_s": 0.5000182499643415,
+    "max_online_s": 25.458058750024065,
+    "timed_out_workers": 0,
+    "worker_errors": []
+  },
+  "per_case": [
+    {
+      "name": "01-snake-scythe",
+      "seed": 17,
+      "control": 0.0390625,
+      "resource": 0.2265625,
+      "human": 0.5703125,
+      "candidates": 3,
+      "race": 3
+    },
+    {
+      "name": "01-snake-scythe",
+      "seed": 29,
+      "control": 0.0546875,
+      "resource": 0.03125,
+      "human": 0.5703125,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "01-snake-scythe",
+      "seed": 43,
+      "control": 0.0390625,
+      "resource": 0.0234375,
+      "human": 0.5703125,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "02-cards",
+      "seed": 17,
+      "control": 0.21875,
+      "resource": 0.265625,
+      "human": 0.2890625,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "03-flame-whip",
+      "seed": 17,
+      "control": 0.46875,
+      "resource": 0.4609375,
+      "human": 0.4609375,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "04-forest-spear",
+      "seed": 17,
+      "control": 0.9296875,
+      "resource": 0.8671875,
+      "human": 0.9609375,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "05-engineer",
+      "seed": 17,
+      "control": 0.0234375,
+      "resource": 0.0234375,
+      "human": 0.15625,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "06-spicy-pan",
+      "seed": 17,
+      "control": 0.234375,
+      "resource": 0.234375,
+      "human": 0.546875,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "07-twine",
+      "seed": 17,
+      "control": 0.3125,
+      "resource": 0.3515625,
+      "human": 0.578125,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "08-steel-daggers",
+      "seed": 17,
+      "control": 0.1171875,
+      "resource": 0.1171875,
+      "human": 0.515625,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "09-poison-spear",
+      "seed": 17,
+      "control": 0.1484375,
+      "resource": 0.28125,
+      "human": 0.6875,
+      "candidates": 0,
+      "race": 0
+    },
+    {
+      "name": "10-hardwood",
+      "seed": 17,
+      "control": 0.5859375,
+      "resource": 0.7109375,
+      "human": 0.828125,
+      "candidates": 0,
+      "race": 0
+    }
+  ]
+}

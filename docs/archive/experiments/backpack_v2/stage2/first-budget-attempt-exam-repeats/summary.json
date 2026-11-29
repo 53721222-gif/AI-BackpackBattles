@@ -1,0 +1,72 @@
+{
+  "R13-18": {
+    "inventories": 2,
+    "wins": {
+      "control": 0.06640625,
+      "resource": 0.21484375,
+      "human": 0.5703125
+    },
+    "paired_delta": {
+      "mean": 0.1484375,
+      "ci95": null,
+      "runs": 1,
+      "states": 2
+    }
+  },
+  "R16-18": {
+    "inventories": 2,
+    "wins": {
+      "control": 0.06640625,
+      "resource": 0.21484375,
+      "human": 0.5703125
+    },
+    "paired_delta": {
+      "mean": 0.1484375,
+      "ci95": null,
+      "runs": 1,
+      "states": 2
+    }
+  },
+  "all": {
+    "inventories": 2,
+    "wins": {
+      "control": 0.06640625,
+      "resource": 0.21484375,
+      "human": 0.5703125
+    },
+    "paired_delta": {
+      "mean": 0.1484375,
+      "ci95": null,
+      "runs": 1,
+      "states": 2
+    }
+  },
+  "timing": {
+    "control": {
+      "max_s": 27.63508591701975,
+      "over_budget": 0
+    },
+    "resource": {
+      "max_s": 27.479736540990416,
+      "over_budget": 0
+    }
+  },
+  "repairs": {
+    "inventories_offered": 2,
+    "offered": 8,
+    "evaluated": 4,
+    "direct_winners": 0
+  },
+  "exam": {
+    "control": {
+      "geometry_recalled": 0,
+      "mechanism_recalled": 0,
+      "mechanism_all_probes": 0
+    },
+    "resource": {
+      "geometry_recalled": 0,
+      "mechanism_recalled": 0,
+      "mechanism_all_probes": 0
+    }
+  }
+}

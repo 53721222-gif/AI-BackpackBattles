@@ -1,0 +1,2255 @@
+{
+  "schema": 1,
+  "budget_s": 1.139897999993991,
+  "winner_id": 2,
+  "observer_copy_overhead_s": 0.0008980819839052856,
+  "candidates": [
+    {
+      "id": 0,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "split": "development",
+        "name": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Sewing Case",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Stoned",
+            "gems": []
+          },
+          {
+            "id": "Box of Riches",
+            "gems": []
+          },
+          {
+            "id": "Star of Courage",
+            "gems": []
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": []
+          },
+          {
+            "id": "Shield of Valor",
+            "gems": []
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": []
+          },
+          {
+            "id": "Djinn Lamp",
+            "gems": []
+          },
+          {
+            "id": "Stone Armor",
+            "gems": []
+          },
+          {
+            "id": "Piggybank",
+            "gems": []
+          },
+          {
+            "id": "Evil Cap",
+            "gems": []
+          },
+          {
+            "id": "Evil Cap",
+            "gems": []
+          },
+          {
+            "id": "Moon Shield",
+            "gems": []
+          },
+          {
+            "id": "Heart Container",
+            "gems": []
+          },
+          {
+            "id": "Turtle",
+            "gems": []
+          },
+          {
+            "id": "Falcon Blade",
+            "gems": []
+          },
+          {
+            "id": "Echoing Battlecry",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Sapphire",
+            "gems": []
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": []
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": []
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Flawed Emerald",
+            "gems": []
+          },
+          {
+            "id": "Flawed Ruby",
+            "gems": []
+          },
+          {
+            "id": "Flawless Topaz",
+            "gems": []
+          },
+          {
+            "id": "Regular Amethyst",
+            "gems": []
+          }
+        ],
+        "group": "run:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "date": "2026-10-21",
+        "rating": 413.954708,
+        "prior_wins": 7,
+        "gem_pool": []
+      },
+      "origin": "cold_base",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.0073582499753683805,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.10346579097677022,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.44456004101084545,
+          "count": 8,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -4.905649185180664,
+      "selection_score": -4.905649185180664,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -0.9018691588785047,
+        -1.0
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -0.9877336448598131
+    },
+    {
+      "id": 1,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "split": "development",
+        "name": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Sewing Case",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Falcon Blade",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Moon Shield",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Djinn Lamp",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Shield of Valor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Heart Container",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone Armor",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Turtle",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Echoing Battlecry",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stoned",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Regular Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawless Topaz",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Emerald",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Flawed Ruby",
+            "gems": []
+          },
+          {
+            "id": "Star of Courage",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Sapphire",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "group": "run:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "date": "2026-10-21",
+        "rating": 413.954708,
+        "prior_wins": 7,
+        "gem_pool": []
+      },
+      "origin": "cold_insert",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.007680875016376376,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.10346725000999868,
+          "count": 2,
+          "wins": 2.0
+        },
+        {
+          "at_s": 0.4445573330158368,
+          "count": 8,
+          "wins": 3.0
+        }
+      ],
+      "raw_surrogate": 0.030854366719722748,
+      "selection_score": 0.030854366719722748,
+      "outcomes": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        0.4713375796178344,
+        0.5063694267515924,
+        0.8925233644859814,
+        -0.9495412844036697,
+        -0.2358490566037736,
+        -1.0,
+        -0.5887850467289719,
+        -1.0
+      ],
+      "win_rate": 0.375,
+      "mean_margin": -0.2379931271101259
+    },
+    {
+      "id": 2,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "split": "development",
+        "name": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Sewing Case",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Falcon Blade",
+            "gems": [
+              "Chipped Sapphire",
+              "Flawed Ruby"
+            ],
+            "at": [
+              2,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Moon Shield",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Djinn Lamp",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Shield of Valor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Heart Container",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone Armor",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Turtle",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Echoing Battlecry",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stoned",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Regular Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawless Topaz",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Emerald",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Star of Courage",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "group": "run:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "date": "2026-10-21",
+        "rating": 413.954708,
+        "prior_wins": 7,
+        "gem_pool": []
+      },
+      "origin": "empty_socket_fill",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.008292375016026199,
+      "within_budget": true,
+      "status": "returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.10346820799168199,
+          "count": 2,
+          "wins": 1.0
+        },
+        {
+          "at_s": 0.4445589159731753,
+          "count": 8,
+          "wins": 3.0
+        }
+      ],
+      "raw_surrogate": 0.6465702652931213,
+      "selection_score": 0.6465702652931213,
+      "outcomes": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -0.06666666666666667,
+        0.48089171974522293,
+        0.9953271028037384,
+        -0.7889908256880734,
+        0.39490445859872614,
+        -0.47619047619047616,
+        -0.29439252336448596,
+        -1.0
+      ],
+      "win_rate": 0.375,
+      "mean_margin": -0.09438965134525183
+    },
+    {
+      "id": 3,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "split": "development",
+        "name": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Sewing Case",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Falcon Blade",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Moon Shield",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Djinn Lamp",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Shield of Valor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Heart Container",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone Armor",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Turtle",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Echoing Battlecry",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stoned",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawless Topaz",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Emerald",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Regular Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Flawed Ruby",
+            "gems": []
+          },
+          {
+            "id": "Star of Courage",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Sapphire",
+            "gems": []
+          },
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "group": "run:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "date": "2026-10-21",
+        "rating": 413.954708,
+        "prior_wins": 7,
+        "gem_pool": [],
+        "_origin": "cold_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.10493537498405203,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 4,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "split": "development",
+        "name": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Sewing Case",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Moon Shield",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Djinn Lamp",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Shield of Valor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Heart Container",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone Armor",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Turtle",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Echoing Battlecry",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stoned",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Regular Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawless Topaz",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Emerald",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Falcon Blade",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Flawed Ruby",
+            "gems": []
+          },
+          {
+            "id": "Star of Courage",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Sapphire",
+            "gems": []
+          },
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "group": "run:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "date": "2026-10-21",
+        "rating": 413.954708,
+        "prior_wins": 7,
+        "gem_pool": [],
+        "_origin": "cold_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.10528650000924245,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 5,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "split": "development",
+        "name": "run_id:76aef4c5-2bf8-469a-a659-0d016f8f4743:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Sewing Case",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              8
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Falcon Blade",
+            "gems": [
+              "Chipped Sapphire",
+              "Flawed Ruby"
+            ],
+            "at": [
+              2,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Moon Shield",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Djinn Lamp",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Shield of Valor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Heart Container",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone Armor",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Turtle",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Echoing Battlecry",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stoned",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Regular Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawless Topaz",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chipped Topaz",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 90
+          },
+          {
+            "id": "Evil Cap",
+            "gems": [],
+            "at": [
+              6,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Emerald",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Star of Courage",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Chipped Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Box of Riches",
+            "gems": []
+          }
+        ],
+        "group": "run:76aef4c5-2bf8-469a-a659-0d016f8f4743",
+        "date": "2026-10-21",
+        "rating": 413.954708,
+        "prior_wins": 7,
+        "gem_pool": [],
+        "_origin": "cold_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.10562266601482406,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    }
+  ],
+  "events": [
+    {
+      "at_s": 0.10345799999777228,
+      "target": 2,
+      "candidate_ids": [
+        0,
+        1,
+        2
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.444549250009004,
+      "target": 8,
+      "candidate_ids": [
+        1,
+        2,
+        0
+      ],
+      "reason": "completed"
+    }
+  ],
+  "scope": "Complete proposals before static filtering, including duplicate proposals. Partial placements and failed operator attempts returning None are excluded."
+}

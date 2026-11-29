@@ -1,0 +1,53 @@
+{
+  "wall_s": 206.84198808297515,
+  "ai_ratio": 0.11318502664992901,
+  "best_epoch": 6,
+  "val_metrics": {
+    "n_boards": 4949,
+    "wins_mae": 2.4498308218713,
+    "wins_corr": 0.5406495170086897,
+    "r18_auc": 0.7081985989804829,
+    "add_top1_of_16": 0.672628135223555,
+    "add_top3_of_16": 0.8983642311886587,
+    "sell_auc": 0.8671583300162269,
+    "ai_wins_corr": 0.6343295673732966
+  },
+  "sanity_diagnostic": {
+    "master_val_r14p_mean": 0.8215137061973413,
+    "master_val_r14p_n": 180,
+    "v6_conf_alive_last_mean": 0.23091253803835976,
+    "v6_conf_alive_n": 9,
+    "v6_conf_fail_last_mean": 0.15067063023646673,
+    "v6_conf_fail_n": 15
+  },
+  "counterfactuals": {
+    "n_single_weapon_boards": 9,
+    "mean_delta_remove_only_weapon": -0.0012432469262017144,
+    "all_weapon_drops_negative": false,
+    "n_clutter_checks": 4,
+    "mean_delta_remove_clutter": -0.012844409793615341,
+    "clutter_details": [
+      [
+        112521162,
+        2,
+        -0.0029
+      ],
+      [
+        1609460021,
+        2,
+        -0.0011
+      ],
+      [
+        1986670701,
+        4,
+        -0.0412
+      ],
+      [
+        250037054,
+        2,
+        -0.0062
+      ]
+    ]
+  },
+  "checkpoint": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/human_prior/human_prior_v2.pt"
+}

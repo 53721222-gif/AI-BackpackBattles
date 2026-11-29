@@ -1,0 +1,379 @@
+{
+  "schema": 3,
+  "config": {
+    "policy": "output/backpack_ai/checkpoints/layout-policy-round6-best.pt",
+    "value": null,
+    "policy_digest": "5ee93025d39b1b228911b071576abb75b6ddb26a281556191b65d3c5b5ab0978",
+    "value_digest": null,
+    "candidates": 8,
+    "seconds": 20.0,
+    "operations": 512,
+    "seed": 631,
+    "split_digest": "6a5485203ee244755c94a006ad5b6d44ec1c245711908a6d03825eed080ef93a",
+    "training_pool_signature": "18c0d2c04c0cea47f84201864ec8cb35467ff989fbd538205a61535272542313",
+    "fingerprints": {
+      "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+      "rules": "682f59deb80c1eb6ae86723bacd93b2ab0933a89e7f7b81897c264825b996931",
+      "search": "17d93f023f381977a372aa3dd09bc3e717411d703f1d8bd545da39fa2fe283b6",
+      "pipeline": "b1d04e8318c8be87be1ba5c043de56120b12f60246de4d46caa6d04013a78838",
+      "oracle": "550d6a7920d25595116c5af1e8b1c08246af6d34d730d54bc02316cf1bf10a1b"
+    },
+    "train_limit": 2,
+    "validation_limit": 1,
+    "diagnostic": true,
+    "teacher_init": "cold",
+    "protocol": {
+      "schema": 1,
+      "game_version": "1.1.9",
+      "max_simulated_seconds": 180,
+      "event_limit": null,
+      "logging": "canonical-full",
+      "unfinished": "reject",
+      "paired_partial_round": "discard",
+      "oracle_source": "oracle"
+    },
+    "cold_start": true,
+    "validation_cold_start": true
+  },
+  "split_digest": "6a5485203ee244755c94a006ad5b6d44ec1c245711908a6d03825eed080ef93a",
+  "gate": {
+    "passed": true,
+    "original_oracle_passed": true,
+    "fingerprints": {
+      "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+      "rules": "682f59deb80c1eb6ae86723bacd93b2ab0933a89e7f7b81897c264825b996931",
+      "search": "30b861b0c6cb47f0d097c3a74c076840bf3cb1ce8c57aef4024601df6e059b0d",
+      "pipeline": "b1d04e8318c8be87be1ba5c043de56120b12f60246de4d46caa6d04013a78838",
+      "oracle": "550d6a7920d25595116c5af1e8b1c08246af6d34d730d54bc02316cf1bf10a1b"
+    },
+    "evidence": {
+      "timer-gate.json": "5ca5662e16faeb44ce935ab3460cab33d5405f7568f7208ea9859db6d550e8f5",
+      "original-gate.json": "a333dd3d3b1c748bd362423abf1e97f6c6188944ce0e3f0acd7574c4c4a59ff8",
+      "directed-gate.json": "d9f2572d53b5bb54b328fd51b026dcdcf7775c28b093923425df4e1fc8ac0ec4",
+      "oracle-source-gate.json": "a099f20e2293d493f20440430765fbc82f26232d5d7f4bc233c219bf0b50b939",
+      "original-relations-gate.json": "758fbbc130c8636f7fb2fbee05673a600c8cfa7843b6479660faa7f2bb88404b",
+      "predicate-gate.json": "f03f6e37b16c1efdd82613491065b0dae90694455fe1f2c37ca98f342ae732b6",
+      "charge-path-gate.json": "13d0bd9b2425f502cbb4185fd65a02b3088b61f0915ab2893df8b0ffce7e7d9d",
+      "compatibility-gate.json": "df22d8ab3991b5b07928e86e81f1c260f9f83e10206fc9adde826ec3e99ac054"
+    },
+    "scope": "7 original recorder cases across all classes; 240 focused gd/py fights; extracted timer contracts; smoke",
+    "historical_1690_revalidated": false,
+    "round7_relationship_checks_passed": true
+  },
+  "states": [
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:b30eebd1-278f-44f6-bd50-4874daaf9a28",
+      "split": "train",
+      "name": "run_id:b30eebd1-278f-44f6-bd50-4874daaf9a28:r2",
+      "character": "Engineer",
+      "round": 2,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 35,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Goobert",
+          "gems": []
+        },
+        {
+          "id": "Wooden Sword",
+          "gems": []
+        },
+        {
+          "id": "Engineer Box",
+          "gems": []
+        },
+        {
+          "id": "Walrus Tusk",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Blood Amulet",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        }
+      ],
+      "storage": [],
+      "group": "run:run_id:b30eebd1-278f-44f6-bd50-4874daaf9a28"
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2b25cd68-d2d1-4a7e-9881-04a32a991f40",
+      "split": "train",
+      "name": "run_id:2b25cd68-d2d1-4a7e-9881-04a32a991f40:r10",
+      "character": "Engineer",
+      "round": 10,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 150,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "items": [
+        {
+          "id": "Lightning Staff",
+          "gems": [
+            "Corrupted Crystal"
+          ]
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Bazooka",
+          "gems": []
+        },
+        {
+          "id": "Chrome Cube",
+          "gems": []
+        },
+        {
+          "id": "Time Pendant",
+          "gems": []
+        },
+        {
+          "id": "Gold Cube",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Perpetuum Mobile",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Engineer Bag 2",
+          "gems": []
+        },
+        {
+          "id": "Crown",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Plastic Cube",
+          "gems": []
+        },
+        {
+          "id": "Cap of Brilliance",
+          "gems": []
+        },
+        {
+          "id": "Bismuth Cube",
+          "gems": []
+        },
+        {
+          "id": "False Life",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        }
+      ],
+      "storage": [],
+      "group": "run:run_id:2b25cd68-d2d1-4a7e-9881-04a32a991f40"
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:6c4acbb7-a5c0-48f6-b909-d6386c2286bf",
+      "split": "validation",
+      "name": "run_id:6c4acbb7-a5c0-48f6-b909-d6386c2286bf:r5",
+      "character": "Adventurer",
+      "round": 5,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 70,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.078125,
+      "group": "run:run_id:6c4acbb7-a5c0-48f6-b909-d6386c2286bf",
+      "items": [
+        {
+          "id": "Leaf Badge",
+          "gems": []
+        },
+        {
+          "id": "Holdall",
+          "gems": []
+        },
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Shelly",
+          "gems": []
+        },
+        {
+          "id": "Spin to Win",
+          "gems": []
+        },
+        {
+          "id": "Double Axe",
+          "gems": [
+            null,
+            null,
+            "Elephant Rune",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Twine",
+          "gems": []
+        },
+        {
+          "id": "Lucky Piggy",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Snowmaster",
+          "gems": []
+        }
+      ],
+      "storage": []
+    }
+  ],
+  "pool_signature": "c967f6d76b34f7439315c125226224274fb6d4bb777b496630c0e255248dafff"
+}

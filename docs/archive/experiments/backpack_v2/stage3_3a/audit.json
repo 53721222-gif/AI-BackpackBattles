@@ -1,0 +1,42 @@
+{
+  "protected_files": 9653,
+  "old_python_sources": 100,
+  "all_frozen_unchanged": true,
+  "changed": {
+    "sources": [
+      "backpack_v2/shop_runtime.py"
+    ],
+    "protected": []
+  },
+  "allowed_original_binding_patch": {
+    "file": "backpack_v2/shop_runtime.py",
+    "before_sha256": "0e09a56d318680f9d2b6460f9496bc80bc3b99288165c50a5b885cb011f94278",
+    "after_sha256": "4bac6213e94779a4a89afef1116cbc114fb1daf646201b6dd6cfb4b2d1690f73",
+    "original_source": "oracle/Items/Item.gd:3643-3644",
+    "change": "Bind canActivate() to descriptor.canActivate; no item rules or strategy.",
+    "resume_from_update": 32,
+    "completed_training_games_retained": 1024,
+    "failed_batch_updated_optimizer": false
+  },
+  "new_buying_source_unchanged_during_training": true,
+  "source_mismatch": [],
+  "kernel_sha256": "1593d2fff38360f997799df75710c4b70291a1f95a7f361867a32f455e4791e0",
+  "hardcoded_item_string_hits": [],
+  "whole_game_group_overlaps": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "audited_final_run_games": 1944,
+  "audited_actual_fights": 13210,
+  "planned_fusion_groups": 3121,
+  "successful_two": 2477,
+  "successful_three_plus": 30,
+  "errors": [],
+  "no_default_switch": true,
+  "no_silver_training": true,
+  "placement_feedback": false
+}

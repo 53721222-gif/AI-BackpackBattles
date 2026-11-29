@@ -1,0 +1,145 @@
+{
+  "scope": "archived training inventories with cached v3 geometry and fixed active inventory",
+  "R13-18": {
+    "inventories": 40,
+    "candidate_found": 27,
+    "selected": 14,
+    "slot_means": {
+      "v3": 3.325,
+      "guarded": 3.925,
+      "forced": 4.875,
+      "human": 4.425
+    },
+    "guarded vs v3": {
+      "mean": 0.0103515625,
+      "ci95": [
+        0.0029296875,
+        0.018359375
+      ],
+      "runs": 40,
+      "states": 40
+    },
+    "forced vs v3": {
+      "mean": -0.0076171875,
+      "ci95": [
+        -0.0296875,
+        0.009765625
+      ],
+      "runs": 40,
+      "states": 40
+    },
+    "human vs v3": {
+      "mean": 0.1236328125,
+      "ci95": [
+        0.073046875,
+        0.176953125
+      ],
+      "runs": 40,
+      "states": 40
+    },
+    "guarded vs human": {
+      "mean": -0.11328125,
+      "ci95": [
+        -0.166796875,
+        -0.0625
+      ],
+      "runs": 40,
+      "states": 40
+    }
+  },
+  "R16-18": {
+    "inventories": 32,
+    "candidate_found": 23,
+    "selected": 12,
+    "slot_means": {
+      "v3": 3.15625,
+      "guarded": 3.78125,
+      "forced": 4.84375,
+      "human": 4.53125
+    },
+    "guarded vs v3": {
+      "mean": 0.01220703125,
+      "ci95": [
+        0.00341796875,
+        0.02197265625
+      ],
+      "runs": 32,
+      "states": 32
+    },
+    "forced vs v3": {
+      "mean": -0.010498046875,
+      "ci95": [
+        -0.036376953125,
+        0.010986328125
+      ],
+      "runs": 32,
+      "states": 32
+    },
+    "human vs v3": {
+      "mean": 0.13671875,
+      "ci95": [
+        0.074951171875,
+        0.20263671875
+      ],
+      "runs": 32,
+      "states": 32
+    },
+    "guarded vs human": {
+      "mean": -0.12451171875,
+      "ci95": [
+        -0.188720703125,
+        -0.062744140625
+      ],
+      "runs": 32,
+      "states": 32
+    }
+  },
+  "short": {
+    "inventories": 20,
+    "candidate_found": 16,
+    "selected": 7,
+    "slot_means": {
+      "v3": 2.75,
+      "guarded": 3.4,
+      "forced": 5.0,
+      "human": 5.65
+    },
+    "guarded vs v3": {
+      "mean": 0.01484375,
+      "ci95": [
+        0.004296875,
+        0.028515625
+      ],
+      "runs": 20,
+      "states": 20
+    },
+    "forced vs v3": {
+      "mean": -0.022265625,
+      "ci95": [
+        -0.061328125,
+        0.012109375
+      ],
+      "runs": 20,
+      "states": 20
+    },
+    "human vs v3": {
+      "mean": 0.196484375,
+      "ci95": [
+        0.116015625,
+        0.279296875
+      ],
+      "runs": 20,
+      "states": 20
+    },
+    "guarded vs human": {
+      "mean": -0.181640625,
+      "ci95": [
+        -0.2640625,
+        -0.099609375
+      ],
+      "runs": 20,
+      "states": 20
+    }
+  },
+  "max_generation_seconds": 2.3914343749929685
+}

@@ -1,0 +1,19 @@
+{
+  "min_rating": 120.0,
+  "n_runs": 3506,
+  "n_train_runs": 3144,
+  "n_val_runs": 362,
+  "n_train_groups": 3144,
+  "n_val_groups": 362,
+  "n_rounds": 48042,
+  "n_transitions": 44536,
+  "train_r18_rate": 0.2608142493638677,
+  "val_r18_rate": 0.2596685082872928,
+  "audit": {
+    "kept_train": 3144,
+    "below_min_rating": 1456,
+    "kept_val": 362,
+    "decode_error": 219
+  },
+  "source_sha256": "2680bee39e081f765f7ea1d39bb1e3004880e0dfd984e54eb799171ff6eb45eb"
+}

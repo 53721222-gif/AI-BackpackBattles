@@ -327,15 +327,13 @@ class CoreItem(GodotObject):
 		# 故内核物品构造消耗 = 2×BalancedRng.new = 4 步/实例（宝石同，Gem 场景同构）。
 		self.chanceRng = self.ctx.rng.BalancedRng(self.ctx.rng)
 		self.damageRangeRng = self.ctx.rng.BalancedRange(self.ctx.rng)
-		self.chanceRng = self.ctx.rng.BalancedRng(self.ctx.rng)   # 覆盖脚本重绑定：成员初始化器重跑
-		# ★ np25 sceneDepth 面（run784_r13 state 快照定谳）：三层覆盖链
-		#   （Item.tscn → Gem.tscn → <gem>.tscn，如 HawkRune）成员初始化器跑
-		#   sceneDepth 遍——第 3 层的 chanceRng 才是幸存实例（战斗期平衡器状态源）。
-		#   夹具/宿主/引擎描述符早传 sceneDepth（enrich_scene_depth.py，宝石类=3、
-		#   普通物品=2）但内核从未消费 ⇒ 每个宝石类物品装配少 1 抽（run784 五符文
-		#   = 5 抽，第 2 油灯 flicker delay 1.979v0.662 的错位即此所赐）。
-		#   消耗位置 = 第 2 层之后、gemRoll(advance) 之前，与神谕实例化序逐位同构。
-		for _i in _iter(_gd_range(max(0, int(self.descriptor.sceneDepth) - 2))):
+		# ★ np25 sceneDepth 面（run784_r13 state 快照定谳）+ Coins depth=1 修复：
+		#   覆盖脚本重绑定会让成员初始化器整链重跑；无 root script 覆写的场景
+		#   （如 Coins.tscn → Item.tscn，sceneDepth=1）仅跑 1 遍，普通物品（depth=2）
+		#   跑 2 遍，三层覆盖链（Gem.tscn → <gem>.tscn，depth=3）跑 3 遍。
+		#   消耗位置 = 第 1 层之后（第 2..sceneDepth 层）、gemRoll(advance) 之前，
+		#   与神谕实例化序逐位同构。
+		for _i in _iter(_gd_range(max(0, int(self.descriptor.sceneDepth) - 1))):
 			self.chanceRng = self.ctx.rng.BalancedRng(self.ctx.rng)
 		self.baseCooldownOverride = _descriptor.cd
 		for buff in _iter(_R.C("CoreConst").getStacks()):

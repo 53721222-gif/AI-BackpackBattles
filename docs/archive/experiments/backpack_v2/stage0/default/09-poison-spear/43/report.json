@@ -1,0 +1,1533 @@
+{
+  "case_id": "09-poison-spear",
+  "name": "毒矛冰",
+  "seed": 43,
+  "conclusion": "complete_candidates_static_screened",
+  "generated": 420,
+  "generated_in_budget": 420,
+  "geometry_complete": 1,
+  "mechanism_complete": 1,
+  "invalid_complete": [],
+  "complete_status_counts": {
+    "static_screen_rejected": 1
+  },
+  "complete_ids": [
+    210
+  ],
+  "first_complete_s": 14.985326833964791,
+  "returned_geometry": {
+    "passed": false,
+    "checks": [
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Cursed Dagger",
+          "dst": [
+            "Poison Spear",
+            "Darksaber",
+            "Ice Dragon"
+          ],
+          "minimum": 3
+        },
+        "value": 1,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "chain",
+          "src": "Darkest Lotus",
+          "minimum": 1
+        },
+        "value": 0,
+        "passed": false
+      }
+    ],
+    "progress": 0.3333333333333333
+  },
+  "returned_dynamic": {
+    "passed": true,
+    "passes": 0,
+    "fights": 0,
+    "probes": []
+  },
+  "reference_dynamic": {
+    "passed": true,
+    "passes": 0,
+    "fights": 0,
+    "probes": []
+  },
+  "witness_dynamic": {
+    "passed": true,
+    "passes": 0,
+    "fights": 0,
+    "probes": []
+  },
+  "witness_kind": "offline_geometric",
+  "witness_shadow_live_dynamic": null,
+  "feasible_witness_verified": true,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:584ee284-f4b2-445f-975b-6ad39363d07a",
+      "split": "train",
+      "name": "run_id:584ee284-f4b2-445f-975b-6ad39363d07a:r18",
+      "character": "Reaper",
+      "round": 18,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 350,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "items": [
+        {
+          "id": "Relic Case",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            4,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            0,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            0,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            6,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            4,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Potion Belt",
+          "gems": [],
+          "at": [
+            1,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Darkest Lotus",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 180
+        },
+        {
+          "id": "Joker",
+          "gems": [],
+          "at": [
+            4,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "Darkest Lotus",
+          "gems": [],
+          "at": [
+            3,
+            1
+          ],
+          "r": 180
+        },
+        {
+          "id": "Darkest Lotus",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "The Fool",
+          "gems": [],
+          "at": [
+            5,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "The Fool",
+          "gems": [],
+          "at": [
+            4,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Darksaber",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Katana",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Ice Dragon",
+          "gems": [],
+          "at": [
+            3,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Cursed Dagger",
+          "gems": [],
+          "at": [
+            1,
+            4
+          ],
+          "r": 270
+        },
+        {
+          "id": "Strong Heroic Potion",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fly Agaric",
+          "gems": [],
+          "at": [
+            6,
+            7
+          ],
+          "r": 270
+        },
+        {
+          "id": "Fly Agaric",
+          "gems": [],
+          "at": [
+            0,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Flawless Topaz",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Shiny Shell",
+          "gems": [],
+          "at": [
+            6,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Evil Cap",
+          "gems": [],
+          "at": [
+            0,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Emerald",
+          "gems": [],
+          "at": [
+            6,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Emerald",
+          "gems": [],
+          "at": [
+            6,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 180
+        },
+        {
+          "id": "Deck of Cards",
+          "gems": [],
+          "at": [
+            3,
+            4
+          ],
+          "r": 180
+        },
+        {
+          "id": "Joker",
+          "gems": [],
+          "at": [
+            5,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "White-Eyes Blue Dragon",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 90
+        },
+        {
+          "id": "Poison Spear",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Smithing For Dummies",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 270
+        },
+        {
+          "id": "Thornburst",
+          "gems": [],
+          "at": [
+            2,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Crown",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Crown",
+          "gems": [],
+          "at": [
+            2,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stone Helm",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            4,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Flawed Amethyst",
+          "gems": [],
+          "at": [
+            2,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": [],
+          "at": [
+            3,
+            8
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [
+        {
+          "id": "White-Eyes Blue Dragon",
+          "gems": []
+        },
+        {
+          "id": "White-Eyes Blue Dragon",
+          "gems": []
+        },
+        {
+          "id": "White-Eyes Blue Dragon",
+          "gems": []
+        },
+        {
+          "id": "Pocket Sand",
+          "gems": []
+        }
+      ],
+      "group": "run:584ee284-f4b2-445f-975b-6ad39363d07a",
+      "date": "2026-09-24",
+      "rating": 359.482012,
+      "prior_wins": 13,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.022727272727272728,
+    "mean_margin": -0.8812890747535317,
+    "eval_count": 44,
+    "surr_score": 0.8089613914489746,
+    "origin": "star_reclaim",
+    "lns_rounds": 7,
+    "unique_seen": 393,
+    "total_sims": 864,
+    "elapsed_s": 28.567638084001373,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.0
+  },
+  "reference_independent": {
+    "outcomes": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.0546875
+  },
+  "representatives": [
+    {
+      "candidate_id": 210,
+      "status": "static_screen_rejected",
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.0,
+      "delta_pp": 0.0
+    }
+  ],
+  "panel_metadata": {
+    "available_groups": 149,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 0
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:7bbd8a46-63a6-4639-8995-ab95c13432c6:r18",
+      3742088567
+    ],
+    [
+      "run_id:55ca01e4-32a8-459b-8358-10751b0a4575:r18",
+      3742088568
+    ],
+    [
+      "run_id:dff0d3ec-e4b7-4d63-b59f-7586a5050ee5:r18",
+      3742088569
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      3742088570
+    ],
+    [
+      "run_id:20a4cd8a-4c0e-462f-923b-0b9a3395c9a5:r18",
+      3742088571
+    ],
+    [
+      "run_id:707b7802-1975-4727-bafb-cbdc28a22469:r18",
+      3742088572
+    ],
+    [
+      "run_id:707b7802-1975-4727-bafb-cbdc28a22469:r18",
+      3742088573
+    ],
+    [
+      "run_id:30b19956-413f-4b48-bfcc-255c8de78830:r18",
+      3742088574
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      3742088575
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      3742088576
+    ],
+    [
+      "run_id:1c1b3e6e-5a4d-490e-ab3f-227c6ffca99e:r18",
+      3742088577
+    ],
+    [
+      "run_id:15aef5d4-74bf-48cb-95b1-a3c23cbf7415:r18",
+      3742088578
+    ],
+    [
+      "run_id:f722db59-9ecd-4501-be04-f21150a76f8d:r18",
+      3742088579
+    ],
+    [
+      "run_id:972b3dd1-c9c5-493a-9209-7ef400dbc863:r18",
+      3742088580
+    ],
+    [
+      "run_id:30e98257-7615-49a9-9b1d-73d0f669797c:r18",
+      3742088581
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      3742088582
+    ],
+    [
+      "run_id:e95851fd-acf6-46d4-b37c-866ac588af4a:r18",
+      3742088583
+    ],
+    [
+      "run_id:55ca01e4-32a8-459b-8358-10751b0a4575:r18",
+      3742088584
+    ],
+    [
+      "run_id:477ff336-c2c0-4721-94a5-a4bff885cf49:r18",
+      3742088585
+    ],
+    [
+      "run_id:6be59347-252d-479f-8bda-df32bd0a3707:r18",
+      3742088586
+    ],
+    [
+      "run_id:690aadaa-58e5-461a-b2bc-d04b5114cf58:r18",
+      3742088587
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      3742088588
+    ],
+    [
+      "run_id:5045ccd5-e94f-4459-952f-a9bf80d8cf42:r18",
+      3742088589
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      3742088590
+    ],
+    [
+      "run_id:dd522184-225d-46d0-9194-782d7d9909d9:r18",
+      3742088591
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r18",
+      3742088592
+    ],
+    [
+      "run_id:15aef5d4-74bf-48cb-95b1-a3c23cbf7415:r18",
+      3742088593
+    ],
+    [
+      "run_id:3b121bdc-cbe5-4ef8-b46f-51bbf5ce7538:r18",
+      3742088594
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      3742088595
+    ],
+    [
+      "run_id:c45f7bb5-5d68-453d-8aec-e87fd35d153d:r18",
+      3742088596
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      3742088597
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      3742088598
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r18",
+      3742088599
+    ],
+    [
+      "run_id:6be59347-252d-479f-8bda-df32bd0a3707:r18",
+      3742088600
+    ],
+    [
+      "run_id:5525fa2d-ad74-4b32-847b-a5e616dc7b66:r18",
+      3742088601
+    ],
+    [
+      "run_id:64a037b2-ff5c-42b0-884e-543a9ba13620:r18",
+      3742088602
+    ],
+    [
+      "run_id:d7d6c341-3079-4d61-b6f8-d9e4bd973fcf:r18",
+      3742088603
+    ],
+    [
+      "run_id:91e7713a-b49d-4be5-a440-efe417cdcdfe:r18",
+      3742088604
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      3742088605
+    ],
+    [
+      "run_id:0b2f8e69-69f2-49bd-b860-055f3cb9c02b:r18",
+      3742088606
+    ],
+    [
+      "run_id:eadb8661-156b-4006-bc17-89381c0b79a1:r18",
+      3742088607
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      3742088608
+    ],
+    [
+      "run_id:0939b94b-5abf-4a92-91af-05d42a6074f5:r18",
+      3742088609
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      3742088610
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      3742088611
+    ],
+    [
+      "run_id:bdd97528-291d-4985-a363-d6799a89e304:r18",
+      3742088612
+    ],
+    [
+      "run_id:14306dd5-1184-4df4-b058-310943c663f7:r18",
+      3742088613
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r18",
+      3742088614
+    ],
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      3742088615
+    ],
+    [
+      "run_id:30b19956-413f-4b48-bfcc-255c8de78830:r18",
+      3742088616
+    ],
+    [
+      "run_id:555602ea-e612-49a6-93ef-9fda57c15468:r18",
+      3742088617
+    ],
+    [
+      "run_id:e238f0c7-43af-40dd-8273-161c28f10c13:r18",
+      3742088618
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      3742088619
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      3742088620
+    ],
+    [
+      "run_id:7f519d42-6825-49d9-91ab-6caa703c5259:r18",
+      3742088621
+    ],
+    [
+      "run_id:ad64555c-8bcc-4d36-b6d7-1c4b6299e2a0:r18",
+      3742088622
+    ],
+    [
+      "run_id:5525fa2d-ad74-4b32-847b-a5e616dc7b66:r18",
+      3742088623
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      3742088624
+    ],
+    [
+      "run_id:30b19956-413f-4b48-bfcc-255c8de78830:r18",
+      3742088625
+    ],
+    [
+      "run_id:7525f0d1-ad0c-44d3-9003-0d214c55d280:r18",
+      3742088626
+    ],
+    [
+      "run_id:e238f0c7-43af-40dd-8273-161c28f10c13:r18",
+      3742088627
+    ],
+    [
+      "run_id:5045ccd5-e94f-4459-952f-a9bf80d8cf42:r18",
+      3742088628
+    ],
+    [
+      "run_id:184c7bbd-86cf-429f-b3ed-529e3abb4331:r18",
+      3742088629
+    ],
+    [
+      "run_id:14306dd5-1184-4df4-b058-310943c663f7:r18",
+      3742088630
+    ],
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      3742088631
+    ],
+    [
+      "run_id:a161c73d-c442-431a-b8a7-3511321fc4d2:r18",
+      3742088632
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      3742088633
+    ],
+    [
+      "run_id:690aadaa-58e5-461a-b2bc-d04b5114cf58:r18",
+      3742088634
+    ],
+    [
+      "run_id:91e7713a-b49d-4be5-a440-efe417cdcdfe:r18",
+      3742088635
+    ],
+    [
+      "run_id:dd522184-225d-46d0-9194-782d7d9909d9:r18",
+      3742088636
+    ],
+    [
+      "run_id:03a280bd-12eb-4632-a41c-c8fbbf15cfae:r18",
+      3742088637
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      3742088638
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r18",
+      3742088639
+    ],
+    [
+      "run_id:629076aa-39e5-462c-8eb3-975b46f496d9:r18",
+      3742088640
+    ],
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      3742088641
+    ],
+    [
+      "run_id:15aef5d4-74bf-48cb-95b1-a3c23cbf7415:r18",
+      3742088642
+    ],
+    [
+      "run_id:eadb8661-156b-4006-bc17-89381c0b79a1:r18",
+      3742088643
+    ],
+    [
+      "run_id:a161c73d-c442-431a-b8a7-3511321fc4d2:r18",
+      3742088644
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      3742088645
+    ],
+    [
+      "run_id:e95851fd-acf6-46d4-b37c-866ac588af4a:r18",
+      3742088646
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      3742088647
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      3742088648
+    ],
+    [
+      "run_id:99506878-52ae-4481-b608-034e3e147923:r18",
+      3742088649
+    ],
+    [
+      "run_id:22945677-e57f-464d-8bf6-b6f11f659a76:r18",
+      3742088650
+    ],
+    [
+      "run_id:e1fe28ed-825c-4794-8561-355a647d3103:r18",
+      3742088651
+    ],
+    [
+      "run_id:e20fc41e-a8f0-4714-8380-a1d6dac5583d:r18",
+      3742088652
+    ],
+    [
+      "run_id:eadb8661-156b-4006-bc17-89381c0b79a1:r18",
+      3742088653
+    ],
+    [
+      "run_id:e95851fd-acf6-46d4-b37c-866ac588af4a:r18",
+      3742088654
+    ],
+    [
+      "run_id:a431028a-b5d9-4046-8d0e-253d7391e28e:r18",
+      3742088655
+    ],
+    [
+      "run_id:c45f7bb5-5d68-453d-8aec-e87fd35d153d:r18",
+      3742088656
+    ],
+    [
+      "run_id:fbc4b2ae-3b90-4dff-8b2a-3212d6bfde8f:r18",
+      3742088657
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      3742088658
+    ],
+    [
+      "run_id:fec59ef7-2f70-4a26-8c00-67bc43d0ea87:r18",
+      3742088659
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      3742088660
+    ],
+    [
+      "run_id:e95851fd-acf6-46d4-b37c-866ac588af4a:r18",
+      3742088661
+    ],
+    [
+      "run_id:78fbbdbd-b936-4488-8328-598842654ee7:r18",
+      3742088662
+    ],
+    [
+      "run_id:2df88566-4c9f-46d7-a069-f1f70ba5098d:r18",
+      3742088663
+    ],
+    [
+      "run_id:7525f0d1-ad0c-44d3-9003-0d214c55d280:r18",
+      3742088664
+    ],
+    [
+      "run_id:69326312-615e-49d1-8aa6-e5e26b1fe230:r18",
+      3742088665
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r18",
+      3742088666
+    ],
+    [
+      "run_id:7525f0d1-ad0c-44d3-9003-0d214c55d280:r18",
+      3742088667
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r18",
+      3742088668
+    ],
+    [
+      "run_id:20a4cd8a-4c0e-462f-923b-0b9a3395c9a5:r18",
+      3742088669
+    ],
+    [
+      "run_id:4f98ebc8-7979-41a1-90df-8de6fa303b55:r18",
+      3742088670
+    ],
+    [
+      "run_id:f546fbfc-8163-4e77-bad9-f5337a45f085:r18",
+      3742088671
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      3742088672
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r18",
+      3742088673
+    ],
+    [
+      "run_id:8cdc708b-946a-413f-a4f7-0fe59bed1eba:r18",
+      3742088674
+    ],
+    [
+      "run_id:cf71ddbf-48f0-4d99-b4f2-625f039beb5a:r18",
+      3742088675
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r18",
+      3742088676
+    ],
+    [
+      "run_id:eebf6db4-8456-4a74-8a51-a7b948d50680:r18",
+      3742088677
+    ],
+    [
+      "run_id:5525fa2d-ad74-4b32-847b-a5e616dc7b66:r18",
+      3742088678
+    ],
+    [
+      "run_id:f546fbfc-8163-4e77-bad9-f5337a45f085:r18",
+      3742088679
+    ],
+    [
+      "run_id:fbc4b2ae-3b90-4dff-8b2a-3212d6bfde8f:r18",
+      3742088680
+    ],
+    [
+      "run_id:e238f0c7-43af-40dd-8273-161c28f10c13:r18",
+      3742088681
+    ],
+    [
+      "run_id:91e7713a-b49d-4be5-a440-efe417cdcdfe:r18",
+      3742088682
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r18",
+      3742088683
+    ],
+    [
+      "run_id:79b05476-5822-4da0-9716-82ae3540b224:r18",
+      3742088684
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      3742088685
+    ],
+    [
+      "run_id:6be59347-252d-479f-8bda-df32bd0a3707:r18",
+      3742088686
+    ],
+    [
+      "run_id:62fb0c27-5bb8-48f2-9051-96b2e3d3dee7:r18",
+      3742088687
+    ],
+    [
+      "run_id:20523a97-f2c8-4942-936a-86ad85cc3cc6:r18",
+      3742088688
+    ],
+    [
+      "run_id:5525fa2d-ad74-4b32-847b-a5e616dc7b66:r18",
+      3742088689
+    ],
+    [
+      "run_id:9cf9c486-c728-4a96-a508-699cf66d6a88:r18",
+      3742088690
+    ],
+    [
+      "run_id:ffd843e1-3388-43ef-b597-0bf7d8be9473:r18",
+      3742088691
+    ],
+    [
+      "run_id:14306dd5-1184-4df4-b058-310943c663f7:r18",
+      3742088692
+    ],
+    [
+      "run_id:93afdb1f-6e9d-4e6e-b6b7-3139f1b9cf38:r18",
+      3742088693
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r18",
+      3742088694
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:61784093-6989-4d90-a03d-18a8ec1c2e94:r18",
+      4272697304
+    ],
+    [
+      "run_id:3f7695b1-d32f-4fd9-b1b5-a530fd2b0fe0:r18",
+      2622062163
+    ],
+    [
+      "run_id:d17a6dc4-a098-4fa6-aef1-f76894b3ad79:r18",
+      2979322937
+    ]
+  ],
+  "offline_elapsed_s": 9.54258441698039,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

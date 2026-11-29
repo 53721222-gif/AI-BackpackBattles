@@ -1,0 +1,17 @@
+{
+  "source_files_changed": [
+    "engine_wrapper.cpp",
+    "gd_rt.cpp",
+    "gd_rt.hpp",
+    "gen/shards/shard_00.cpp"
+  ],
+  "public_exports_removed": [],
+  "public_exports_added": [
+    "_gd_sim_run_batch_diagnostic"
+  ],
+  "old_public_export_count": 14,
+  "new_public_export_count": 15,
+  "default_live_and_diagnostic_python_unchanged": true,
+  "stage1_invulnerability_generated_unit_unchanged": true,
+  "build_flags_unchanged": true
+}

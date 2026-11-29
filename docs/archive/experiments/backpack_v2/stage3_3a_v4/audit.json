@@ -1,0 +1,38 @@
+{
+  "protected_files": 43751,
+  "old_source_files": 122,
+  "all_protected_unchanged": true,
+  "old_sources_unchanged": true,
+  "kernel_sha256": "1593d2fff38360f997799df75710c4b70291a1f95a7f361867a32f455e4791e0",
+  "groups": {
+    "training": 592,
+    "monitor": 171,
+    "confirmation": 673,
+    "search": 882
+  },
+  "groups_disjoint": true,
+  "actor_frozen_warmup": true,
+  "hardcoded_item_literals": [],
+  "games": 13704,
+  "fights": 187684,
+  "rank_reward_max_error": 0.0,
+  "r18_survivors": {
+    "training": 1503,
+    "confirmation": 16,
+    "monitor": 66,
+    "benchmark": 6,
+    "throughput": 6
+  },
+  "action_audit": {
+    "repeated_switches": 0,
+    "immediate_inverse_pairs": 0,
+    "budget_forced_ends": 264,
+    "economic_cap_rounds": 8017,
+    "switch_cap_rounds": 0,
+    "hard_cap_rounds": 0,
+    "total_actions_ge_12_rounds": 47321
+  },
+  "errors": [],
+  "silver_started": false,
+  "placement_feedback": false
+}

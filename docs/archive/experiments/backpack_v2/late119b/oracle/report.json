@@ -1,0 +1,159 @@
+{
+  "version": "1.1.9b",
+  "script": "f03073d899dc212a8216610bc1a54ddaca5d6d5afb81b689ac6b5dd5b88a2845",
+  "families": {
+    "cards": false,
+    "lightsaber": false,
+    "gems": false
+  },
+  "library": "219130a0f03677606fb65476e19445538d76d4d69d4373cac246b61622c25158",
+  "fixtures_digest": "3b45e0c0cbbcd7975b9921abcf15a57789434b8e932eb1250d6016de6194040b",
+  "cases": [
+    {
+      "name": "cards-connected",
+      "family": "cards",
+      "passed": false,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 2,
+      "native_events": 0,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            101,
+            "Deck of Cards",
+            1,
+            0
+          ]
+        ],
+        "native": []
+      }
+    },
+    {
+      "name": "cards-broken",
+      "family": "cards",
+      "passed": false,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 2,
+      "native_events": 0,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            101,
+            "Deck of Cards",
+            1,
+            0
+          ]
+        ],
+        "native": []
+      }
+    },
+    {
+      "name": "cards-two-decks",
+      "family": "cards",
+      "passed": false,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 4,
+      "native_events": 0,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            101,
+            "Deck of Cards",
+            1,
+            0
+          ]
+        ],
+        "native": []
+      }
+    },
+    {
+      "name": "lightsaber-low-regen",
+      "family": "lightsaber",
+      "passed": false,
+      "oracle_winner": "player",
+      "native_winner": "player",
+      "oracle_events": 59,
+      "native_events": 0,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            1,
+            "Lightsaber",
+            1,
+            1.433333
+          ]
+        ],
+        "native": []
+      }
+    },
+    {
+      "name": "lightsaber-repeat",
+      "family": "lightsaber",
+      "passed": false,
+      "oracle_winner": "player",
+      "native_winner": "player",
+      "oracle_events": 60,
+      "native_events": 0,
+      "first_divergence": {
+        "index": 0,
+        "oracle": [
+          [
+            102,
+            "Lightsaber",
+            1,
+            0
+          ]
+        ],
+        "native": []
+      }
+    },
+    {
+      "name": "gems-weapon",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 0,
+      "native_events": 0,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-armor-empty-first",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 0,
+      "native_events": 0,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-loose",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "opponent",
+      "native_winner": "opponent",
+      "oracle_events": 0,
+      "native_events": 0,
+      "first_divergence": null
+    },
+    {
+      "name": "gems-same-tick",
+      "family": "gems",
+      "passed": true,
+      "oracle_winner": "player",
+      "native_winner": "player",
+      "oracle_events": 0,
+      "native_events": 0,
+      "first_divergence": null
+    }
+  ],
+  "passed": false
+}

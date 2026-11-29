@@ -1,0 +1,1213 @@
+{
+  "schema": 1,
+  "passed": true,
+  "formal_test_used": false,
+  "independently_checked_layout_records": 768,
+  "delivery_complete_source_digest": "fece7dcbeae3815a43a906a086904e8e3f506891b3e857a749c91fa951ad9484",
+  "strength_promotion_passed": false,
+  "experiment_fingerprints": {
+    "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+    "rules": "682f59deb80c1eb6ae86723bacd93b2ab0933a89e7f7b81897c264825b996931",
+    "search": "30b861b0c6cb47f0d097c3a74c076840bf3cb1ce8c57aef4024601df6e059b0d",
+    "pipeline": "faf044408fbe57d33843780ab8def5275d05e2a6cf592a93c9ab9cde3d151bee",
+    "oracle": "550d6a7920d25595116c5af1e8b1c08246af6d34d730d54bc02316cf1bf10a1b"
+  },
+  "release_fingerprints": {
+    "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+    "rules": "682f59deb80c1eb6ae86723bacd93b2ab0933a89e7f7b81897c264825b996931",
+    "search": "30b861b0c6cb47f0d097c3a74c076840bf3cb1ce8c57aef4024601df6e059b0d",
+    "pipeline": "b1d04e8318c8be87be1ba5c043de56120b12f60246de4d46caa6d04013a78838",
+    "oracle": "550d6a7920d25595116c5af1e8b1c08246af6d34d730d54bc02316cf1bf10a1b"
+  },
+  "split_digest": "6a5485203ee244755c94a006ad5b6d44ec1c245711908a6d03825eed080ef93a",
+  "training": {
+    "control": {
+      "epochs": 4,
+      "updates": 3000,
+      "sampling": {
+        "ranked": true,
+        "rank_weights": {
+          "diamond": 1.0,
+          "master": 2.0,
+          "grandmaster": 4.0,
+          "grandma": 8.0
+        },
+        "teacher_fraction": 0,
+        "examples_per_epoch": 24000,
+        "seed": 821,
+        "batch_size": 32,
+        "recovery_weights": [
+          0.25,
+          0.25,
+          0.5
+        ]
+      },
+      "initialization": "5ee93025d39b1b228911b071576abb75b6ddb26a281556191b65d3c5b5ab0978",
+      "kind": "autoregressive-joint-prefix-v4",
+      "best_validation_nll": 1.6223467475446656,
+      "selected_epoch": 4,
+      "sample_counts": {
+        "human/master": 21383,
+        "human/diamond": 65030,
+        "human/grandma": 2651,
+        "human/grandmaster": 6901
+      }
+    },
+    "prefix": {
+      "epochs": 4,
+      "updates": 3000,
+      "sampling": {
+        "ranked": true,
+        "rank_weights": {
+          "diamond": 1.0,
+          "master": 2.0,
+          "grandmaster": 4.0,
+          "grandma": 8.0
+        },
+        "teacher_fraction": 0.25,
+        "examples_per_epoch": 24000,
+        "seed": 821,
+        "batch_size": 32,
+        "recovery_weights": [
+          0.25,
+          0.25,
+          0.5
+        ]
+      },
+      "initialization": "5ee93025d39b1b228911b071576abb75b6ddb26a281556191b65d3c5b5ab0978",
+      "kind": "autoregressive-joint-prefix-v4",
+      "best_validation_nll": 1.7207657257172324,
+      "selected_epoch": 4,
+      "sample_counts": {
+        "human/master": 15812,
+        "human/diamond": 49090,
+        "teacher/grandma": 8991,
+        "human/grandma": 2038,
+        "teacher/diamond": 9180,
+        "human/grandmaster": 5076,
+        "teacher/master": 2489,
+        "teacher/grandmaster": 3304
+      }
+    }
+  },
+  "teacher": {
+    "passed": true,
+    "errors": [],
+    "states": 128,
+    "prefixes": 498,
+    "accepted": 204,
+    "new_target_ratio": 0.40963855421686746,
+    "confirmation_sample_counts": {
+      "64": 420,
+      "61": 3,
+      "43": 7,
+      "25": 1,
+      "23": 1,
+      "27": 2,
+      "36": 3,
+      "32": 2,
+      "56": 3,
+      "41": 4,
+      "44": 1,
+      "51": 3,
+      "52": 1,
+      "31": 2,
+      "34": 3,
+      "42": 2,
+      "58": 1,
+      "47": 2,
+      "40": 2,
+      "35": 6,
+      "50": 1,
+      "45": 2,
+      "63": 1,
+      "49": 4,
+      "38": 2,
+      "37": 1,
+      "29": 2,
+      "46": 5,
+      "55": 2,
+      "33": 2,
+      "30": 2,
+      "28": 1,
+      "39": 3,
+      "60": 1
+    },
+    "student_rollouts": 252,
+    "failures": {
+      "student_could_not_pack": 4
+    },
+    "by_class": {
+      "Engineer": 32,
+      "Ranger": 16,
+      "Reaper": 16,
+      "Berserker": 16,
+      "Pyromancer": 16,
+      "Mage": 16,
+      "Adventurer": 16
+    },
+    "seconds": 11184.140661364829,
+    "formal_test_used": false,
+    "manifest_digest": "dd489ca9a56d5acc1f7d73edd267fe5abfe0152522eadc8a08d3433707708990",
+    "accepted_by_class": {
+      "Engineer": 44,
+      "Ranger": 35,
+      "Reaper": 21,
+      "Berserker": 24,
+      "Pyromancer": 21,
+      "Mage": 33,
+      "Adventurer": 26
+    },
+    "prefixes_by_class": {
+      "Engineer": 128,
+      "Ranger": 62,
+      "Reaper": 64,
+      "Berserker": 64,
+      "Pyromancer": 62,
+      "Mage": 62,
+      "Adventurer": 56
+    },
+    "successful_student_rollouts_by_class": {
+      "Engineer": 64,
+      "Ranger": 32,
+      "Reaper": 32,
+      "Berserker": 32,
+      "Pyromancer": 32,
+      "Mage": 32,
+      "Adventurer": 28
+    },
+    "student_trajectory_success_rate": 0.984375,
+    "battle_counts": {
+      "discovery": 44586,
+      "confirmation": 60342
+    },
+    "prefixes_with_recorded_removals": 0,
+    "core_omission_proxy_top3_on_accepted_pairs": {
+      "student": 0.004901960784313725,
+      "teacher": 0.0
+    }
+  },
+  "decision": {
+    "status": "retain_corrected_round6",
+    "states": 128,
+    "prefix_minus_control": -0.00469970703125,
+    "paired_group_bootstrap_95": [
+      -0.0179443359375,
+      0.0076904296875
+    ],
+    "teacher": {
+      "passed": true,
+      "errors": [],
+      "states": 128,
+      "prefixes": 498,
+      "accepted": 204,
+      "new_target_ratio": 0.40963855421686746,
+      "confirmation_sample_counts": {
+        "64": 420,
+        "61": 3,
+        "43": 7,
+        "25": 1,
+        "23": 1,
+        "27": 2,
+        "36": 3,
+        "32": 2,
+        "56": 3,
+        "41": 4,
+        "44": 1,
+        "51": 3,
+        "52": 1,
+        "31": 2,
+        "34": 3,
+        "42": 2,
+        "58": 1,
+        "47": 2,
+        "40": 2,
+        "35": 6,
+        "50": 1,
+        "45": 2,
+        "63": 1,
+        "49": 4,
+        "38": 2,
+        "37": 1,
+        "29": 2,
+        "46": 5,
+        "55": 2,
+        "33": 2,
+        "30": 2,
+        "28": 1,
+        "39": 3,
+        "60": 1
+      },
+      "student_rollouts": 252,
+      "failures": {
+        "student_could_not_pack": 4
+      },
+      "by_class": {
+        "Engineer": 32,
+        "Ranger": 16,
+        "Reaper": 16,
+        "Berserker": 16,
+        "Pyromancer": 16,
+        "Mage": 16,
+        "Adventurer": 16
+      },
+      "seconds": 11184.140661364829,
+      "formal_test_used": false,
+      "manifest_digest": "dd489ca9a56d5acc1f7d73edd267fe5abfe0152522eadc8a08d3433707708990"
+    },
+    "formal_test_used": false,
+    "validation_run": false
+  },
+  "development": {
+    "baseline": {
+      "win_rate": 0.41961669921875,
+      "human_win_rate": 0.500732421875,
+      "paired_human": {
+        "mean_difference": -0.08111572265625,
+        "group_bootstrap_95": [
+          -0.11004638671875,
+          -0.053466796875
+        ],
+        "groups": 128
+      },
+      "latency": {
+        "p50": 30.07210122900142,
+        "p95": 30.13542061039916
+      }
+    },
+    "control": {
+      "win_rate": 0.42279052734375,
+      "human_win_rate": 0.500732421875,
+      "paired_human": {
+        "mean_difference": -0.07794189453125,
+        "group_bootstrap_95": [
+          -0.10394287109375,
+          -0.05230712890625
+        ],
+        "groups": 128
+      },
+      "latency": {
+        "p50": 30.10012618750625,
+        "p95": 30.120917158012162
+      }
+    },
+    "prefix": {
+      "win_rate": 0.4180908203125,
+      "human_win_rate": 0.500732421875,
+      "paired_human": {
+        "mean_difference": -0.0826416015625,
+        "group_bootstrap_95": [
+          -0.10888671875,
+          -0.0574951171875
+        ],
+        "groups": 128
+      },
+      "latency": {
+        "p50": 29.254111916481634,
+        "p95": 30.116144731359963
+      }
+    }
+  },
+  "comparisons": {
+    "control_minus_baseline": {
+      "states": 128,
+      "difference": 0.003173828125,
+      "group_bootstrap_95": [
+        -0.0107421875,
+        0.01702880859375
+      ]
+    },
+    "prefix_minus_baseline": {
+      "states": 128,
+      "difference": -0.00152587890625,
+      "group_bootstrap_95": [
+        -0.0146484375,
+        0.0113525390625
+      ]
+    },
+    "prefix_minus_control": {
+      "states": 128,
+      "difference": -0.00469970703125,
+      "group_bootstrap_95": [
+        -0.0179443359375,
+        0.0076904296875
+      ]
+    }
+  },
+  "cohorts": {
+    "Adventurer": {
+      "prefix_minus_control": {
+        "states": 20,
+        "difference": -0.0109375,
+        "group_bootstrap_95": [
+          -0.03828125,
+          0.019140625
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 20,
+        "difference": -0.00234375,
+        "group_bootstrap_95": [
+          -0.02265625,
+          0.01953125
+        ]
+      }
+    },
+    "Berserker": {
+      "prefix_minus_control": {
+        "states": 18,
+        "difference": -0.019965277777777776,
+        "group_bootstrap_95": [
+          -0.05381944444444445,
+          0.013888888888888888
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 18,
+        "difference": 0.010850694444444444,
+        "group_bootstrap_95": [
+          -0.019097222222222224,
+          0.046440972222222224
+        ]
+      }
+    },
+    "Engineer": {
+      "prefix_minus_control": {
+        "states": 18,
+        "difference": 0.03125,
+        "group_bootstrap_95": [
+          -0.012152777777777778,
+          0.0759548611111111
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 18,
+        "difference": 0.0234375,
+        "group_bootstrap_95": [
+          -0.016927083333333332,
+          0.07074652777777778
+        ]
+      }
+    },
+    "Mage": {
+      "prefix_minus_control": {
+        "states": 18,
+        "difference": -0.006944444444444444,
+        "group_bootstrap_95": [
+          -0.038628472222222224,
+          0.025173611111111112
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 18,
+        "difference": -0.0008680555555555555,
+        "group_bootstrap_95": [
+          -0.017795138888888888,
+          0.013888888888888888
+        ]
+      }
+    },
+    "Pyromancer": {
+      "prefix_minus_control": {
+        "states": 18,
+        "difference": -0.03125,
+        "group_bootstrap_95": [
+          -0.06336805555555555,
+          -0.004340277777777778
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 18,
+        "difference": -0.044270833333333336,
+        "group_bootstrap_95": [
+          -0.0802951388888889,
+          -0.006944444444444444
+        ]
+      }
+    },
+    "Ranger": {
+      "prefix_minus_control": {
+        "states": 18,
+        "difference": -0.0030381944444444445,
+        "group_bootstrap_95": [
+          -0.033854166666666664,
+          0.024739583333333332
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 18,
+        "difference": -0.015625,
+        "group_bootstrap_95": [
+          -0.05772569444444445,
+          0.024739583333333332
+        ]
+      }
+    },
+    "Reaper": {
+      "prefix_minus_control": {
+        "states": 18,
+        "difference": 0.008680555555555556,
+        "group_bootstrap_95": [
+          -0.023003472222222224,
+          0.0390625
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 18,
+        "difference": 0.018229166666666668,
+        "group_bootstrap_95": [
+          -0.013454861111111112,
+          0.05078125
+        ]
+      }
+    },
+    "R1-6": {
+      "prefix_minus_control": {
+        "states": 43,
+        "difference": -0.0030886627906976743,
+        "group_bootstrap_95": [
+          -0.018531976744186048,
+          0.011991279069767442
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 43,
+        "difference": -0.003633720930232558,
+        "group_bootstrap_95": [
+          -0.0234375,
+          0.013808139534883721
+        ]
+      }
+    },
+    "R7-12": {
+      "prefix_minus_control": {
+        "states": 43,
+        "difference": -0.009629360465116279,
+        "group_bootstrap_95": [
+          -0.030704941860465115,
+          0.011082848837209303
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 43,
+        "difference": 0.0032703488372093025,
+        "group_bootstrap_95": [
+          -0.018713662790697673,
+          0.02688953488372093
+        ]
+      }
+    },
+    "R13-18": {
+      "prefix_minus_control": {
+        "states": 42,
+        "difference": -0.0013020833333333333,
+        "group_bootstrap_95": [
+          -0.029575892857142856,
+          0.026971726190476192
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 42,
+        "difference": -0.00427827380952381,
+        "group_bootstrap_95": [
+          -0.027715773809523808,
+          0.021391369047619048
+        ]
+      }
+    },
+    "Mage_with_ChessPiece": {
+      "prefix_minus_control": {
+        "states": 4,
+        "difference": -0.060546875,
+        "group_bootstrap_95": [
+          -0.126953125,
+          0.015625
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 4,
+        "difference": -0.017578125,
+        "group_bootstrap_95": [
+          -0.0546875,
+          0.01953125
+        ]
+      }
+    },
+    "Mage_without_ChessPiece": {
+      "prefix_minus_control": {
+        "states": 14,
+        "difference": 0.008370535714285714,
+        "group_bootstrap_95": [
+          -0.022321428571428572,
+          0.04296875
+        ]
+      },
+      "prefix_minus_baseline": {
+        "states": 14,
+        "difference": 0.00390625,
+        "group_bootstrap_95": [
+          -0.012834821428571428,
+          0.01953125
+        ]
+      }
+    }
+  },
+  "selected_policy": {
+    "group": "baseline",
+    "source": "output/backpack_ai/checkpoints/layout-policy-round6-best.pt",
+    "path": "output/backpack_ai/round7/layout-policy-round7-best.pt",
+    "sha256": "5ee93025d39b1b228911b071576abb75b6ddb26a281556191b65d3c5b5ab0978"
+  },
+  "scope": "paired simulator development comparison; validation has pretraining/old-teacher exposure; formal test sealed",
+  "online_latency": {
+    "config": {
+      "split_digest": "6a5485203ee244755c94a006ad5b6d44ec1c245711908a6d03825eed080ef93a",
+      "policy_digest": "5ee93025d39b1b228911b071576abb75b6ddb26a281556191b65d3c5b5ab0978",
+      "value_digest": null,
+      "seconds": 28.0,
+      "workers": 4,
+      "states": [
+        "run_id:16c2ee7b-b417-4c75-a784-1393be1100dd:r4",
+        "run_id:18173b28-0a20-401e-9faa-b7af150dac91:r17",
+        "run_id:d9744ff7-648a-4296-be43-a6060d8703d0:r3",
+        "run_id:ff71d4bd-b777-490a-91e1-fd40362fbbdb:r16",
+        "run_id:cf926f86-a0ed-4cc0-b708-299b3b02db06:r1",
+        "run_id:74753528-3805-4373-8167-c1234064b98e:r17",
+        "run_id:c8b7e28b-c3c8-48fd-b558-1d65ff6ee72f:r4",
+        "run_id:e5278cab-965d-4a19-8e35-d29e8bf27ac3:r18",
+        "run_id:a5960cbb-5f20-4791-93be-22e744b95568:r1",
+        "run_id:215d3c22-72f6-40e4-8ea3-3dcb10d5d938:r18",
+        "run_id:5b8de95c-5b65-4dc9-80db-59ca99438c05:r1",
+        "run_id:fcbfe620-e330-43e3-8e09-ba3f27e1133a:r18",
+        "run_id:bffaf800-73bb-481a-a930-1a541b3b8f54:r1",
+        "run_id:fe552516-d4a2-441f-895c-69524be8fb39:r18"
+      ]
+    },
+    "requests": 14,
+    "successful": 14,
+    "all_legal": true,
+    "cli_wall_latency": {
+      "p50": 14.320264125009999,
+      "p95": 22.497276420406706
+    },
+    "solver_latency": {
+      "p50": 13.966044561995659,
+      "p95": 22.142463839142874
+    },
+    "scope": "14 stratified development requests, one early and one late per class; isolated sequential CLI execution; latency diagnostic, not a deployment win-rate evaluation",
+    "rows": [
+      {
+        "name": "run_id:16c2ee7b-b417-4c75-a784-1393be1100dd:r4",
+        "character": "Adventurer",
+        "round": 4,
+        "cli_wall_seconds": 7.770241291989805,
+        "solver_seconds": 7.41774850001093,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/00.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/00.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "751"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/00.result.json"
+      },
+      {
+        "name": "run_id:18173b28-0a20-401e-9faa-b7af150dac91:r17",
+        "character": "Adventurer",
+        "round": 17,
+        "cli_wall_seconds": 21.50001020799391,
+        "solver_seconds": 21.14205341701745,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/01.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/01.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "752"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/01.result.json"
+      },
+      {
+        "name": "run_id:d9744ff7-648a-4296-be43-a6060d8703d0:r3",
+        "character": "Berserker",
+        "round": 3,
+        "cli_wall_seconds": 6.600034500006586,
+        "solver_seconds": 6.2440195830131415,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/02.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/02.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "753"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/02.result.json"
+      },
+      {
+        "name": "run_id:ff71d4bd-b777-490a-91e1-fd40362fbbdb:r16",
+        "character": "Berserker",
+        "round": 16,
+        "cli_wall_seconds": 19.395469417009735,
+        "solver_seconds": 19.041104707983322,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/03.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/03.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "754"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/03.result.json"
+      },
+      {
+        "name": "run_id:cf926f86-a0ed-4cc0-b708-299b3b02db06:r1",
+        "character": "Engineer",
+        "round": 1,
+        "cli_wall_seconds": 4.280277667014161,
+        "solver_seconds": 3.9257481670065317,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/04.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/04.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "755"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/04.result.json"
+      },
+      {
+        "name": "run_id:74753528-3805-4373-8167-c1234064b98e:r17",
+        "character": "Engineer",
+        "round": 17,
+        "cli_wall_seconds": 22.161444916011533,
+        "solver_seconds": 21.80271316599101,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/05.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/05.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "756"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/05.result.json"
+      },
+      {
+        "name": "run_id:c8b7e28b-c3c8-48fd-b558-1d65ff6ee72f:r4",
+        "character": "Mage",
+        "round": 4,
+        "cli_wall_seconds": 9.245058833010262,
+        "solver_seconds": 8.890984416007996,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/06.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/06.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "757"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/06.result.json"
+      },
+      {
+        "name": "run_id:e5278cab-965d-4a19-8e35-d29e8bf27ac3:r18",
+        "character": "Mage",
+        "round": 18,
+        "cli_wall_seconds": 20.36844341599499,
+        "solver_seconds": 20.018338666995987,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/07.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/07.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "758"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/07.result.json"
+      },
+      {
+        "name": "run_id:a5960cbb-5f20-4791-93be-22e744b95568:r1",
+        "character": "Pyromancer",
+        "round": 1,
+        "cli_wall_seconds": 4.222797916008858,
+        "solver_seconds": 3.8719970410165843,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/08.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/08.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "759"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/08.result.json"
+      },
+      {
+        "name": "run_id:215d3c22-72f6-40e4-8ea3-3dcb10d5d938:r18",
+        "character": "Pyromancer",
+        "round": 18,
+        "cli_wall_seconds": 21.335381000011694,
+        "solver_seconds": 20.979384666017722,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/09.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/09.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "760"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/09.result.json"
+      },
+      {
+        "name": "run_id:5b8de95c-5b65-4dc9-80db-59ca99438c05:r1",
+        "character": "Ranger",
+        "round": 1,
+        "cli_wall_seconds": 4.5998781669768505,
+        "solver_seconds": 4.249721500003943,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/10.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/10.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "761"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/10.result.json"
+      },
+      {
+        "name": "run_id:fcbfe620-e330-43e3-8e09-ba3f27e1133a:r18",
+        "character": "Ranger",
+        "round": 18,
+        "cli_wall_seconds": 21.56120062500122,
+        "solver_seconds": 21.20733725000173,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/11.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/11.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "762"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/11.result.json"
+      },
+      {
+        "name": "run_id:bffaf800-73bb-481a-a930-1a541b3b8f54:r1",
+        "character": "Reaper",
+        "round": 1,
+        "cli_wall_seconds": 3.7180406659899745,
+        "solver_seconds": 3.3693981250107754,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/12.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/12.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "763"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/12.result.json"
+      },
+      {
+        "name": "run_id:fe552516-d4a2-441f-895c-69524be8fb39:r18",
+        "character": "Reaper",
+        "round": 18,
+        "cli_wall_seconds": 23.120963499997742,
+        "solver_seconds": 22.77342937499634,
+        "confirmation_fights": 64,
+        "selection_fights": 184,
+        "legal": true,
+        "inventory_conserved": true,
+        "command": [
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/.venv-backpack-ai/bin/python",
+          "-m",
+          "backpack_ai",
+          "solve",
+          "--input",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/13.input.json",
+          "--output",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/13.result.json",
+          "--checkpoint",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/layout-policy-round7-best.pt",
+          "--opponents",
+          "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/online-opponents.json",
+          "--time-budget",
+          "28.0",
+          "--combat-workers",
+          "4",
+          "--seed",
+          "764"
+        ],
+        "result": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/online-latency.requests/13.result.json"
+      }
+    ]
+  },
+  "diagnostics": {
+    "storage": {
+      "states": 28,
+      "same_training_weights": true,
+      "comparisons": {
+        "control_storage_minus_legacy": {
+          "states": 28,
+          "difference": -0.021763392857142856,
+          "group_bootstrap_95": [
+            -0.048828125,
+            0.0033482142857142855
+          ]
+        },
+        "prefix_storage_minus_legacy": {
+          "states": 28,
+          "difference": -0.004743303571428571,
+          "group_bootstrap_95": [
+            -0.044642857142857144,
+            0.028738839285714284
+          ]
+        },
+        "prefix_storage_minus_control_storage": {
+          "states": 28,
+          "difference": -0.00027901785714285713,
+          "group_bootstrap_95": [
+            -0.04213169642857143,
+            0.03236607142857143
+          ]
+        },
+        "prefix_storage_minus_baseline": {
+          "states": 28,
+          "difference": -0.022042410714285716,
+          "group_bootstrap_95": [
+            -0.054966517857142856,
+            0.006138392857142857
+          ]
+        }
+      },
+      "win_rates": {
+        "control": 0.38002232142857145,
+        "prefix": 0.37974330357142855
+      },
+      "formal_test_used": false,
+      "scope": "secondary decoder diagnostic; no validation promotion from a 28-inventory result"
+    },
+    "pool": {
+      "states": 28,
+      "source_report": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/development-baseline-28.json",
+      "screening_fights_per_candidate": 32,
+      "independent_confirmation_fights": 64,
+      "fixed_work": true,
+      "comparisons": {
+        "pool_selected - incumbent": {
+          "mean_difference": 0.0,
+          "group_bootstrap_95": [
+            -0.023995535714285716,
+            0.020647321428571428
+          ]
+        },
+        "pool_selected - human": {
+          "mean_difference": -0.06473214285714286,
+          "group_bootstrap_95": [
+            -0.12555803571428573,
+            -0.010044642857142858
+          ]
+        },
+        "incumbent - geometry_selected": {
+          "mean_difference": 0.026785714285714284,
+          "group_bootstrap_95": [
+            0.006138392857142857,
+            0.05189732142857143
+          ]
+        }
+      },
+      "scope": "development diagnosis; pool winner selected on screening then measured on independent holdout; no test or training labels",
+      "paired": {}
+    },
+    "legacy_value": {
+      "source_report": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/development-baseline-28.json",
+      "source_diagnostic": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/pool-diagnostic-28.json",
+      "checkpoint": "output/backpack_ai/checkpoints/value-round6.pt",
+      "checkpoint_sha256": "0a0dc913bdf1e6f23ee6953b69b8d4d33a56208773f37feae6edecb812c0d60a",
+      "states": 28,
+      "comparisons": {
+        "value_selected - incumbent": {
+          "mean_difference": -0.08258928571428571,
+          "group_bootstrap_95": [
+            -0.12946428571428573,
+            -0.041294642857142856
+          ]
+        },
+        "value_selected - geometry_selected": {
+          "mean_difference": -0.05580357142857143,
+          "group_bootstrap_95": [
+            -0.10491071428571429,
+            -0.010044642857142858
+          ]
+        },
+        "value_selected - human": {
+          "mean_difference": -0.14732142857142858,
+          "group_bootstrap_95": [
+            -0.22935267857142858,
+            -0.07756696428571429
+          ]
+        },
+        "value_selected - pool_selected": {
+          "mean_difference": -0.08258928571428571,
+          "group_bootstrap_95": [
+            -0.12834821428571427,
+            -0.04352678571428571
+          ]
+        }
+      },
+      "paired": {},
+      "scope": "value-only selection on a fixed cold candidate pool; same independent holdout as pool diagnostic; no fight outcomes used to choose the value selection"
+    },
+    "generation": {
+      "baseline": {
+        "winner_families": {
+          "heuristic": 85,
+          "policy": 42,
+          "random": 1
+        },
+        "contender_families": {
+          "heuristic": 556,
+          "policy": 423,
+          "random": 45
+        },
+        "mean_final_candidates": 8,
+        "mean_legal_candidates": 374.4765625,
+        "mean_operations": 406.71875
+      },
+      "control": {
+        "winner_families": {
+          "random": 5,
+          "heuristic": 77,
+          "policy": 46
+        },
+        "contender_families": {
+          "random": 41,
+          "policy": 415,
+          "heuristic": 568
+        },
+        "mean_final_candidates": 8,
+        "mean_legal_candidates": 357.65625,
+        "mean_operations": 389.2109375
+      },
+      "prefix": {
+        "winner_families": {
+          "policy": 36,
+          "heuristic": 91,
+          "random": 1
+        },
+        "contender_families": {
+          "heuristic": 579,
+          "policy": 412,
+          "random": 33
+        },
+        "mean_final_candidates": 8,
+        "mean_legal_candidates": 375.59375,
+        "mean_operations": 409.78125
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "mode": "exam",
+  "budget_s": 28,
+  "confirmation_fights": 128,
+  "seeds": [
+    17
+  ],
+  "workers": 2,
+  "threads": 4,
+  "torch_threads": 1,
+  "device": "cpu",
+  "sources": {
+    "backpack_v2/resource_repair.py": "c9a8012a8f1a5ed850958ab1438e846416425275c483724cc929dd2a20da0c8a",
+    "backpack_v2/solver.py": "b838f1da9e090009834809b428f43afb33afebf80beb331b8f7d268bda2cbf04",
+    "backpack_v2/lns.py": "1ade30a6bdc0038dd1a27130ff0fbfc88ac6a3cfc270c54c9a8d0f11dd8fde8d",
+    "backpack_v2/stage2_evaluate.py": "42aa93487a80f147ede3869e0e437c990f05d8adbb59a4aa3d94352c7b452665",
+    "backpack_v2/semantics.py": "5e9722bd36e3bc2a193acb926d5733ff9491c4ab28ace7da26e415784ef8c986",
+    "output/backpack_v2/stage1/resource-profiles.json": "a18b05136f955536df9a0c9a7f44a23c04d2db87864a7775b8e2185826964c73",
+    "native_sim/libgdcore.dylib": "31d85d77ac909d5b2350a0ef7bcbc2e51573a3c0e01f644153d7e850e67f0ab7",
+    "output/backpack_v2/checkpoints/surrogate_v4_best.pt": "9b4161fcd7d50d69dbde8cdbe553e59aaf44a78706eed5950915a116459cf3d9",
+    "output/backpack_v2/checkpoints/policy_v4.pt": "9794bd76e5a0dee1aa8d6901d40c75183bcb7cbdee98f228ed39e8b3c57f656a"
+  },
+  "formal_holdout_used": false,
+  "groups": [
+    "run:b1048d57-f900-4037-94e8-c0e2a942cbba",
+    "run:fe4ee31a-e1e2-4970-a383-15bc1f42c15e",
+    "run:b85d6200-9940-4523-adcb-d1ca5ead5c31",
+    "run:1dc7e392-c962-49dd-b626-20873a895852",
+    "run:9dec5483-f904-4265-a79f-4f55c2fb3954",
+    "run:40a1ba40-8995-418f-886f-e2cd683fc4ac",
+    "run:43de12a6-4785-45ff-9e0a-d23db1a109a4",
+    "run:d7580608-09a9-4415-9b31-edd48074f94c",
+    "run:584ee284-f4b2-445f-975b-6ad39363d07a",
+    "run:a0521a35-1aa1-40ad-954a-a54f6bd61c52"
+  ],
+  "note": "Both arms same CPU resources and wall budget; frozen v4 weights, method v3, corrected live mode. Original-family candidates remain in the shared native race."
+}

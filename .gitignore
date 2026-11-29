@@ -1,5 +1,6 @@
 # ============ Python ============
 __pycache__/
+.venv-backpack-ai/
 *.py[cod]
 *$py.class
 
@@ -51,7 +52,7 @@ decompiled_full/**/*.gdc
 # 含 output/oracle/expand/（扩样语料/重放/对齐账本）、output/_expand/（取证窗口/
 # 裸流对位产物）、output/_recovery/（godot 日志）——全部可由 verify_oracle.py
 # 与 tools/_np51_* 工具重新生成。
-output/
+# 保留清理后的模型、必要运行数据与最新评测结果
 
 # ============ 备份文件 ============
 *.bak*
@@ -112,3 +113,19 @@ gd_core_test/gd_core_items/
 /停止采集.bat
 /gd_core_test/_BusProbe.gd
 /gd_core_test/dump_run_cache.gd
+
+# 本地环境、宿主二进制和运行临时产物
+/work/
+/native_sim/obj/
+*.log
+*.pem
+.env
+.env.*
+!.env.example
+*.key
+# 原始真人记录留在本地；模型与运行所需的派生数据随项目同步
+/human_masters/
+/shards/*.bin
+/oracle/.import/
+/oracle/.godot/
+/web_tool/bin/

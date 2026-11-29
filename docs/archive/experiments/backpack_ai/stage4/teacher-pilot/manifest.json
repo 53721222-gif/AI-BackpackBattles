@@ -1,0 +1,5960 @@
+{
+  "schema": 3,
+  "config": {
+    "policy": "output/backpack_ai/checkpoints/repair-policy-stage4.pt",
+    "value": null,
+    "policy_digest": "64a1499565a9941eceb13c1f65fdfa3a21957d5dc9e4112ad2d5082c90db2991",
+    "value_digest": null,
+    "candidates": 8,
+    "seconds": 120.0,
+    "operations": 128,
+    "seed": 611,
+    "split_digest": "e8edaea0f66d318600a3a3fdfd465ccdb61982d90c6268d5d443bbe58d10e3c1",
+    "fingerprints": {
+      "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+      "rules": "263657263fc1f64516c6d8e6f9ca3c7e90887b23bdaf752f5010d0c8a9cda8d9",
+      "search": "21a216bd097921277b92da864fc3d1c5f4cb2d112771b2d728987c9150d82345"
+    },
+    "train_limit": 32,
+    "validation_limit": 8,
+    "cold_start": true
+  },
+  "split_digest": "e8edaea0f66d318600a3a3fdfd465ccdb61982d90c6268d5d443bbe58d10e3c1",
+  "gate": {
+    "passed": true,
+    "original_oracle_passed": true,
+    "fingerprints": {
+      "items": "6fcde1de130ed0b20a07d0a986f47763315258caa96567b09961557f211cbcf3",
+      "rules": "263657263fc1f64516c6d8e6f9ca3c7e90887b23bdaf752f5010d0c8a9cda8d9",
+      "search": "21a216bd097921277b92da864fc3d1c5f4cb2d112771b2d728987c9150d82345"
+    },
+    "evidence": {
+      "timer-gate.json": "5ca5662e16faeb44ce935ab3460cab33d5405f7568f7208ea9859db6d550e8f5",
+      "original-gate.json": "8d3ff3174ff6466d0cc68f3d8e3e9c72b9103a06f02da4a6a1b282118d6db4fa",
+      "directed-gate.json": "c066f8f0d34fdbffe4998064ce75f65dcd4744ac1345ca5f61fda7c375739986"
+    },
+    "scope": "7 original recorder cases across all classes; 210 focused gd/py fights; extracted timer contracts; smoke",
+    "historical_1690_revalidated": false
+  },
+  "states": [
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:4c215028-40e2-4501-a1ce-f96943ee8aaf",
+      "split": "train",
+      "name": "run_id:4c215028-40e2-4501-a1ce-f96943ee8aaf:r4",
+      "character": "Adventurer",
+      "round": 4,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 55,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 21.796875,
+      "group": "run:run_id:4c215028-40e2-4501-a1ce-f96943ee8aaf",
+      "items": [
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag L",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag S",
+          "gems": []
+        },
+        {
+          "id": "Smithing For Dummies",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Bow and Arrow",
+          "gems": [
+            "Flawed Ruby"
+          ]
+        },
+        {
+          "id": "Wooden Sword",
+          "gems": [
+            "Chipped Ruby"
+          ]
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Piggy of Riches",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Chipped Ruby",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": []
+        },
+        {
+          "id": "Oil Lamp",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:eddec209-06fc-4967-9ee5-459f8a6a8f07",
+      "split": "train",
+      "name": "run_id:eddec209-06fc-4967-9ee5-459f8a6a8f07:r9",
+      "character": "Adventurer",
+      "round": 9,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 130,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "pool_weight": 19.890625,
+      "group": "run:run_id:eddec209-06fc-4967-9ee5-459f8a6a8f07",
+      "items": [
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Pot",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Carrot",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Snow Stick",
+          "gems": [
+            "Regular Sapphire"
+          ]
+        },
+        {
+          "id": "Goobling",
+          "gems": []
+        },
+        {
+          "id": "Shelly",
+          "gems": []
+        },
+        {
+          "id": "Goobling",
+          "gems": []
+        },
+        {
+          "id": "Slime Time",
+          "gems": []
+        },
+        {
+          "id": "Goobling",
+          "gems": []
+        },
+        {
+          "id": "Lump of Coal",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag S",
+          "gems": []
+        },
+        {
+          "id": "Frog Prince",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag S",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Cupcake",
+          "gems": []
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": []
+        },
+        {
+          "id": "Rainbow Badge",
+          "gems": []
+        },
+        {
+          "id": "Ukulele",
+          "gems": []
+        },
+        {
+          "id": "Chili Pepper",
+          "gems": []
+        },
+        {
+          "id": "Cupcake",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:acc33c7d-7187-4ea0-829f-aada07a61445",
+      "split": "train",
+      "name": "run_id:acc33c7d-7187-4ea0-829f-aada07a61445:r13",
+      "character": "Adventurer",
+      "round": 13,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 210,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:acc33c7d-7187-4ea0-829f-aada07a61445",
+      "items": [
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag J",
+          "gems": []
+        },
+        {
+          "id": "Fire Shelly",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Rat",
+          "gems": []
+        },
+        {
+          "id": "Slice of Toast",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Power Puppy",
+          "gems": []
+        },
+        {
+          "id": "False Life",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Slice of Toast",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Chipped Sapphire",
+          "gems": []
+        },
+        {
+          "id": "Book of Ice",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag L",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag J",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Ukulele",
+          "gems": []
+        },
+        {
+          "id": "Dragonscale Armor",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag T",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Double Axe",
+          "gems": [
+            "Badger Rune",
+            "Flawless Ruby",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "Bloody Dagger",
+          "gems": []
+        },
+        {
+          "id": "Manathirst",
+          "gems": []
+        },
+        {
+          "id": "Acorn Collar",
+          "gems": []
+        },
+        {
+          "id": "Stone Shoes",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Steel",
+          "gems": []
+        },
+        {
+          "id": "Flawed Topaz",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Book of Light",
+          "gems": []
+        },
+        {
+          "id": "Enchanted Weapons",
+          "gems": []
+        },
+        {
+          "id": "Flawed Sapphire",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Ice Flower",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:f832e894-ee3a-4eb2-809b-7c45b7cf63cd",
+      "split": "train",
+      "name": "run_id:f832e894-ee3a-4eb2-809b-7c45b7cf63cd:r5",
+      "character": "Berserker",
+      "round": 5,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 70,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 15.765625,
+      "group": "run:run_id:f832e894-ee3a-4eb2-809b-7c45b7cf63cd",
+      "items": [
+        {
+          "id": "Toolbox",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Claws of Attack",
+          "gems": []
+        },
+        {
+          "id": "Torch",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Shepherds Crook",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:f703eb58-531a-454c-a644-72735b790701",
+      "split": "train",
+      "name": "run_id:f703eb58-531a-454c-a644-72735b790701:r12",
+      "character": "Berserker",
+      "round": 12,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 190,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:f703eb58-531a-454c-a644-72735b790701",
+      "items": [
+        {
+          "id": "Hammer",
+          "gems": []
+        },
+        {
+          "id": "Brass Knuckles",
+          "gems": []
+        },
+        {
+          "id": "Whetstone3",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": []
+        },
+        {
+          "id": "Dragon Claws",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Toolbox",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Thornburst",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Time Pendant",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Strong Heroic Potion",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Blood Amulet",
+          "gems": []
+        },
+        {
+          "id": "Enchanted Weapons",
+          "gems": []
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": []
+        },
+        {
+          "id": "Evil Cap",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Ruby Egg",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:633d0967-b2f8-41e4-8422-f81108024e68",
+      "split": "train",
+      "name": "run_id:633d0967-b2f8-41e4-8422-f81108024e68:r14",
+      "character": "Berserker",
+      "round": 14,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 230,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 8.0,
+      "class_modifiers": {
+        "stamina": 8.0
+      },
+      "pool_weight": 8.765625,
+      "group": "run:run_id:633d0967-b2f8-41e4-8422-f81108024e68",
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Berserker Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Eggscalibur",
+          "gems": []
+        },
+        {
+          "id": "Deer Totem",
+          "gems": []
+        },
+        {
+          "id": "Pine Protector",
+          "gems": []
+        },
+        {
+          "id": "Carrot",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Squirrel Archer",
+          "gems": []
+        },
+        {
+          "id": "Jynx torquilla",
+          "gems": []
+        },
+        {
+          "id": "Carrot",
+          "gems": []
+        },
+        {
+          "id": "Pineapple",
+          "gems": []
+        },
+        {
+          "id": "Leaf Badge",
+          "gems": []
+        },
+        {
+          "id": "Mana Mastery",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Paradise Birb",
+          "gems": []
+        },
+        {
+          "id": "Lucky Piggy",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Steel",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Cheese",
+          "gems": []
+        },
+        {
+          "id": "Rainbow Orb",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:0d6464a6-1c42-4045-87e3-10b2f16f185a",
+      "split": "train",
+      "name": "run_id:0d6464a6-1c42-4045-87e3-10b2f16f185a:r2",
+      "character": "Engineer",
+      "round": 2,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 35,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.078125,
+      "group": "run:run_id:0d6464a6-1c42-4045-87e3-10b2f16f185a",
+      "items": [
+        {
+          "id": "Engineer Box",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Pan",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Wooden Buckler",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:3d1906b4-9a31-4672-897a-78ab3e0916d6",
+      "split": "train",
+      "name": "run_id:3d1906b4-9a31-4672-897a-78ab3e0916d6:r7",
+      "character": "Engineer",
+      "round": 7,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 100,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 16.609375,
+      "group": "run:run_id:3d1906b4-9a31-4672-897a-78ab3e0916d6",
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Engineer Box",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Eggscalibur",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Spicy Banana",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Falcon Blade",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Evil Cap",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:00d6f762-7f86-47f8-89fc-d3251d1f90e4",
+      "split": "train",
+      "name": "run_id:00d6f762-7f86-47f8-89fc-d3251d1f90e4:r13",
+      "character": "Engineer",
+      "round": 13,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 210,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 11.703125,
+      "group": "run:run_id:00d6f762-7f86-47f8-89fc-d3251d1f90e4",
+      "items": [
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Holy Spear",
+          "gems": [
+            "Burning Coal",
+            "Chipped Topaz"
+          ]
+        },
+        {
+          "id": "Stone Gloves",
+          "gems": []
+        },
+        {
+          "id": "Stone Gloves",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Bazooka",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Engineer Bag 2",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Strong Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Mana Mastery",
+          "gems": []
+        },
+        {
+          "id": "Heart Container",
+          "gems": []
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Chrome Cube",
+          "gems": []
+        },
+        {
+          "id": "Gold Cube",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Angel Crystal",
+          "gems": []
+        },
+        {
+          "id": "Crown",
+          "gems": []
+        },
+        {
+          "id": "Plastic Cube",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Bismuth Cube",
+          "gems": []
+        },
+        {
+          "id": "Heavy Drinking",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:56e4f9e4-97c5-42fb-8bed-309c1956870a",
+      "split": "train",
+      "name": "run_id:56e4f9e4-97c5-42fb-8bed-309c1956870a:r2",
+      "character": "Mage",
+      "round": 2,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 35,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 16.953125,
+      "group": "run:run_id:56e4f9e4-97c5-42fb-8bed-309c1956870a",
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Scholar Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Pan",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Alchemy",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Hero Sword",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Book of Basics",
+          "gems": []
+        },
+        {
+          "id": "Book of Ice",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:d0891d40-63de-4393-a3f3-fe74f3431586",
+      "split": "train",
+      "name": "run_id:d0891d40-63de-4393-a3f3-fe74f3431586:r7",
+      "character": "Mage",
+      "round": 7,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 100,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.015625,
+      "group": "run:run_id:d0891d40-63de-4393-a3f3-fe74f3431586",
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Book of Basics",
+          "gems": []
+        },
+        {
+          "id": "Spell Scroll Light",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Scholar Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Shield of Valor",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Rib Saw Blade",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Shell Totem",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Piggy Pinata",
+          "gems": []
+        },
+        {
+          "id": "Strong Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Spell Scroll Dark",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:0c47f8cb-bcc9-49ba-a5f8-b0144b530918",
+      "split": "train",
+      "name": "run_id:0c47f8cb-bcc9-49ba-a5f8-b0144b530918:r18",
+      "character": "Mage",
+      "round": 18,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 350,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 10.0,
+      "class_modifiers": {
+        "stamina": 10.0
+      },
+      "pool_weight": 5.234375,
+      "group": "run:run_id:0c47f8cb-bcc9-49ba-a5f8-b0144b530918",
+      "items": [
+        {
+          "id": "Scholar Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Eggscalibur",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Snowcake",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "False Life",
+          "gems": []
+        },
+        {
+          "id": "Platin Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Time Pendant",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Paradise Birb",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Investment Opportunity",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Ruby Whelp",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Cupcake",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Ruby Egg",
+          "gems": []
+        },
+        {
+          "id": "Owl Spirit",
+          "gems": []
+        },
+        {
+          "id": "Owl Spirit",
+          "gems": []
+        },
+        {
+          "id": "Spirit Bells",
+          "gems": []
+        },
+        {
+          "id": "Fancy Fencing Rapier",
+          "gems": []
+        },
+        {
+          "id": "Oil Lamp",
+          "gems": []
+        },
+        {
+          "id": "Book of Darkness",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": [
+            "Corrupted Crystal"
+          ]
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Shelly",
+          "gems": []
+        },
+        {
+          "id": "Badger Spirit",
+          "gems": []
+        },
+        {
+          "id": "Amulet of the Wild",
+          "gems": []
+        },
+        {
+          "id": "Sandbag",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Fortune",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2a3c9d86-a34f-4f8d-b1ab-f96214ca138a",
+      "split": "train",
+      "name": "run_id:2a3c9d86-a34f-4f8d-b1ab-f96214ca138a:r3",
+      "character": "Pyromancer",
+      "round": 3,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 45,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 26.296875,
+      "group": "run:run_id:2a3c9d86-a34f-4f8d-b1ab-f96214ca138a",
+      "items": [
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Pandamonium",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Chipped Ruby",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Light",
+          "gems": []
+        },
+        {
+          "id": "Chipped Ruby",
+          "gems": []
+        },
+        {
+          "id": "Shell Totem",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Knife to Meet You",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Portable Altar",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:b65ea794-65aa-436d-99cb-af3a4c49b025",
+      "split": "train",
+      "name": "run_id:b65ea794-65aa-436d-99cb-af3a4c49b025:r8",
+      "character": "Pyromancer",
+      "round": 8,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 115,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 1.21875,
+      "group": "run:run_id:b65ea794-65aa-436d-99cb-af3a4c49b025",
+      "items": [
+        {
+          "id": "Fire Pit",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Burning Blade",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Dancing Dragon",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Spicy Banana",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Friendly Fire",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Draconic Orb",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Chili Pepper",
+          "gems": []
+        },
+        {
+          "id": "Customer Card",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:48797fd9-ffe6-4a5c-aba6-914324291507",
+      "split": "train",
+      "name": "run_id:48797fd9-ffe6-4a5c-aba6-914324291507:r16",
+      "character": "Pyromancer",
+      "round": 16,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 290,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 8.0,
+      "class_modifiers": {
+        "stamina": 8.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:48797fd9-ffe6-4a5c-aba6-914324291507",
+      "items": [
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Portable Altar",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Flawless Topaz",
+          "gems": []
+        },
+        {
+          "id": "Dancing Dragon",
+          "gems": [
+            "Flawed Sapphire",
+            "Chipped Sapphire"
+          ]
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Book of Nature",
+          "gems": []
+        },
+        {
+          "id": "Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Forging Hammer",
+          "gems": [
+            "Chipped Emerald"
+          ]
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Platin Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Cupcake",
+          "gems": []
+        },
+        {
+          "id": "Fanfare",
+          "gems": []
+        },
+        {
+          "id": "Friendly Fire",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Death Lotus",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Crown",
+          "gems": []
+        },
+        {
+          "id": "Rainbow Badge",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Snowcake",
+          "gems": []
+        },
+        {
+          "id": "Cthulhu",
+          "gems": []
+        },
+        {
+          "id": "Dragonskin Boots",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Uniquely Unique",
+          "gems": []
+        },
+        {
+          "id": "Book of Light",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Mana Mastery",
+          "gems": []
+        },
+        {
+          "id": "Rainbow Orb",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:6b53923e-7fb0-4afb-91c8-1f8d16526181",
+      "split": "train",
+      "name": "run_id:6b53923e-7fb0-4afb-91c8-1f8d16526181:r6",
+      "character": "Ranger",
+      "round": 6,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 85,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 8.0,
+      "class_modifiers": {
+        "stamina": 8.0
+      },
+      "pool_weight": 30.046875,
+      "group": "run:run_id:6b53923e-7fb0-4afb-91c8-1f8d16526181",
+      "items": [
+        {
+          "id": "Ranger Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Shortbow",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Magic Staff",
+          "gems": [
+            "Chipped Ruby"
+          ]
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Leather Armor",
+          "gems": []
+        },
+        {
+          "id": "Spicy Banana",
+          "gems": []
+        },
+        {
+          "id": "Box of Riches",
+          "gems": []
+        },
+        {
+          "id": "Health Potion",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2452ceb3-2999-4bf2-849b-bcab96a65d0f",
+      "split": "train",
+      "name": "run_id:2452ceb3-2999-4bf2-849b-bcab96a65d0f:r12",
+      "character": "Ranger",
+      "round": 12,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 190,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 8.0,
+      "class_modifiers": {
+        "stamina": 8.0
+      },
+      "pool_weight": 1.015625,
+      "group": "run:run_id:2452ceb3-2999-4bf2-849b-bcab96a65d0f",
+      "items": [
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "King Goobert",
+          "gems": [
+            "Flawed Emerald",
+            "Flawless Emerald"
+          ]
+        },
+        {
+          "id": "Ranger Bag",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Snow Stick",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Shelly",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Girl Power",
+          "gems": []
+        },
+        {
+          "id": "Evil Cap",
+          "gems": [
+            "Chipped Amethyst"
+          ]
+        },
+        {
+          "id": "Snowmaster",
+          "gems": []
+        },
+        {
+          "id": "Snowmaster",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Bowl of Treats",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Agility",
+          "gems": []
+        },
+        {
+          "id": "Box of Riches",
+          "gems": []
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": []
+        },
+        {
+          "id": "Bagtacular",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2593bd0c-1d6b-4330-a702-bee1435be342",
+      "split": "train",
+      "name": "run_id:2593bd0c-1d6b-4330-a702-bee1435be342:r13",
+      "character": "Ranger",
+      "round": 13,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 210,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:2593bd0c-1d6b-4330-a702-bee1435be342",
+      "items": [
+        {
+          "id": "Vineweave Basket",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Flute",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Claws of Attack",
+          "gems": [
+            "Chipped Sapphire"
+          ]
+        },
+        {
+          "id": "Claws of Attack",
+          "gems": [
+            "Chipped Topaz"
+          ]
+        },
+        {
+          "id": "Poison Ivy",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Poison Shortbow",
+          "gems": [
+            "Chipped Sapphire"
+          ]
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Lucky Bow",
+          "gems": [
+            "Chipped Ruby"
+          ]
+        },
+        {
+          "id": "Buy the Holy Light",
+          "gems": []
+        },
+        {
+          "id": "Fanfare",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Holy Armor",
+          "gems": []
+        },
+        {
+          "id": "Acorn Collar",
+          "gems": []
+        },
+        {
+          "id": "Pineapple",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Carrot",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Ruby Whelp",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Holy Collar",
+          "gems": []
+        },
+        {
+          "id": "Rainbow Orb",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Lucky Cat",
+          "gems": []
+        },
+        {
+          "id": "Blood Manipulation",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2ed4c2c8-9683-46d3-a8e7-cdfd819cbb30",
+      "split": "train",
+      "name": "run_id:2ed4c2c8-9683-46d3-a8e7-cdfd819cbb30:r2",
+      "character": "Reaper",
+      "round": 2,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 35,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 23.859375,
+      "group": "run:run_id:2ed4c2c8-9683-46d3-a8e7-cdfd819cbb30",
+      "items": [
+        {
+          "id": "Storage Coffin",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Pan",
+          "gems": []
+        },
+        {
+          "id": "Magic Badge",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Book of Basics",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Wooden Sword",
+          "gems": [
+            "Lump of Coal"
+          ]
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:eb7980a0-e425-4e0f-8a5b-1c7a8240f5fa",
+      "split": "train",
+      "name": "run_id:eb7980a0-e425-4e0f-8a5b-1c7a8240f5fa:r9",
+      "character": "Reaper",
+      "round": 9,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 130,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 1.015625,
+      "group": "run:run_id:eb7980a0-e425-4e0f-8a5b-1c7a8240f5fa",
+      "items": [
+        {
+          "id": "Storage Coffin",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Snow Stick",
+          "gems": [
+            "Chipped Topaz"
+          ]
+        },
+        {
+          "id": "Fly Agaric",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Cog",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Snow Stick",
+          "gems": []
+        },
+        {
+          "id": "Cog",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Enchanted Weapons",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": [
+            "Corrupted Crystal"
+          ]
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Mrs Struggles",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Cog Badge",
+          "gems": []
+        },
+        {
+          "id": "Shelly",
+          "gems": []
+        },
+        {
+          "id": "Mr Struggles",
+          "gems": []
+        },
+        {
+          "id": "Mrs Struggles",
+          "gems": []
+        },
+        {
+          "id": "Platin Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Cog",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Cog",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:6a26a1db-8d44-48b9-a41a-327907bbc8b5",
+      "split": "train",
+      "name": "run_id:6a26a1db-8d44-48b9-a41a-327907bbc8b5:r13",
+      "character": "Reaper",
+      "round": 13,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 210,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "pool_weight": 15.203125,
+      "group": "run:run_id:6a26a1db-8d44-48b9-a41a-327907bbc8b5",
+      "items": [
+        {
+          "id": "Relic Case",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Deck of Cards",
+          "gems": []
+        },
+        {
+          "id": "The Fool",
+          "gems": []
+        },
+        {
+          "id": "Ace of Spades",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Poison Frog",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Bloodthorne",
+          "gems": [
+            "Burning Coal",
+            null
+          ]
+        },
+        {
+          "id": "The Lovers",
+          "gems": []
+        },
+        {
+          "id": "Reverse",
+          "gems": []
+        },
+        {
+          "id": "Blood Manipulation",
+          "gems": []
+        },
+        {
+          "id": "Crown",
+          "gems": []
+        },
+        {
+          "id": "Strong Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Oil Lamp",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "White-Eyes Blue Dragon",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Thornburst",
+          "gems": []
+        },
+        {
+          "id": "White-Eyes Blue Dragon",
+          "gems": []
+        },
+        {
+          "id": "Walrus Tusk",
+          "gems": []
+        },
+        {
+          "id": "Furcifer Prime",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Heart of Darkness",
+          "gems": []
+        },
+        {
+          "id": "Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Winged Boots",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Cursed Hair Comb",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:8ff92e34-a631-4185-a44a-0c321c25d539",
+      "split": "train",
+      "name": "run_id:8ff92e34-a631-4185-a44a-0c321c25d539:r5",
+      "character": "Adventurer",
+      "round": 5,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 70,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.078125,
+      "group": "run:run_id:8ff92e34-a631-4185-a44a-0c321c25d539",
+      "items": [
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Shortbow",
+          "gems": [
+            "Flawed Emerald"
+          ]
+        },
+        {
+          "id": "Poison Goobert",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Ice Armor",
+          "gems": [
+            "Chipped Amethyst",
+            null
+          ]
+        },
+        {
+          "id": "Piggy of Riches",
+          "gems": []
+        },
+        {
+          "id": "Elephant Rune",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Jynx torquilla",
+          "gems": []
+        },
+        {
+          "id": "Double Rainbow",
+          "gems": []
+        },
+        {
+          "id": "Vampiric Collar",
+          "gems": []
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": []
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": []
+        },
+        {
+          "id": "Chipped Emerald",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2c54d19d-ac0c-44c8-9e3a-36e08a30a552",
+      "split": "train",
+      "name": "run_id:2c54d19d-ac0c-44c8-9e3a-36e08a30a552:r8",
+      "character": "Adventurer",
+      "round": 8,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 115,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:2c54d19d-ac0c-44c8-9e3a-36e08a30a552",
+      "items": [
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Eggscalibur",
+          "gems": [
+            "Burning Coal",
+            null
+          ]
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Forging Hammer",
+          "gems": []
+        },
+        {
+          "id": "Whetstone3",
+          "gems": []
+        },
+        {
+          "id": "Slime Time",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag J",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Chili Goobert",
+          "gems": []
+        },
+        {
+          "id": "Squirrel",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag S",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Rat",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Skull Badge",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Blood Goobert",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag T",
+          "gems": []
+        },
+        {
+          "id": "Axe",
+          "gems": []
+        },
+        {
+          "id": "Goobling",
+          "gems": []
+        },
+        {
+          "id": "Chipped Sapphire",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:ac668c61-8f09-47f7-a08f-580b8cad3bbe",
+      "split": "train",
+      "name": "run_id:ac668c61-8f09-47f7-a08f-580b8cad3bbe:r17",
+      "character": "Adventurer",
+      "round": 17,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 320,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 7.359375,
+      "group": "run:run_id:ac668c61-8f09-47f7-a08f-580b8cad3bbe",
+      "items": [
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag L",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Snowcake",
+          "gems": []
+        },
+        {
+          "id": "Fedora",
+          "gems": []
+        },
+        {
+          "id": "Dancing Dragon",
+          "gems": [
+            "Corrupted Crystal",
+            null
+          ]
+        },
+        {
+          "id": "Cupcake Goobert",
+          "gems": []
+        },
+        {
+          "id": "Flame Badge",
+          "gems": []
+        },
+        {
+          "id": "Skull Badge",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Superior Ring",
+          "gems": [],
+          "effects": [
+            {
+              "triggerType": 2,
+              "stackType": 103
+            },
+            {
+              "triggerType": 3,
+              "stackType": 110
+            },
+            {
+              "triggerType": 2,
+              "stackType": 109
+            }
+          ],
+          "pd": "`wf"
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Badger Spirit",
+          "gems": []
+        },
+        {
+          "id": "Crown",
+          "gems": []
+        },
+        {
+          "id": "Magic Mirror",
+          "gems": []
+        },
+        {
+          "id": "Rope",
+          "gems": []
+        },
+        {
+          "id": "Spin to Win",
+          "gems": []
+        },
+        {
+          "id": "Mananana",
+          "gems": []
+        },
+        {
+          "id": "Jynx torquilla",
+          "gems": []
+        },
+        {
+          "id": "Cupcake",
+          "gems": []
+        },
+        {
+          "id": "Spell Scroll Light",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Magic Ring",
+          "gems": [],
+          "effects": [
+            {
+              "triggerType": 1,
+              "stackType": 107
+            },
+            {
+              "triggerType": 0,
+              "stackType": 101
+            }
+          ],
+          "pd": "T>"
+        },
+        {
+          "id": "Flute",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Light",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag J",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Chili Pepper",
+          "gems": []
+        },
+        {
+          "id": "Rainbow Orb",
+          "gems": []
+        },
+        {
+          "id": "Flame",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:1b78770d-e00d-4258-88ab-9bbfc65f3224",
+      "split": "train",
+      "name": "run_id:1b78770d-e00d-4258-88ab-9bbfc65f3224:r6",
+      "character": "Berserker",
+      "round": 6,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 85,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 15.609375,
+      "group": "run:run_id:1b78770d-e00d-4258-88ab-9bbfc65f3224",
+      "items": [
+        {
+          "id": "Toolbox",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Bag of Stones",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Leaf Badge",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Light",
+          "gems": []
+        },
+        {
+          "id": "Whetstone3",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Hammer",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Holdall",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Thornburst",
+          "gems": []
+        },
+        {
+          "id": "Whetstone3",
+          "gems": []
+        },
+        {
+          "id": "Whetstone",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Box of Riches",
+          "gems": []
+        },
+        {
+          "id": "Stone",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": []
+        },
+        {
+          "id": "Pocket Sand",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:5dbd22b1-ad33-4344-9e95-5b30e3280235",
+      "split": "train",
+      "name": "run_id:5dbd22b1-ad33-4344-9e95-5b30e3280235:r9",
+      "character": "Berserker",
+      "round": 9,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 130,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 14.046875,
+      "group": "run:run_id:5dbd22b1-ad33-4344-9e95-5b30e3280235",
+      "items": [
+        {
+          "id": "Toolbox",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Shepherds Crook",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Claws of Attack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": []
+        },
+        {
+          "id": "Busted Blade",
+          "gems": [
+            null,
+            null,
+            null,
+            null,
+            "Corrupted Crystal",
+            null
+          ]
+        },
+        {
+          "id": "Wolf Emblem",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Seal the Deal",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Alchemy",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": []
+        },
+        {
+          "id": "Armored Wisdom Puppy",
+          "gems": []
+        },
+        {
+          "id": "Evil Cap",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Leather Helm",
+          "gems": []
+        },
+        {
+          "id": "Customer Card",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:ed908980-fd89-48dd-8948-1d64cb41e557",
+      "split": "train",
+      "name": "run_id:ed908980-fd89-48dd-8948-1d64cb41e557:r13",
+      "character": "Berserker",
+      "round": 13,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 210,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "pool_weight": 10.0625,
+      "group": "run:run_id:ed908980-fd89-48dd-8948-1d64cb41e557",
+      "items": [
+        {
+          "id": "Berserker Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Jynx torquilla",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Busted Blade",
+          "gems": [
+            "Regular Topaz",
+            "Flawed Amethyst",
+            "Flawed Emerald",
+            "Chipped Emerald",
+            "Chipped Emerald",
+            "Chipped Sapphire"
+          ]
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Bagtacular",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Whetstone3",
+          "gems": []
+        },
+        {
+          "id": "Time Pendant",
+          "gems": []
+        },
+        {
+          "id": "Armored Wisdom Puppy",
+          "gems": []
+        },
+        {
+          "id": "Wolf Emblem",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Courage Puppy",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Pineapple",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Steel",
+          "gems": []
+        },
+        {
+          "id": "Burning Spikes",
+          "gems": []
+        },
+        {
+          "id": "Armored Courage Puppy",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Box of Riches",
+          "gems": []
+        },
+        {
+          "id": "Spiked Collar",
+          "gems": []
+        },
+        {
+          "id": "Dragon Claws",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Courage Puppy",
+          "gems": []
+        },
+        {
+          "id": "Forging Hammer",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:7282e42e-4d4b-414a-b056-aaa8826d9c64",
+      "split": "train",
+      "name": "run_id:7282e42e-4d4b-414a-b056-aaa8826d9c64:r6",
+      "character": "Engineer",
+      "round": 6,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 85,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "pool_weight": 17.984375,
+      "group": "run:run_id:7282e42e-4d4b-414a-b056-aaa8826d9c64",
+      "items": [
+        {
+          "id": "Goobert",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Bloodthorne",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Engineer Bag 2",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Pine Protector",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Thornburst",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Cog",
+          "gems": []
+        },
+        {
+          "id": "Cog",
+          "gems": []
+        },
+        {
+          "id": "Shiny Shell",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:1599fcce-533a-47a1-ac4b-15b0821954bd",
+      "split": "train",
+      "name": "run_id:1599fcce-533a-47a1-ac4b-15b0821954bd:r9",
+      "character": "Engineer",
+      "round": 9,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 130,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 15.1875,
+      "group": "run:run_id:1599fcce-533a-47a1-ac4b-15b0821954bd",
+      "items": [
+        {
+          "id": "Leaf Badge",
+          "gems": []
+        },
+        {
+          "id": "Engineer Box",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Chainsaw",
+          "gems": []
+        },
+        {
+          "id": "Bloodthorne",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Leather Armor",
+          "gems": [
+            "Wisp",
+            null
+          ]
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Chrome Cube",
+          "gems": []
+        },
+        {
+          "id": "Slice of Toast",
+          "gems": []
+        },
+        {
+          "id": "Fortunas Kiss",
+          "gems": []
+        },
+        {
+          "id": "Plastic Cube",
+          "gems": []
+        },
+        {
+          "id": "Gold Cube",
+          "gems": []
+        },
+        {
+          "id": "Bismuth Cube",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Spring Loader",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Heroic Potion",
+          "gems": []
+        },
+        {
+          "id": "Strong Health Potion",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Slice of Bread",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:10e95497-8c23-420d-ab42-5b7017369e4a",
+      "split": "train",
+      "name": "run_id:10e95497-8c23-420d-ab42-5b7017369e4a:r15",
+      "character": "Engineer",
+      "round": 15,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 260,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 9.578125,
+      "group": "run:run_id:10e95497-8c23-420d-ab42-5b7017369e4a",
+      "items": [
+        {
+          "id": "Stone Shoes",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Engineer Bag 2",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Shiny Shell",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Mana Potion",
+          "gems": []
+        },
+        {
+          "id": "Chrome Cube",
+          "gems": []
+        },
+        {
+          "id": "Bismuth Cube",
+          "gems": []
+        },
+        {
+          "id": "Stone Gloves",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "King Crown",
+          "gems": [
+            "Chipped Amethyst",
+            "Regular Amethyst"
+          ]
+        },
+        {
+          "id": "Repeater",
+          "gems": []
+        },
+        {
+          "id": "Platin Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Bagtacular",
+          "gems": []
+        },
+        {
+          "id": "Holy Spear",
+          "gems": [
+            "Flawed Sapphire",
+            "Corrupted Crystal"
+          ]
+        },
+        {
+          "id": "Stone Helm",
+          "gems": []
+        },
+        {
+          "id": "Crown",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Spring Loader",
+          "gems": []
+        },
+        {
+          "id": "Smelly Barrier",
+          "gems": []
+        },
+        {
+          "id": "Gold Cube",
+          "gems": []
+        },
+        {
+          "id": "Plastic Cube",
+          "gems": []
+        },
+        {
+          "id": "Box of Riches",
+          "gems": []
+        },
+        {
+          "id": "Snowball",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:48bc785e-f760-4a2e-924a-972e038d8edd",
+      "split": "train",
+      "name": "run_id:48bc785e-f760-4a2e-924a-972e038d8edd:r2",
+      "character": "Mage",
+      "round": 2,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 35,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.078125,
+      "group": "run:run_id:48bc785e-f760-4a2e-924a-972e038d8edd",
+      "items": [
+        {
+          "id": "Scholar Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Wooden Buckler",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Eggscalibur",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Pocket Sand",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:4a76993e-98cd-4391-8f7c-15bd7ccf1410",
+      "split": "train",
+      "name": "run_id:4a76993e-98cd-4391-8f7c-15bd7ccf1410:r8",
+      "character": "Mage",
+      "round": 8,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 115,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:4a76993e-98cd-4391-8f7c-15bd7ccf1410",
+      "items": [
+        {
+          "id": "Puzzlebox",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag S",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag L",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag L",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Cat Spirit",
+          "gems": []
+        },
+        {
+          "id": "Shiny Shell",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "White Pawn",
+          "gems": []
+        },
+        {
+          "id": "Black Pawn",
+          "gems": []
+        },
+        {
+          "id": "Black Knight",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Spell Scroll Light",
+          "gems": []
+        },
+        {
+          "id": "Investment Opportunity",
+          "gems": []
+        },
+        {
+          "id": "Book of Ice",
+          "gems": []
+        },
+        {
+          "id": "Water Elemental",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Broom",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Shiny Shell",
+          "gems": []
+        },
+        {
+          "id": "Book of Basics",
+          "gems": []
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:6c4acbb7-a5c0-48f6-b909-d6386c2286bf",
+      "split": "validation",
+      "name": "run_id:6c4acbb7-a5c0-48f6-b909-d6386c2286bf:r5",
+      "character": "Adventurer",
+      "round": 5,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 70,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.078125,
+      "group": "run:run_id:6c4acbb7-a5c0-48f6-b909-d6386c2286bf",
+      "items": [
+        {
+          "id": "Leaf Badge",
+          "gems": []
+        },
+        {
+          "id": "Holdall",
+          "gems": []
+        },
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Shelly",
+          "gems": []
+        },
+        {
+          "id": "Spin to Win",
+          "gems": []
+        },
+        {
+          "id": "Double Axe",
+          "gems": [
+            null,
+            null,
+            "Elephant Rune",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Twine",
+          "gems": []
+        },
+        {
+          "id": "Lucky Piggy",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Snowmaster",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:7b409bb6-cd24-4114-9a85-968c5319bdf8",
+      "split": "validation",
+      "name": "run_id:7b409bb6-cd24-4114-9a85-968c5319bdf8:r8",
+      "character": "Adventurer",
+      "round": 8,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 115,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:7b409bb6-cd24-4114-9a85-968c5319bdf8",
+      "items": [
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag T",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Boomerang",
+          "gems": [
+            "Regular Topaz",
+            "Regular Ruby"
+          ]
+        },
+        {
+          "id": "Holdall",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Holdall",
+          "gems": []
+        },
+        {
+          "id": "Rib Saw Blade",
+          "gems": [
+            null,
+            "Burning Coal",
+            "Regular Topaz"
+          ]
+        },
+        {
+          "id": "Goobling",
+          "gems": []
+        },
+        {
+          "id": "Stone Skin Potion",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Steel",
+          "gems": []
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": []
+        },
+        {
+          "id": "Flawed Amethyst",
+          "gems": []
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag J",
+          "gems": []
+        },
+        {
+          "id": "Vampiric Potion",
+          "gems": []
+        },
+        {
+          "id": "Forging Hammer",
+          "gems": []
+        },
+        {
+          "id": "Fedora",
+          "gems": []
+        },
+        {
+          "id": "Whetstone3",
+          "gems": []
+        },
+        {
+          "id": "Squirrel Archer",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Seal the Deal",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:1bf74d06-4396-4f9a-bf00-6f2edcd51324",
+      "split": "validation",
+      "name": "run_id:1bf74d06-4396-4f9a-bf00-6f2edcd51324:r14",
+      "character": "Adventurer",
+      "round": 14,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 230,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:1bf74d06-4396-4f9a-bf00-6f2edcd51324",
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag Z",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag S",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag T",
+          "gems": []
+        },
+        {
+          "id": "Bag of Giving",
+          "gems": []
+        },
+        {
+          "id": "Carrot",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Rat Chef",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Stone Badge",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Magic Mirror",
+          "gems": []
+        },
+        {
+          "id": "Broccoli Goobert",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Box of Prosperity",
+          "gems": []
+        },
+        {
+          "id": "Girl Power",
+          "gems": []
+        },
+        {
+          "id": "Wand",
+          "gems": []
+        },
+        {
+          "id": "Magic Ring",
+          "gems": [],
+          "effects": [
+            {
+              "triggerType": 1,
+              "stackType": 101
+            },
+            {
+              "triggerType": 0,
+              "stackType": 108
+            }
+          ],
+          "pd": "NE"
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Puzzlebag T",
+          "gems": []
+        },
+        {
+          "id": "Moon Shield",
+          "gems": [
+            null,
+            "Chipped Topaz"
+          ]
+        },
+        {
+          "id": "Fortunas Kiss",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Badger Spirit",
+          "gems": []
+        },
+        {
+          "id": "Ukulele",
+          "gems": []
+        },
+        {
+          "id": "Jynx torquilla",
+          "gems": []
+        },
+        {
+          "id": "Stone Gloves",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Fortune",
+          "gems": []
+        },
+        {
+          "id": "Cheese",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Hyper Hedgehog",
+          "gems": []
+        },
+        {
+          "id": "Lightsaber",
+          "gems": [
+            "Regular Topaz",
+            "Regular Ruby"
+          ]
+        },
+        {
+          "id": "Chipped Sapphire",
+          "gems": []
+        },
+        {
+          "id": "Flawed Ruby",
+          "gems": []
+        },
+        {
+          "id": "Forging Hammer",
+          "gems": [
+            "Flawed Sapphire"
+          ]
+        },
+        {
+          "id": "Platin Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Feasting",
+          "gems": []
+        },
+        {
+          "id": "Spell Scroll Dark",
+          "gems": []
+        },
+        {
+          "id": "Amulet of the Wild",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:2c35c615-7c1b-4d3e-922c-f0745e717708",
+      "split": "validation",
+      "name": "run_id:2c35c615-7c1b-4d3e-922c-f0745e717708:r4",
+      "character": "Berserker",
+      "round": 4,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 55,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:2c35c615-7c1b-4d3e-922c-f0745e717708",
+      "items": [
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Extra Bags",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Toolbox",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Piggybank",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Feasting",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Agility",
+          "gems": []
+        },
+        {
+          "id": "Spiked Shield",
+          "gems": []
+        },
+        {
+          "id": "Torch",
+          "gems": []
+        },
+        {
+          "id": "Claws of Attack",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:eb7cbeee-00b9-4757-8b7e-a95f488f9625",
+      "split": "validation",
+      "name": "run_id:eb7cbeee-00b9-4757-8b7e-a95f488f9625:r10",
+      "character": "Berserker",
+      "round": 10,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 150,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 7.0,
+      "class_modifiers": {
+        "stamina": 7.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:eb7cbeee-00b9-4757-8b7e-a95f488f9625",
+      "items": [
+        {
+          "id": "Toolbox",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Twine Badge",
+          "gems": []
+        },
+        {
+          "id": "Hammer",
+          "gems": [
+            "Chipped Emerald",
+            "Chipped Sapphire"
+          ]
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Daggerang",
+          "gems": [
+            "Flawed Emerald",
+            "Flawless Amethyst"
+          ]
+        },
+        {
+          "id": "Wooden Buckler",
+          "gems": [
+            "Flawed Amethyst"
+          ]
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Brass Knuckles",
+          "gems": []
+        },
+        {
+          "id": "Cheese",
+          "gems": []
+        },
+        {
+          "id": "Spiked Collar",
+          "gems": []
+        },
+        {
+          "id": "Girl Power",
+          "gems": []
+        },
+        {
+          "id": "Twine",
+          "gems": []
+        },
+        {
+          "id": "Piggy of Riches",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Cheese",
+          "gems": []
+        },
+        {
+          "id": "Chipped Ruby",
+          "gems": []
+        },
+        {
+          "id": "More Stats",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Walrus Tusk",
+          "gems": []
+        },
+        {
+          "id": "Spiked Collar",
+          "gems": []
+        },
+        {
+          "id": "Chipped Amethyst",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:1c1b3e6e-5a4d-490e-ab3f-227c6ffca99e",
+      "split": "validation",
+      "name": "run_id:1c1b3e6e-5a4d-490e-ab3f-227c6ffca99e:r13",
+      "character": "Berserker",
+      "round": 13,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 210,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 6.0,
+      "class_modifiers": {
+        "stamina": 6.0
+      },
+      "pool_weight": 10.0625,
+      "group": "run:run_id:1c1b3e6e-5a4d-490e-ab3f-227c6ffca99e",
+      "items": [
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Berserker Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Spicy Banana",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Double Axe",
+          "gems": [
+            null,
+            "Badger Rune",
+            "Tiger Rune",
+            "Elephant Rune",
+            "Hawk Rune"
+          ]
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": []
+        },
+        {
+          "id": "Hardwood",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Feasting",
+          "gems": []
+        },
+        {
+          "id": "Mana Orb",
+          "gems": []
+        },
+        {
+          "id": "Blueberries",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Light Flower",
+          "gems": []
+        },
+        {
+          "id": "Garlic",
+          "gems": []
+        },
+        {
+          "id": "Vampiric Gloves",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Potion Belt",
+          "gems": []
+        },
+        {
+          "id": "Star of Courage",
+          "gems": []
+        },
+        {
+          "id": "Shaman Mask",
+          "gems": []
+        },
+        {
+          "id": "Evil Cap",
+          "gems": []
+        },
+        {
+          "id": "Forging Hammer",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:3f8b5005-025f-4533-a145-6568f86e84bc",
+      "split": "validation",
+      "name": "run_id:3f8b5005-025f-4533-a145-6568f86e84bc:r1",
+      "character": "Engineer",
+      "round": 1,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 25,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.078125,
+      "group": "run:run_id:3f8b5005-025f-4533-a145-6568f86e84bc",
+      "items": [
+        {
+          "id": "Engineer Box",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Walrus Tusk",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Pan",
+          "gems": []
+        },
+        {
+          "id": "Wooden Buckler",
+          "gems": []
+        },
+        {
+          "id": "Leather Boots",
+          "gems": [
+            "Chipped Amethyst"
+          ]
+        }
+      ],
+      "storage": []
+    },
+    {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:9f25b607-5599-4db0-8ccd-3247369a5f1d",
+      "split": "validation",
+      "name": "run_id:9f25b607-5599-4db0-8ccd-3247369a5f1d:r9",
+      "character": "Engineer",
+      "round": 9,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 130,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 5.0,
+      "class_modifiers": {
+        "stamina": 5.0
+      },
+      "pool_weight": 1.0,
+      "group": "run:run_id:9f25b607-5599-4db0-8ccd-3247369a5f1d",
+      "items": [
+        {
+          "id": "Engineer Bag 2",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Leather Bag",
+          "gems": []
+        },
+        {
+          "id": "Fanfare",
+          "gems": []
+        },
+        {
+          "id": "Shiny Shell",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Bloodthorne",
+          "gems": []
+        },
+        {
+          "id": "Battery",
+          "gems": []
+        },
+        {
+          "id": "Smithing For Dummies",
+          "gems": []
+        },
+        {
+          "id": "Pine Protector",
+          "gems": []
+        },
+        {
+          "id": "Banana",
+          "gems": []
+        },
+        {
+          "id": "Broccoli",
+          "gems": []
+        },
+        {
+          "id": "Customer Card",
+          "gems": []
+        },
+        {
+          "id": "Gloves of Haste",
+          "gems": []
+        },
+        {
+          "id": "Resistor",
+          "gems": []
+        },
+        {
+          "id": "Twine Badge",
+          "gems": []
+        },
+        {
+          "id": "Laboratory",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        },
+        {
+          "id": "Amulet of Light",
+          "gems": []
+        },
+        {
+          "id": "Healing Herbs",
+          "gems": []
+        },
+        {
+          "id": "Djinn Lamp",
+          "gems": []
+        },
+        {
+          "id": "Spectral Dagger",
+          "gems": []
+        },
+        {
+          "id": "Coil",
+          "gems": []
+        },
+        {
+          "id": "Charge Splitter",
+          "gems": []
+        },
+        {
+          "id": "Protective Purse",
+          "gems": []
+        }
+      ],
+      "storage": []
+    }
+  ],
+  "pool_signature": "c967f6d76b34f7439315c125226224274fb6d4bb777b496630c0e255248dafff"
+}

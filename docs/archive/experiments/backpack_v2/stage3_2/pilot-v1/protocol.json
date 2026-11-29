@@ -1,0 +1,25 @@
+{
+  "arguments": {
+    "output": "output/backpack_v2/stage3_2/pilot-v1",
+    "seed": 20261121,
+    "generations": 2,
+    "initial": 4,
+    "offspring": 3,
+    "fitness_runs": 2,
+    "validation_runs": 4,
+    "placement_budget": 0.4,
+    "max_actions": 12
+  },
+  "config": {
+    "max_actions": 12,
+    "placement_budget_s": 0.4,
+    "diagnostic": true
+  },
+  "objective": "actual terminal total wins under five-heart death and 18-round cap",
+  "network_training": false,
+  "imitation": false,
+  "item_or_build_name_rules": false,
+  "step3_3": false,
+  "confirmation_used_for_selection": false,
+  "created_utc": "2026-11-21T13:35:59.752401+00:00"
+}

@@ -1402,11 +1402,11 @@ class CoreCharacter(GodotObject):
 	#   2.0/2.5/3.0 等 f32 精确值恒等式零影响（timeout1t「2.0 边界 121 间隔全
 	#   PASS」即此类）。
 	def _setRageTimer(self, t):
-		if self._rage_active:
-			self._rage_eng = self._f32eng(t + self._rage_left)
-		else:
-			self._rage_eng = self._f32eng(t)
-			self._rage_active = True
+		# Original Character.startBattleRage calls Timer.start(fullDur), not
+		# Util.changeTimer. See tools/check_backpack_timer_contract.py: source-extracted
+		# start + recorder driver, executed with a real Godot Timer.
+		self._rage_eng = self._f32eng(t)
+		self._rage_active = True
 
 
 	# ★ np25w_f04：引擎 real_t(float32) 存储镜像。gd 侧无 f32 cast，用
@@ -1449,7 +1449,10 @@ class CoreCharacter(GodotObject):
 			self.ctx.rng.randf_range(0.9, 1.1, "randPitch")
 		else:
 			_invul_base = self._invul_left
-			if _invul_base < 0.0:
+			# Before the first physics tick the registry has no elapsed-time sample.
+			# A second start must extend the engine's latest duration, not its initial 0.
+			# Preserve the historical blocking-harness mode for archived experiments.
+			if _invul_base < 0.0 or (self.ctx.deferred_flush_enabled and self.ctx.frame_counter == 0):
 				_invul_base = self._invul_eng
 			self._invul_eng = self._f32eng(invuDur + _invul_base)
 		# ★ np25 timeout1t 诊断（双门控零耗）：INVU 行读 make 时序（fr vs rebuild 的

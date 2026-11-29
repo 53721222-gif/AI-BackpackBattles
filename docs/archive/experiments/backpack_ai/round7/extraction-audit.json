@@ -1,0 +1,70 @@
+{
+  "read_only_live_assets": true,
+  "oracle_source": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items",
+  "extracted_file": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_ai/round7/oracle-reextracted-items.json",
+  "changed_behaviors": [
+    {
+      "name": "Amulet of Darkness",
+      "fields": [
+        "methods"
+      ],
+      "old_digest": "f44a6acd25f7b65d5d1caa88ed69ea8dc031a4002adff515faa189a11219d66c",
+      "oracle_digest": "4b1a771102dc0effb5b67eb77f29fb4a562efa676e9a9291adde1b9f0d859ed8"
+    },
+    {
+      "name": "Eggscalibur",
+      "fields": [
+        "methods"
+      ],
+      "old_digest": "05007ff75eff8ceeacb98dd31029361a4b98628f7e2f2b1423a70be0905316fb",
+      "oracle_digest": "7c0fa0c120e39291b82810ad5555f97c103bace1da02e6c81be29187e029a739"
+    },
+    {
+      "name": "Echoing Battlecry",
+      "fields": [
+        "methods"
+      ],
+      "old_digest": "41517175061be026a57bae6ded67ead481ed12ad4e5efc268bf565fd05437552",
+      "oracle_digest": "5ea50a137af2ca0e1957ea5d65b9a5daa3beb15f0c24c2530b00c7622a5c45d9"
+    },
+    {
+      "name": "Con-Trap-Tron",
+      "fields": [
+        "methods"
+      ],
+      "old_digest": "3ed19633cf50467314d8b35ca5a0ebf985c8ebe8748354cafd4086db1ad44a39",
+      "oracle_digest": "d2a1f87321853413da43c9b262d10fddac358cd7d12337a3e57fac1fa7a02937"
+    },
+    {
+      "name": "Eat-o-matic",
+      "fields": [
+        "methods"
+      ],
+      "old_digest": "98eee6ab7dda89351dae177bc3e407595b7b6d0ea910be90b86cb9e4b4749152",
+      "oracle_digest": "d1c6be57e4446311c2ea15887d729aa1c6c4f32a82cb8cc21b672d405f10c9d1"
+    },
+    {
+      "name": "Time Pendant",
+      "fields": [
+        "methods"
+      ],
+      "old_digest": "2fe0ecf984ebfa33cd8cd3936fa0a75844dafb5905c487a54e3d351773970303",
+      "oracle_digest": "3976616283a1ab143f4342f2ef5cd3120192e31656b3c335d0c46408fb4b481a"
+    }
+  ],
+  "class_methods_changed": true,
+  "live_asset_digest": "b20d15a25ea866826b775dc5767d1f9a04b8dbb5b17187039d9480be7660f5ea",
+  "extracted_asset_digest": "de4e58e5413e18a0792517f7159b2b409f7c512a922e8ccf88b1f1b4893d4ef1",
+  "scope": "extractor output comparison, including parser and enrichment differences; changes require semantic review before replacing live assets",
+  "heuristic_query_differences": [],
+  "heuristic_queries_unchanged": true,
+  "heuristic_comparison_scope": "predicate function bodies, plus event-handler existence queried by _has_any_method; handler bodies are not executed by these hints",
+  "manual_review": {
+    "Amulet of Darkness": "environment-gated debug logging",
+    "Eggscalibur": "environment-gated debug logging and dump helpers",
+    "Echoing Battlecry": "environment-gated debug logging and dump helpers",
+    "Con-Trap-Tron": "sprite-only size/offset",
+    "Eat-o-matic": "sprite-only size/offset",
+    "Time Pendant": "extractor/onready and activation translation difference; live production kernel retains original activate()"
+  }
+}

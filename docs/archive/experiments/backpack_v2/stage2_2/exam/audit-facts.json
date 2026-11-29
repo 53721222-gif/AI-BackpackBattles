@@ -1,0 +1,306 @@
+{
+  "mode": "exam",
+  "rows": 12,
+  "sources_verified": true,
+  "all_candidates_legal": true,
+  "new_candidates": 12,
+  "raced": 12,
+  "raw_attempts": 12,
+  "internal_duplicates": 0,
+  "external_duplicates": 0,
+  "moves": {
+    "7": 7,
+    "6": 2,
+    "3": 3
+  },
+  "skips": {
+    "no_inventory_or_bag_opportunity": 2,
+    "proposed": 4,
+    "no_consistent_large_bottleneck": 6
+  },
+  "diagnostic_fights": 40,
+  "max_wall_s": 25.547522124950774,
+  "max_repair_s": 0.9167751249624416,
+  "worker_errors": [],
+  "summary": {
+    "R13-18": {
+      "inventories": 10,
+      "wins": {
+        "control": 0.33828125,
+        "resource": 0.3765625,
+        "human": 0.559375
+      },
+      "paired_delta": {
+        "mean": 0.03828125,
+        "ci95": [
+          -0.034375,
+          0.12734375
+        ],
+        "runs": 10,
+        "states": 10
+      }
+    },
+    "R16-18": {
+      "inventories": 10,
+      "wins": {
+        "control": 0.33828125,
+        "resource": 0.3765625,
+        "human": 0.559375
+      },
+      "paired_delta": {
+        "mean": 0.03828125,
+        "ci95": [
+          -0.034375,
+          0.12734375
+        ],
+        "runs": 10,
+        "states": 10
+      }
+    },
+    "all": {
+      "inventories": 10,
+      "wins": {
+        "control": 0.33828125,
+        "resource": 0.3765625,
+        "human": 0.559375
+      },
+      "paired_delta": {
+        "mean": 0.03828125,
+        "ci95": [
+          -0.034375,
+          0.12734375
+        ],
+        "runs": 10,
+        "states": 10
+      }
+    },
+    "timing": {
+      "control": {
+        "max_s": 25.37634012498893,
+        "over_budget": 0
+      },
+      "resource": {
+        "max_s": 25.472292833030224,
+        "over_budget": 0
+      }
+    },
+    "repairs": {
+      "inventories_offered": 2,
+      "offered": 6,
+      "evaluated": 6,
+      "direct_winners": 0
+    },
+    "exam": {
+      "control": {
+        "geometry_recalled": 9,
+        "mechanism_recalled": 9,
+        "mechanism_all_probes": 8
+      },
+      "resource": {
+        "geometry_recalled": 9,
+        "mechanism_recalled": 9,
+        "mechanism_all_probes": 7
+      }
+    },
+    "all_solve_pairs": 12,
+    "stage22": {
+      "generated": 12,
+      "duplicates": 0,
+      "internally_filtered_duplicates": 0,
+      "attempted_bundles": 12,
+      "evaluated": 12,
+      "repaired_winners": 4,
+      "max_repair_s": 0.9167751249624416,
+      "max_online_s": 25.547522124950774,
+      "timed_out_workers": 0,
+      "worker_errors": []
+    },
+    "per_case": [
+      {
+        "name": "01-snake-scythe",
+        "seed": 17,
+        "control": 0.046875,
+        "resource": 0.4140625,
+        "human": 0.5703125,
+        "candidates": 3,
+        "race": 3
+      },
+      {
+        "name": "01-snake-scythe",
+        "seed": 29,
+        "control": 0.0625,
+        "resource": 0.3828125,
+        "human": 0.5703125,
+        "candidates": 3,
+        "race": 3
+      },
+      {
+        "name": "01-snake-scythe",
+        "seed": 43,
+        "control": 0.0859375,
+        "resource": 0.4609375,
+        "human": 0.5703125,
+        "candidates": 3,
+        "race": 3
+      },
+      {
+        "name": "02-cards",
+        "seed": 17,
+        "control": 0.1640625,
+        "resource": 0.25,
+        "human": 0.2890625,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "03-flame-whip",
+        "seed": 17,
+        "control": 0.46875,
+        "resource": 0.4609375,
+        "human": 0.4609375,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "04-forest-spear",
+        "seed": 17,
+        "control": 0.8828125,
+        "resource": 0.8828125,
+        "human": 0.9609375,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "05-engineer",
+        "seed": 17,
+        "control": 0.109375,
+        "resource": 0.015625,
+        "human": 0.15625,
+        "candidates": 3,
+        "race": 3
+      },
+      {
+        "name": "06-spicy-pan",
+        "seed": 17,
+        "control": 0.1484375,
+        "resource": 0.3046875,
+        "human": 0.546875,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "07-twine",
+        "seed": 17,
+        "control": 0.3828125,
+        "resource": 0.3203125,
+        "human": 0.578125,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "08-steel-daggers",
+        "seed": 17,
+        "control": 0.2578125,
+        "resource": 0.1640625,
+        "human": 0.515625,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "09-poison-spear",
+        "seed": 17,
+        "control": 0.171875,
+        "resource": 0.203125,
+        "human": 0.6875,
+        "candidates": 0,
+        "race": 0
+      },
+      {
+        "name": "10-hardwood",
+        "seed": 17,
+        "control": 0.75,
+        "resource": 0.75,
+        "human": 0.828125,
+        "candidates": 0,
+        "race": 0
+      }
+    ]
+  },
+  "mechanism_gate": {
+    "passed": true,
+    "snake": [
+      {
+        "seed": 17,
+        "full_gem_chain": true,
+        "all_gems_socketed": false,
+        "weapon": {
+          "Chipped Topaz": 3,
+          "Flawless Sapphire": 1
+        },
+        "host": {
+          "Corrupted Crystal": 2
+        },
+        "loose": [
+          "Chipped Amethyst"
+        ],
+        "win_rate": 0.4140625,
+        "geometry": false,
+        "lamp_probes": 2
+      },
+      {
+        "seed": 29,
+        "full_gem_chain": true,
+        "all_gems_socketed": true,
+        "weapon": {
+          "Chipped Topaz": 3,
+          "Flawless Sapphire": 1
+        },
+        "host": {
+          "Corrupted Crystal": 2
+        },
+        "loose": [],
+        "win_rate": 0.3828125,
+        "geometry": false,
+        "lamp_probes": 3
+      },
+      {
+        "seed": 43,
+        "full_gem_chain": true,
+        "all_gems_socketed": true,
+        "weapon": {
+          "Chipped Topaz": 3,
+          "Flawless Sapphire": 1
+        },
+        "host": {
+          "Corrupted Crystal": 2
+        },
+        "loose": [],
+        "win_rate": 0.4609375,
+        "geometry": false,
+        "lamp_probes": 2
+      }
+    ],
+    "snake_mean": 0.4192708333333333,
+    "protected": [
+      {
+        "name": "02-cards",
+        "candidates": 0,
+        "spent_s": 0.00014237500727176666,
+        "diagnostic_fights": 0
+      },
+      {
+        "name": "09-poison-spear",
+        "candidates": 0,
+        "spent_s": 0.09897208301117644,
+        "diagnostic_fights": 4
+      },
+      {
+        "name": "10-hardwood",
+        "candidates": 0,
+        "spent_s": 0.10085975000401959,
+        "diagnostic_fights": 4
+      }
+    ],
+    "interpretation": "Mechanism gate only: complete six-gem cross-host chain in all three returns, zero repair candidates in the three protected exams, legal inventory and time guards. Win-rate points are descriptive; no ten-case significance claim."
+  }
+}

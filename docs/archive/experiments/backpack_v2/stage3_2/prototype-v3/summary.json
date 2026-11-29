@@ -1,0 +1,186 @@
+{
+  "generations": [
+    {
+      "generation": 0,
+      "epoch": "ad1280756ce9c772cc70f11d",
+      "cells": 5,
+      "champion": "c793ecf5c644e4d8fc47",
+      "champion_quality": 0.75,
+      "cores": 4,
+      "damage_families": [
+        "attrition",
+        "direct",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "epoch": "8f6ae2f68502e3d80847e82c",
+      "cells": 5,
+      "champion": "106067d6480e3217a5ae",
+      "champion_quality": 2.75,
+      "cores": 5,
+      "damage_families": [
+        "attrition",
+        "direct",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 2,
+      "epoch": "8f5c87f064389ca68b83f99a",
+      "cells": 10,
+      "champion": "6e9513b84cb3338f56c0",
+      "champion_quality": 3.75,
+      "cores": 10,
+      "damage_families": [
+        "attrition",
+        "direct",
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 3,
+      "epoch": "472c9ae901544a86a3683a38",
+      "cells": 9,
+      "champion": "6e9513b84cb3338f56c0",
+      "champion_quality": 3.75,
+      "cores": 9,
+      "damage_families": [
+        "attrition",
+        "direct",
+        "poison_pressure"
+      ]
+    }
+  ],
+  "evaluations": 80,
+  "evolution_errors": [],
+  "confirmation_errors": [],
+  "training_games": 320,
+  "frozen_archive_sha256": "5001e47f670be15bcf587186245417ea562b2e6c70f52b9b2583d7e0e8d78c76",
+  "wall_s": 360.83313733304385,
+  "network_training": false,
+  "step3_3": false,
+  "confirmation_used_for_selection": false,
+  "paired_vs_random_buy4": {
+    "uniform": {
+      "n": 24,
+      "mean_wins": 0,
+      "baseline_mean_wins": 0.6666666666666666,
+      "paired_delta": -0.6666666666666666,
+      "paired_seed_bootstrap_95": [
+        -1,
+        -0.3333333333333333
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5,
+      "cores": {
+        "Wooden Sword": 2,
+        "Thorn Whip": 1,
+        "Walrus Tusk": 2,
+        "__no_equipment__": 11,
+        "Fly Agaric": 4,
+        "Pan": 1,
+        "Health Potion": 1,
+        "Whetstone": 1,
+        "Stone": 1
+      },
+      "damage_families": {
+        "direct": 5,
+        "attrition": 14,
+        "poison_pressure": 5
+      }
+    },
+    "random_buy4": {
+      "n": 24,
+      "mean_wins": 0.6666666666666666,
+      "baseline_mean_wins": 0.6666666666666666,
+      "paired_delta": 0,
+      "paired_seed_bootstrap_95": [
+        0,
+        0
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5.708333333333333,
+      "cores": {
+        "Pan": 5,
+        "Hammer": 1,
+        "Broom": 3,
+        "Fly Agaric": 2,
+        "Spear": 6,
+        "Shovel": 2,
+        "Stone": 1,
+        "Hungry Blade": 1,
+        "Hero Sword": 1,
+        "Amulet of Darkness": 1,
+        "Death Scythe": 1
+      },
+      "damage_families": {
+        "direct": 22,
+        "poison_pressure": 2
+      }
+    },
+    "champion": {
+      "n": 24,
+      "mean_wins": 0.75,
+      "baseline_mean_wins": 0.6666666666666666,
+      "paired_delta": 0.08333333333333333,
+      "paired_seed_bootstrap_95": [
+        -0.25,
+        0.4166666666666667
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5.75,
+      "cores": {
+        "Broom": 3,
+        "Hero Sword": 2,
+        "Whetstone": 1,
+        "Hungry Blade": 3,
+        "Spear": 3,
+        "Pan": 4,
+        "Wooden Sword": 1,
+        "Hammer": 1,
+        "Axe": 1,
+        "Fly Agaric": 1,
+        "Onion Cutter": 1,
+        "Shovel": 2,
+        "Stone": 1
+      },
+      "damage_families": {
+        "direct": 21,
+        "poison_pressure": 3
+      }
+    },
+    "portfolio": {
+      "n": 24,
+      "mean_wins": 0.2916666666666667,
+      "baseline_mean_wins": 0.6666666666666666,
+      "paired_delta": -0.375,
+      "paired_seed_bootstrap_95": [
+        -0.7916666666666666,
+        0.041666666666666664
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5.375,
+      "cores": {
+        "__no_equipment__": 6,
+        "Wooden Sword": 1,
+        "Pan": 5,
+        "Broom": 2,
+        "Onion Cutter": 1,
+        "Hammer": 3,
+        "Villain Sword": 1,
+        "Spear": 2,
+        "Fly Agaric": 2,
+        "Hero Sword": 1
+      },
+      "damage_families": {
+        "attrition": 6,
+        "direct": 16,
+        "poison_pressure": 2
+      }
+    }
+  },
+  "evolution_history_actual_fights": 503,
+  "evolution_history_search_uses": 2091
+}

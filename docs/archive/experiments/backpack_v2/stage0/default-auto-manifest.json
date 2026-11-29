@@ -1,0 +1,28 @@
+{
+  "budget_s": 28,
+  "threads": 10,
+  "device": "mps",
+  "method": "v3",
+  "live": false,
+  "frozen_v3": false,
+  "simulator": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/native_sim/libgdcore.dylib",
+  "simulator_sha256": "5bab318f430332edde1d8f52eacddbe863881ef271957763fbdfaa191eacce42",
+  "models": {
+    "output/backpack_v2/checkpoints/surrogate_v4_best.pt": "9b4161fcd7d50d69dbde8cdbe553e59aaf44a78706eed5950915a116459cf3d9",
+    "output/backpack_v2/checkpoints/policy_v4.pt": "9794bd76e5a0dee1aa8d6901d40c75183bcb7cbdee98f228ed39e8b3c57f656a"
+  },
+  "sources": {
+    "backpack_v2/solver.py": "864b6b0fde4e3f3fded8dbb580f89c627b44fe63b78d90866dd9db3a491920b3",
+    "backpack_v2/lns.py": "30d214d3e57ad794ec886f6387c9242bac4304ed6b21d52a1689ca9c7d051750",
+    "backpack_v2/semantics.py": "5e9722bd36e3bc2a193acb926d5733ff9491c4ab28ace7da26e415784ef8c986",
+    "backpack_v2/candidate_audit.py": "adabbc4f66159c8ed12ad4fb39e72da15553aeb80cda44c462bb8bc9ea399d79",
+    "backpack_v2/stage0_benchmark.py": "a4a5a6477753614450f1bd197bb4a6522143719694cc10e8b72d1efd2d85daa8",
+    "backpack_v2/stage0_diagnose.py": "418da9c603efee75144fcedfa176810a92336c21387c9d4300ea864afb29fd8e"
+  },
+  "exam_digest": "3e34a88da3e09392e8cbd15341a03042feb3f8618df82cdd0b0b25e70e57a0f3",
+  "independent_fights": 128,
+  "accounting": "Wall solve_state includes opponent packing; model/catalog warmup and offline analysis separate.",
+  "cpu_inference_threads": 4,
+  "control": "Automatic device and normal Torch CPU threads",
+  "control_source_sha256": "dbd2f6e93c19246796af9d0db3c95fd0340df5d10518641aff465a82c5d87a6d"
+}

@@ -1,0 +1,332 @@
+{
+  "target": 6,
+  "done": true,
+  "blocked": false,
+  "rows": [
+    {
+      "update": 1,
+      "actor_max_error": 0.0,
+      "optimizer": {
+        "decisions": 7083,
+        "advantage_mean": 0.26760737586897443,
+        "advantage_std": 3.049776402615853,
+        "critic_only": true,
+        "before": {
+          "value_loss": 9.37274981070404,
+          "explained_variance": 0.3441541542780948
+        },
+        "after": {
+          "value_loss": 8.809046649907605,
+          "explained_variance": 0.37885397095934725
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "approx_kl": 7.84606508423915e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 2,
+            "approx_kl": 7.84606508423915e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 3,
+            "approx_kl": 7.84606508423915e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 4,
+            "approx_kl": 7.84606508423915e-14,
+            "clipfrac": 0.0
+          }
+        ],
+        "epochs_completed": 4,
+        "kl_threshold_exceeded": false,
+        "kl_early_stopped": false,
+        "approx_kl": 7.84606508423915e-14,
+        "approximate_kl": 7.84606508423915e-14,
+        "clipfrac": 0.0,
+        "actor_token_grad": 0.0,
+        "critic_token_grad": 9.922100067138672,
+        "policy": 0.0,
+        "value_loss": 9.04188061611993,
+        "entropy": 0.0,
+        "kl_bc": 0.0,
+        "kl_r8": 0.0,
+        "grad_norm": 2.8804688240800584
+      }
+    },
+    {
+      "update": 2,
+      "actor_max_error": 0.0,
+      "optimizer": {
+        "decisions": 6572,
+        "advantage_mean": -1.0522082040536462,
+        "advantage_std": 2.4391661905214237,
+        "critic_only": true,
+        "before": {
+          "value_loss": 7.056673810943453,
+          "explained_variance": 0.25937145101035286
+        },
+        "after": {
+          "value_loss": 5.294269169514222,
+          "explained_variance": 0.3409486843308942
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "approx_kl": 7.766344534942965e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 2,
+            "approx_kl": 7.766344534942965e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 3,
+            "approx_kl": 7.766344534942965e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 4,
+            "approx_kl": 7.766344534942965e-14,
+            "clipfrac": 0.0
+          }
+        ],
+        "epochs_completed": 4,
+        "kl_threshold_exceeded": false,
+        "kl_early_stopped": false,
+        "approx_kl": 7.766344534942965e-14,
+        "approximate_kl": 7.766344534942965e-14,
+        "clipfrac": 0.0,
+        "actor_token_grad": 0.0,
+        "critic_token_grad": 7.146122932434082,
+        "policy": 0.0,
+        "value_loss": 5.748395612606635,
+        "entropy": 0.0,
+        "kl_bc": 0.0,
+        "kl_r8": 0.0,
+        "grad_norm": 4.432915102977019
+      }
+    },
+    {
+      "update": 3,
+      "actor_max_error": 0.0,
+      "optimizer": {
+        "decisions": 6969,
+        "advantage_mean": 1.3576731931266903,
+        "advantage_std": 3.4271444751813736,
+        "critic_only": true,
+        "before": {
+          "value_loss": 13.588595803781866,
+          "explained_variance": 0.3197828908388125
+        },
+        "after": {
+          "value_loss": 10.974316927679824,
+          "explained_variance": 0.36445249127686385
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "approx_kl": 7.92180211746528e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 2,
+            "approx_kl": 7.92180211746528e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 3,
+            "approx_kl": 7.92180211746528e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 4,
+            "approx_kl": 7.92180211746528e-14,
+            "clipfrac": 0.0
+          }
+        ],
+        "epochs_completed": 4,
+        "kl_threshold_exceeded": false,
+        "kl_early_stopped": false,
+        "approx_kl": 7.92180211746528e-14,
+        "approximate_kl": 7.92180211746528e-14,
+        "clipfrac": 0.0,
+        "actor_token_grad": 0.0,
+        "critic_token_grad": 6.337592124938965,
+        "policy": 0.0,
+        "value_loss": 11.601757006985801,
+        "entropy": 0.0,
+        "kl_bc": 0.0,
+        "kl_r8": 0.0,
+        "grad_norm": 5.442689964813845
+      }
+    },
+    {
+      "update": 4,
+      "actor_max_error": 0.0,
+      "optimizer": {
+        "decisions": 7162,
+        "advantage_mean": -0.09492292277490488,
+        "advantage_std": 3.0226073634997905,
+        "critic_only": true,
+        "before": {
+          "value_loss": 9.145165637347345,
+          "explained_variance": 0.300115839666688
+        },
+        "after": {
+          "value_loss": 8.385670002137983,
+          "explained_variance": 0.3579146946816556
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "approx_kl": 7.747118276434598e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 2,
+            "approx_kl": 7.747118276434598e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 3,
+            "approx_kl": 7.747118276434598e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 4,
+            "approx_kl": 7.747118276434598e-14,
+            "clipfrac": 0.0
+          }
+        ],
+        "epochs_completed": 4,
+        "kl_threshold_exceeded": false,
+        "kl_early_stopped": false,
+        "approx_kl": 7.747118276434598e-14,
+        "approximate_kl": 7.747118276434598e-14,
+        "clipfrac": 0.0,
+        "actor_token_grad": 0.0,
+        "critic_token_grad": 5.672486782073975,
+        "policy": 0.0,
+        "value_loss": 8.685388288327626,
+        "entropy": 0.0,
+        "kl_bc": 0.0,
+        "kl_r8": 0.0,
+        "grad_norm": 3.1658482711230005
+      }
+    },
+    {
+      "update": 5,
+      "actor_max_error": 0.0,
+      "optimizer": {
+        "decisions": 6998,
+        "advantage_mean": -0.3983525430746898,
+        "advantage_std": 2.96756927061035,
+        "critic_only": true,
+        "before": {
+          "value_loss": 8.965152065783693,
+          "explained_variance": 0.3009144255401881
+        },
+        "after": {
+          "value_loss": 8.429575594853222,
+          "explained_variance": 0.3309730337111205
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "approx_kl": 8.578701884888462e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 2,
+            "approx_kl": 8.578701884888462e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 3,
+            "approx_kl": 8.578701884888462e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 4,
+            "approx_kl": 8.578701884888462e-14,
+            "clipfrac": 0.0
+          }
+        ],
+        "epochs_completed": 4,
+        "kl_threshold_exceeded": false,
+        "kl_early_stopped": false,
+        "approx_kl": 8.578701884888462e-14,
+        "approximate_kl": 8.578701884888462e-14,
+        "clipfrac": 0.0,
+        "actor_token_grad": 0.0,
+        "critic_token_grad": 4.275543212890625,
+        "policy": 0.0,
+        "value_loss": 8.657840698957443,
+        "entropy": 0.0,
+        "kl_bc": 0.0,
+        "kl_r8": 0.0,
+        "grad_norm": 2.983175820537976
+      }
+    },
+    {
+      "update": 6,
+      "actor_max_error": 0.0,
+      "optimizer": {
+        "decisions": 6589,
+        "advantage_mean": -0.8674716170063637,
+        "advantage_std": 2.354155426184363,
+        "critic_only": true,
+        "before": {
+          "value_loss": 6.294554745586064,
+          "explained_variance": 0.39340005526208066
+        },
+        "after": {
+          "value_loss": 5.266364114233869,
+          "explained_variance": 0.4236497162719911
+        },
+        "epochs": [
+          {
+            "epoch": 1,
+            "approx_kl": 8.415763497263138e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 2,
+            "approx_kl": 8.415763497263138e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 3,
+            "approx_kl": 8.415763497263138e-14,
+            "clipfrac": 0.0
+          },
+          {
+            "epoch": 4,
+            "approx_kl": 8.415763497263138e-14,
+            "clipfrac": 0.0
+          }
+        ],
+        "epochs_completed": 4,
+        "kl_threshold_exceeded": false,
+        "kl_early_stopped": false,
+        "approx_kl": 8.415763497263138e-14,
+        "approximate_kl": 8.415763497263138e-14,
+        "clipfrac": 0.0,
+        "actor_token_grad": 0.0,
+        "critic_token_grad": 3.341858148574829,
+        "policy": 0.0,
+        "value_loss": 5.485636830329895,
+        "entropy": 0.0,
+        "kl_bc": 0.0,
+        "kl_r8": 0.0,
+        "grad_norm": 3.6039608671114993
+      }
+    }
+  ],
+  "warnings": []
+}

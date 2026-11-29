@@ -1,0 +1,116 @@
+{
+  "protected_files": 25473,
+  "all_protected_unchanged": true,
+  "old_source_files": 112,
+  "old_sources_unchanged": true,
+  "sampling_sources_match_spec": true,
+  "kernel_sha256": "1593d2fff38360f997799df75710c4b70291a1f95a7f361867a32f455e4791e0",
+  "groups": {
+    "training": 592,
+    "monitor": 171,
+    "confirmation": 673,
+    "search": 882
+  },
+  "groups_disjoint": true,
+  "hardcoded_item_literals": [],
+  "games": 16752,
+  "fights": 213239,
+  "r18_survivors": {
+    "training": 646,
+    "confirmation": 8,
+    "confirmation-v2-current-adapter": 3
+  },
+  "action_audit": {
+    "repeated_switches": 0,
+    "immediate_inverse_pairs": 0,
+    "budget_forced_ends": 1349,
+    "economic_cap_rounds": 12629,
+    "switch_cap_rounds": 0,
+    "hard_cap_rounds": 0,
+    "total_actions_ge_12_rounds": 93684
+  },
+  "errors": [],
+  "runtime_repairs": {
+    "runtime-api-repair-01": {
+      "completed_games": 2688,
+      "replayed_batch": 43,
+      "source_changed": [
+        "backpack_v2/buy_ppo_fast.py"
+      ],
+      "old_source_sha": "f56fba2fe1e403a147cc6083d34326a89035bbfdbe76fbfc0a62122e73c857e0",
+      "new_source_sha": "15c0be30a7306aafd485eb7c26a0851bb28cc0a43ef5118f37ffee2f546c03b8",
+      "model_optimizer_all_rng_exact": true,
+      "only_checkpoint_metadata_spec_hash_changed": true,
+      "protocol_otherwise_identical": true,
+      "original_checkpoint_unchanged": true,
+      "old_checkpoint": {
+        "checkpoint": "checkpoints/update-042.pt",
+        "sha256": "a49f65403ef47b81de8d8b221b19b48cdc8ab01c291090c3f6df032acea7d20e"
+      },
+      "new_checkpoint": {
+        "checkpoint": "checkpoints/update-042-runtime-api.pt",
+        "sha256": "12b55d545d4767d33f24e839bba84ec244c33aa4a5ecb93d7b7d92339970fe8c"
+      },
+      "initial_training_start_timestamp": 1795358744.549809,
+      "migration_timestamp": 1795364049.2322052
+    },
+    "fusion-identity-repair-02": {
+      "completed_games": 8192,
+      "source_changed": [
+        "backpack_v2/buy_ppo_fast.py"
+      ],
+      "old_source_sha": "15c0be30a7306aafd485eb7c26a0851bb28cc0a43ef5118f37ffee2f546c03b8",
+      "new_source_sha": "7eff9d9a9fbe468e950ad509a8249c0cc89ee9fa76e56d338777feeda27eebf7",
+      "model_optimizer_all_rng_exact": true,
+      "only_checkpoint_metadata_spec_hash_changed": true,
+      "protocol_otherwise_identical": true,
+      "original_checkpoint_unchanged": true,
+      "old_checkpoint": {
+        "checkpoint": "checkpoints/update-128.pt",
+        "sha256": "c8ae55e1a1b4f515379ff75e1497f8e82a6aa0fad1859a3563554c4834489312"
+      },
+      "new_checkpoint": {
+        "checkpoint": "checkpoints/update-128-identity.pt",
+        "sha256": "60c227b067d2e2f48eab2ea6dcf713fe1a87cd32b918cc70be12d419c20b2713"
+      },
+      "migration_timestamp": 1795373532.5299442,
+      "all_previous_monitor_checkpoints_revalidation_required": true
+    },
+    "fusion-identity-repair-03": {
+      "completed_games": 8320,
+      "source_changed": [
+        "backpack_v2/buy_ppo_fast.py"
+      ],
+      "old_source_sha": "7eff9d9a9fbe468e950ad509a8249c0cc89ee9fa76e56d338777feeda27eebf7",
+      "new_source_sha": "7749f3b65629021a92db35d15a060c331881daa041f22892981968d646c91812",
+      "model_optimizer_all_rng_exact": true,
+      "only_checkpoint_metadata_spec_hash_changed": true,
+      "protocol_otherwise_identical": true,
+      "original_checkpoint_unchanged": true,
+      "old_checkpoint": {
+        "checkpoint": "checkpoints/update-130.pt",
+        "sha256": "2cee8ff62272089ef2c0de4dc9656a52fff4f697f4c8185cc1624b10b7c7b6e2"
+      },
+      "new_checkpoint": {
+        "checkpoint": "checkpoints/update-130-canonical.pt",
+        "sha256": "e663226d27346796870341fc8e2e5ef57cad1a459d88814d576581af28a79322"
+      },
+      "migration_timestamp": 1795375420.039496,
+      "all_previous_monitor_checkpoints_revalidation_required": true
+    }
+  },
+  "prior_monitor_revalidation": {
+    "updates": [
+      0,
+      32,
+      64,
+      96,
+      128
+    ],
+    "all_complete": true,
+    "selected": 128,
+    "confirmation_used": false
+  },
+  "silver_started": false,
+  "placement_feedback": false
+}

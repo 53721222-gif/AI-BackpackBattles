@@ -44,7 +44,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "decompiled_full", "Items")
+SRC = os.path.join(ROOT, "oracle", "Items")
 OUT = os.path.join(ROOT, "gd_core_items")
 # 基类在 Items/ 内的相对名。★ 模块级常量：`shim_header()` 等模块级函数也要用，
 # 早先只在 main() 里当局部变量，导致生成文件头时 NameError。

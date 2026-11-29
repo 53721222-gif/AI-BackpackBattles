@@ -1,0 +1,75 @@
+{
+  "baseline": {
+    "n_states": 256,
+    "n_valid_spearman": 255,
+    "mean_spearman": 0.5461055462907352,
+    "mean_spearman_comp": 0.5455121673121996,
+    "median_spearman": 0.6126912492274788,
+    "top_k_regret_pp": 4.058837890625,
+    "top8_regret_pp": 0.1556396484375,
+    "model_minus_ref_pp": 1.0223388671875,
+    "oracle_minus_ref_pp": 5.0811767578125,
+    "pair_concordance_5pp": 0.8488262910798122,
+    "pair_concordance_10pp": 0.9076637407157326,
+    "wr_rmse": 0.28712262361403457
+  },
+  "models": [
+    {
+      "seed": 17,
+      "surrogate": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/late119b/campaign/models/value-17.pt",
+      "policy": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/late119b/campaign/models/policy-17.pt",
+      "ranking": {
+        "n_states": 256,
+        "n_valid_spearman": 255,
+        "mean_spearman": 0.5632117755516346,
+        "mean_spearman_comp": 0.5687849831558506,
+        "median_spearman": 0.628074041711141,
+        "top_k_regret_pp": 3.369140625,
+        "top8_regret_pp": 0.1129150390625,
+        "model_minus_ref_pp": 1.7120361328125,
+        "oracle_minus_ref_pp": 5.0811767578125,
+        "pair_concordance_5pp": 0.8696009389671362,
+        "pair_concordance_10pp": 0.9319716407832546,
+        "wr_rmse": 0.2732064009399552
+      }
+    },
+    {
+      "seed": 29,
+      "surrogate": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/late119b/campaign/models/value-29.pt",
+      "policy": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/late119b/campaign/models/policy-29.pt",
+      "ranking": {
+        "n_states": 256,
+        "n_valid_spearman": 255,
+        "mean_spearman": 0.5639932429342723,
+        "mean_spearman_comp": 0.5645728166747948,
+        "median_spearman": 0.6382688761769989,
+        "top_k_regret_pp": 3.363037109375,
+        "top8_regret_pp": 0.079345703125,
+        "model_minus_ref_pp": 1.7181396484375,
+        "oracle_minus_ref_pp": 5.0811767578125,
+        "pair_concordance_5pp": 0.8645539906103287,
+        "pair_concordance_10pp": 0.9275827143821742,
+        "wr_rmse": 0.2703071974825854
+      }
+    },
+    {
+      "seed": 43,
+      "surrogate": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/late119b/campaign/models/value-43.pt",
+      "policy": "/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/output/backpack_v2/late119b/campaign/models/policy-43.pt",
+      "ranking": {
+        "n_states": 256,
+        "n_valid_spearman": 255,
+        "mean_spearman": 0.5638762987572191,
+        "mean_spearman_comp": 0.5668117847390627,
+        "median_spearman": 0.6504436355879909,
+        "top_k_regret_pp": 3.2012939453125,
+        "top8_regret_pp": 0.091552734375,
+        "model_minus_ref_pp": 1.8798828125,
+        "oracle_minus_ref_pp": 5.0811767578125,
+        "pair_concordance_5pp": 0.8688967136150235,
+        "pair_concordance_10pp": 0.9314652261985145,
+        "wr_rmse": 0.2660946581860196
+      }
+    }
+  ]
+}

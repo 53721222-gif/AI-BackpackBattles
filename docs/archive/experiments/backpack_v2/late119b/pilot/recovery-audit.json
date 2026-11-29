@@ -1,0 +1,19 @@
+{
+  "scope": "pilot",
+  "resumed_at": "2026-11-18T13:01:19.883543+08:00",
+  "saved_states": 253,
+  "expected_states": 320,
+  "candidates_by_fight_count": {
+    "128": 1695,
+    "32": 1341
+  },
+  "teacher_index_updates": 3,
+  "changed_modules": [
+    "late_training.py",
+    "late_oracle.py",
+    "solver.py",
+    "late_release.py",
+    "late_experiment.py"
+  ],
+  "validation": "frozen schedule, engine, snapshot context, layouts, gem counts, outcomes, and teacher indices"
+}

@@ -1,0 +1,2843 @@
+{
+  "case_id": "06-spicy-pan",
+  "name": "火辣金锅",
+  "seed": 29,
+  "conclusion": "complete_candidates_not_returned_see_status_counts",
+  "generated": 486,
+  "generated_in_budget": 486,
+  "geometry_complete": 14,
+  "mechanism_complete": 14,
+  "invalid_complete": [],
+  "complete_status_counts": {
+    "static_screen_rejected": 9,
+    "race_not_returned": 5
+  },
+  "complete_ids": [
+    14,
+    30,
+    37,
+    182,
+    205,
+    224,
+    233,
+    238,
+    258,
+    313,
+    392,
+    400,
+    414,
+    462
+  ],
+  "first_complete_s": 1.0014321250491776,
+  "returned_geometry": {
+    "passed": false,
+    "checks": [
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Spicy Banana",
+          "dst": [
+            "Banana"
+          ],
+          "minimum": 2
+        },
+        "value": 2,
+        "passed": true
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Eggscalibur",
+          "dst": [
+            "Banana"
+          ],
+          "minimum": 2
+        },
+        "value": 1,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Mana Orb",
+          "dst": [
+            "Eggscalibur",
+            "Spicy Banana",
+            "Banana"
+          ],
+          "minimum": 2
+        },
+        "value": 1,
+        "passed": false
+      },
+      {
+        "rule": {
+          "kind": "edge",
+          "src": "Paradise Birb",
+          "dst": [
+            "Spicy Banana"
+          ],
+          "minimum": 1
+        },
+        "value": 1,
+        "passed": true
+      }
+    ],
+    "progress": 3.0
+  },
+  "returned_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 9.366666666666712,
+        "counts": {
+          "Battery/Activation": 4,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Protective Purse/Block": 1,
+          "Evil Cap/Activation": 1,
+          "Leather Helm/Activation": 1,
+          "Gold Armor/Regeneration": 1,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 2,
+          "Lightsaber/Activation": 5,
+          "Mana Orb/Mana": 19,
+          "Gold Armor/Block": 1,
+          "Gold Armor/Activation": 7,
+          "Gold Armor/Cold": 5,
+          "Spicy Banana/Health": 9,
+          "Eggscalibur/DealDamage": 4,
+          "Eggscalibur/Activation": 5,
+          "Lightsaber/DealDamage": 4,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Paradise Birb/Activation": 3,
+          "Blueberries/Mana": 6,
+          "Blueberries/Activation": 7,
+          "Cheese/TemporaryMaxHealth": 8,
+          "Cheese/Empower": 3,
+          "Cheese/Activation": 8,
+          "Gold Armor/Poison": 9,
+          "Banana/Health": 7,
+          "Banana/Stamina": 7,
+          "Banana/Activation": 7,
+          "Corrupted Crystal/Activation": 4,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Spicy Banana/Heat": 3,
+          "Spicy Banana/Activation": 3,
+          "Mana Crystal/Activation": 1,
+          "Mana Crystal/Mana": 4,
+          "Resistor/Heat": 1,
+          "Coil/Lucky": 2,
+          "Cheese/Mana": 1,
+          "Cheese/Heat": 2,
+          "Crown/InvulnerableEnd": 1,
+          "Eggscalibur/MissedAttack": 1,
+          "Eggscalibur/Mana": 1,
+          "Cheese/Spikes": 2,
+          "Wolf Badge/BattleRageStart": 1,
+          "Spiked Collar/Spikes": 1,
+          "Spiked Collar/Activation": 1,
+          "Wolf Badge/Activation": 1,
+          "Blueberries/Lucky": 1
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Gold Armor/Regeneration": 0.0,
+          "Lightsaber/Regeneration": 0.0,
+          "Lightsaber/Blind": 0.0,
+          "Lightsaber/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Gold Armor/Cold": 1.9333333333333313,
+          "Spicy Banana/Health": 2.3499999999999965,
+          "Eggscalibur/DealDamage": 2.3499999999999965,
+          "Eggscalibur/Activation": 2.3499999999999965,
+          "Lightsaber/DealDamage": 2.5166666666666626,
+          "Crown/Health": 2.5999999999999956,
+          "Crown/Activation": 2.5999999999999956,
+          "Paradise Birb/Activation": 3.099999999999994,
+          "Blueberries/Mana": 3.2499999999999933,
+          "Blueberries/Activation": 3.2499999999999933,
+          "Cheese/TemporaryMaxHealth": 3.516666666666659,
+          "Cheese/Empower": 3.516666666666659,
+          "Cheese/Activation": 3.516666666666659,
+          "Gold Armor/Poison": 3.7499999999999916,
+          "Banana/Health": 4.116666666666657,
+          "Banana/Stamina": 4.116666666666657,
+          "Banana/Activation": 4.116666666666657,
+          "Corrupted Crystal/Activation": 4.149999999999991,
+          "Crown/InvulnerableStart": 5.266666666666653,
+          "Crown/Mana": 5.266666666666653,
+          "Spicy Banana/Heat": 5.266666666666653,
+          "Spicy Banana/Activation": 5.266666666666653,
+          "Mana Crystal/Activation": 5.416666666666653,
+          "Mana Crystal/Mana": 5.416666666666653,
+          "Resistor/Heat": 5.416666666666653,
+          "Coil/Lucky": 5.416666666666653,
+          "Cheese/Mana": 6.366666666666649,
+          "Cheese/Heat": 6.399999999999983,
+          "Crown/InvulnerableEnd": 7.283333333333313,
+          "Eggscalibur/MissedAttack": 7.899999999999977,
+          "Eggscalibur/Mana": 7.899999999999977,
+          "Cheese/Spikes": 7.899999999999977,
+          "Wolf Badge/BattleRageStart": 8.266666666666657,
+          "Spiked Collar/Spikes": 8.266666666666657,
+          "Spiked Collar/Activation": 8.266666666666657,
+          "Wolf Badge/Activation": 8.266666666666657,
+          "Blueberries/Lucky": 8.816666666666684
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 12.883333333333553,
+        "counts": {
+          "Battery/Activation": 4,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Leather Helm/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Mana Orb/Mana": 35,
+          "Gold Armor/Regeneration": 1,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Lightsaber/Activation": 8,
+          "Gold Armor/Block": 1,
+          "Gold Armor/Activation": 11,
+          "Protective Purse/Block": 1,
+          "Gold Armor/Blind": 15,
+          "Gold Armor/Cold": 4,
+          "Spicy Banana/Health": 16,
+          "Eggscalibur/DealDamage": 4,
+          "Eggscalibur/Activation": 9,
+          "Crown/Blind": 7,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Lightsaber/MissedAttack": 3,
+          "Paradise Birb/Activation": 5,
+          "Blueberries/Mana": 12,
+          "Blueberries/Activation": 14,
+          "Cheese/TemporaryMaxHealth": 18,
+          "Cheese/Lucky": 4,
+          "Cheese/Activation": 18,
+          "Cheese/Heat": 8,
+          "Banana/Health": 16,
+          "Banana/Stamina": 16,
+          "Banana/Activation": 16,
+          "Corrupted Crystal/Activation": 6,
+          "Lightsaber/DealDamage": 4,
+          "Spicy Banana/Heat": 8,
+          "Spicy Banana/Activation": 8,
+          "Mana Crystal/Activation": 5,
+          "Mana Crystal/Mana": 20,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Resistor/Heat": 3,
+          "Coil/Heat": 2,
+          "Eggscalibur/MissedAttack": 5,
+          "Cheese/Empower": 2,
+          "Crown/InvulnerableEnd": 1,
+          "Blueberries/Lucky": 2,
+          "Cheese/Vampirism": 3,
+          "Eggscalibur/Mana": 4,
+          "Coil/Lucky": 6,
+          "Coil/Spikes": 2,
+          "Coil/Vampirism": 2,
+          "Coil/Empower": 4,
+          "Wolf Badge/BattleRageStart": 1,
+          "Spiked Collar/Spikes": 1,
+          "Spiked Collar/Activation": 1,
+          "Wolf Badge/Activation": 1,
+          "Cheese/Mana": 1,
+          "Coil/Regeneration": 2
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Gold Armor/Regeneration": 0.0,
+          "Lightsaber/Regeneration": 0.0,
+          "Lightsaber/Blind": 0.0,
+          "Lightsaber/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Gold Armor/Blind": 1.7666666666666653,
+          "Gold Armor/Cold": 1.7666666666666653,
+          "Spicy Banana/Health": 2.1833333333333305,
+          "Eggscalibur/DealDamage": 2.1833333333333305,
+          "Eggscalibur/Activation": 2.1833333333333305,
+          "Crown/Blind": 2.449999999999996,
+          "Crown/Health": 2.449999999999996,
+          "Crown/Activation": 2.449999999999996,
+          "Lightsaber/MissedAttack": 2.466666666666663,
+          "Paradise Birb/Activation": 2.966666666666661,
+          "Blueberries/Mana": 3.21666666666666,
+          "Blueberries/Activation": 3.21666666666666,
+          "Cheese/TemporaryMaxHealth": 3.4166666666666594,
+          "Cheese/Lucky": 3.4166666666666594,
+          "Cheese/Activation": 3.4166666666666594,
+          "Cheese/Heat": 3.483333333333326,
+          "Banana/Health": 3.9166666666666576,
+          "Banana/Stamina": 3.9166666666666576,
+          "Banana/Activation": 3.9166666666666576,
+          "Corrupted Crystal/Activation": 3.9999999999999907,
+          "Lightsaber/DealDamage": 4.733333333333322,
+          "Spicy Banana/Heat": 4.983333333333321,
+          "Spicy Banana/Activation": 4.983333333333321,
+          "Mana Crystal/Activation": 5.249999999999987,
+          "Mana Crystal/Mana": 5.249999999999987,
+          "Crown/InvulnerableStart": 5.249999999999987,
+          "Crown/Mana": 5.249999999999987,
+          "Resistor/Heat": 5.249999999999987,
+          "Coil/Heat": 5.249999999999987,
+          "Eggscalibur/MissedAttack": 6.099999999999984,
+          "Cheese/Empower": 6.099999999999984,
+          "Crown/InvulnerableEnd": 7.266666666666646,
+          "Blueberries/Lucky": 8.633333333333342,
+          "Cheese/Vampirism": 8.750000000000014,
+          "Eggscalibur/Mana": 9.016666666666694,
+          "Coil/Lucky": 9.183333333333369,
+          "Coil/Spikes": 9.183333333333369,
+          "Coil/Vampirism": 9.183333333333369,
+          "Coil/Empower": 9.183333333333369,
+          "Wolf Badge/BattleRageStart": 10.116666666666749,
+          "Spiked Collar/Spikes": 10.116666666666749,
+          "Spiked Collar/Activation": 10.116666666666749,
+          "Wolf Badge/Activation": 10.116666666666749,
+          "Cheese/Mana": 11.866666666666836,
+          "Coil/Regeneration": 12.5000000000002
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Battery/Activation": 4,
+          "Gold Armor/Regeneration": 1,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Lightsaber/Activation": 10,
+          "Gold Armor/Block": 12,
+          "Gold Armor/Activation": 12,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Evil Cap/Activation": 1,
+          "Mana Orb/Mana": 37,
+          "Leather Helm/Activation": 1,
+          "Protective Purse/Block": 1,
+          "Gold Armor/Cold": 11,
+          "Spicy Banana/Health": 18,
+          "Eggscalibur/DealDamage": 9,
+          "Eggscalibur/Activation": 9,
+          "Crown/Health": 7,
+          "Crown/Activation": 8,
+          "Lightsaber/DealDamage": 8,
+          "Paradise Birb/Activation": 6,
+          "Blueberries/Mana": 11,
+          "Blueberries/Activation": 16,
+          "Cheese/TemporaryMaxHealth": 19,
+          "Cheese/Regeneration": 4,
+          "Cheese/Activation": 19,
+          "Banana/Health": 17,
+          "Banana/Stamina": 17,
+          "Banana/Activation": 17,
+          "Corrupted Crystal/Activation": 8,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Mana Crystal/Activation": 5,
+          "Mana Crystal/Mana": 20,
+          "Resistor/Heat": 5,
+          "Coil/Lucky": 8,
+          "Coil/Regeneration": 4,
+          "Spicy Banana/Heat": 9,
+          "Spicy Banana/Activation": 8,
+          "Crown/InvulnerableEnd": 1,
+          "Cheese/Heat": 3,
+          "Lightsaber/MissedAttack": 1,
+          "Cheese/Vampirism": 5,
+          "Blueberries/Lucky": 5,
+          "Cheese/Lucky": 3,
+          "Eggscalibur/Mana": 4,
+          "Cheese/Mana": 2,
+          "Coil/Empower": 2,
+          "Cheese/Empower": 2,
+          "Coil/Heat": 4,
+          "Coil/Mana": 2
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Gold Armor/Regeneration": 0.0,
+          "Lightsaber/Regeneration": 0.0,
+          "Lightsaber/Blind": 0.0,
+          "Lightsaber/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Mana Orb/Mana": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Gold Armor/Cold": 1.6999999999999988,
+          "Spicy Banana/Health": 2.066666666666664,
+          "Eggscalibur/DealDamage": 2.066666666666664,
+          "Eggscalibur/Activation": 2.066666666666664,
+          "Crown/Health": 2.33333333333333,
+          "Crown/Activation": 2.33333333333333,
+          "Lightsaber/DealDamage": 2.3999999999999964,
+          "Paradise Birb/Activation": 2.716666666666662,
+          "Blueberries/Mana": 3.0666666666666607,
+          "Blueberries/Activation": 3.0666666666666607,
+          "Cheese/TemporaryMaxHealth": 3.099999999999994,
+          "Cheese/Regeneration": 3.099999999999994,
+          "Cheese/Activation": 3.099999999999994,
+          "Banana/Health": 3.8833333333333244,
+          "Banana/Stamina": 3.8833333333333244,
+          "Banana/Activation": 3.8833333333333244,
+          "Corrupted Crystal/Activation": 4.033333333333324,
+          "Crown/InvulnerableStart": 4.166666666666657,
+          "Crown/Mana": 4.166666666666657,
+          "Mana Crystal/Activation": 5.049999999999987,
+          "Mana Crystal/Mana": 5.049999999999987,
+          "Resistor/Heat": 5.049999999999987,
+          "Coil/Lucky": 5.049999999999987,
+          "Coil/Regeneration": 5.049999999999987,
+          "Spicy Banana/Heat": 5.2166666666666535,
+          "Spicy Banana/Activation": 5.2166666666666535,
+          "Crown/InvulnerableEnd": 6.183333333333317,
+          "Cheese/Heat": 6.333333333333316,
+          "Lightsaber/MissedAttack": 8.433333333333332,
+          "Cheese/Vampirism": 8.71666666666668,
+          "Blueberries/Lucky": 8.750000000000014,
+          "Cheese/Lucky": 9.05000000000003,
+          "Eggscalibur/Mana": 9.366666666666712,
+          "Cheese/Mana": 9.366666666666712,
+          "Coil/Empower": 9.400000000000047,
+          "Cheese/Empower": 11.066666666666796,
+          "Coil/Heat": 12.916666666666888,
+          "Coil/Mana": 12.916666666666888
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "reference_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 9.583333333333389,
+        "counts": {
+          "Battery/Activation": 3,
+          "Resistor/Heat": 5,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Gold Armor/Block": 1,
+          "Gold Armor/Activation": 6,
+          "Protective Purse/Block": 1,
+          "Evil Cap/Activation": 1,
+          "Leather Helm/Activation": 1,
+          "Sandbag/Blind": 2,
+          "Sandbag/Activation": 1,
+          "Spicy Banana/Health": 11,
+          "Eggscalibur/DealDamage": 7,
+          "Eggscalibur/Activation": 7,
+          "Lightsaber/DealDamage": 5,
+          "Lightsaber/Activation": 6,
+          "Gold Armor/Poison": 9,
+          "Gold Armor/Cold": 4,
+          "Gold Armor/Blind": 2,
+          "Crown/Blind": 1,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Paradise Birb/Activation": 4,
+          "Blueberries/Mana": 7,
+          "Blueberries/Activation": 15,
+          "Mana Orb/Mana": 42,
+          "Cheese/TemporaryMaxHealth": 14,
+          "Cheese/Regeneration": 4,
+          "Cheese/Activation": 14,
+          "Cheese/Empower": 3,
+          "Banana/Health": 25,
+          "Banana/Stamina": 25,
+          "Banana/Activation": 25,
+          "Spicy Banana/Heat": 18,
+          "Spicy Banana/Activation": 18,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Mana Crystal/Activation": 4,
+          "Mana Crystal/Mana": 16,
+          "Coil/Lucky": 6,
+          "Coil/Vampirism": 4,
+          "Blueberries/Lucky": 8,
+          "Eggscalibur/Mana": 4,
+          "Cheese/Vampirism": 2,
+          "Cheese/Spikes": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Cheese/Lucky": 3,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Spiked Collar/Spikes": 1,
+          "Spiked Collar/Activation": 1,
+          "Wolf Badge/Activation": 1,
+          "Cheese/Heat": 1,
+          "Coil/Mana": 2,
+          "Coil/Spikes": 2
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Sandbag/Blind": 0.0,
+          "Sandbag/Activation": 0.0,
+          "Spicy Banana/Health": 1.816666666666665,
+          "Eggscalibur/DealDamage": 1.816666666666665,
+          "Eggscalibur/Activation": 1.816666666666665,
+          "Lightsaber/DealDamage": 2.28333333333333,
+          "Lightsaber/Activation": 2.28333333333333,
+          "Gold Armor/Poison": 2.33333333333333,
+          "Gold Armor/Cold": 2.33333333333333,
+          "Gold Armor/Blind": 2.33333333333333,
+          "Crown/Blind": 2.549999999999996,
+          "Crown/Health": 2.549999999999996,
+          "Crown/Activation": 2.549999999999996,
+          "Paradise Birb/Activation": 2.749999999999995,
+          "Blueberries/Mana": 3.0333333333333274,
+          "Blueberries/Activation": 3.0333333333333274,
+          "Mana Orb/Mana": 3.0333333333333274,
+          "Cheese/TemporaryMaxHealth": 3.3166666666666598,
+          "Cheese/Regeneration": 3.3166666666666598,
+          "Cheese/Activation": 3.3166666666666598,
+          "Cheese/Empower": 3.6166666666666587,
+          "Banana/Health": 3.9999999999999907,
+          "Banana/Stamina": 3.9999999999999907,
+          "Banana/Activation": 3.9999999999999907,
+          "Spicy Banana/Heat": 3.9999999999999907,
+          "Spicy Banana/Activation": 3.9999999999999907,
+          "Crown/InvulnerableStart": 4.766666666666655,
+          "Crown/Mana": 4.766666666666655,
+          "Mana Crystal/Activation": 5.716666666666652,
+          "Mana Crystal/Mana": 5.716666666666652,
+          "Coil/Lucky": 5.716666666666652,
+          "Coil/Vampirism": 5.716666666666652,
+          "Blueberries/Lucky": 5.733333333333318,
+          "Eggscalibur/Mana": 6.516666666666649,
+          "Cheese/Vampirism": 6.516666666666649,
+          "Cheese/Spikes": 6.5333333333333155,
+          "Crown/InvulnerableEnd": 6.783333333333315,
+          "Cheese/Lucky": 7.616666666666645,
+          "Lightsaber/Regeneration": 8.51666666666667,
+          "Lightsaber/Blind": 8.51666666666667,
+          "Wolf Badge/BattleRageStart": 8.51666666666667,
+          "Spiked Collar/Spikes": 8.51666666666667,
+          "Spiked Collar/Activation": 8.51666666666667,
+          "Wolf Badge/Activation": 8.51666666666667,
+          "Cheese/Heat": 9.216666666666704,
+          "Coil/Mana": 9.333333333333377,
+          "Coil/Spikes": 9.333333333333377
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Battery/Activation": 3,
+          "Resistor/Heat": 5,
+          "Protective Purse/Block": 1,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Leather Helm/Activation": 1,
+          "Gold Armor/Block": 1,
+          "Gold Armor/Activation": 17,
+          "Sandbag/Blind": 2,
+          "Sandbag/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Spicy Banana/Health": 42,
+          "Eggscalibur/DealDamage": 17,
+          "Eggscalibur/Activation": 24,
+          "Lightsaber/DealDamage": 15,
+          "Lightsaber/Activation": 20,
+          "Gold Armor/Blind": 26,
+          "Gold Armor/Cold": 3,
+          "Crown/Blind": 14,
+          "Crown/Health": 14,
+          "Crown/Activation": 15,
+          "Paradise Birb/Activation": 10,
+          "Mana Orb/Mana": 156,
+          "Blueberries/Mana": 11,
+          "Blueberries/Activation": 53,
+          "Cheese/TemporaryMaxHealth": 52,
+          "Cheese/Empower": 7,
+          "Cheese/Activation": 52,
+          "Cheese/Mana": 5,
+          "Eggscalibur/MissedAttack": 7,
+          "Banana/Health": 95,
+          "Banana/Stamina": 95,
+          "Banana/Activation": 95,
+          "Spicy Banana/Heat": 71,
+          "Spicy Banana/Activation": 66,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Mana Crystal/Activation": 12,
+          "Mana Crystal/Mana": 48,
+          "Coil/Mana": 4,
+          "Coil/Regeneration": 4,
+          "Coil/Empower": 6,
+          "Coil/Lucky": 6,
+          "Blueberries/Lucky": 42,
+          "Cheese/Heat": 13,
+          "Eggscalibur/Mana": 16,
+          "Cheese/Spikes": 8,
+          "Lightsaber/MissedAttack": 4,
+          "Crown/InvulnerableEnd": 1,
+          "Cheese/Regeneration": 4,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Cheese/Lucky": 8,
+          "Coil/Spikes": 8,
+          "Coil/Vampirism": 4,
+          "Cheese/Vampirism": 7,
+          "Coil/Heat": 6,
+          "Wolf Badge/BattleRageStart": 1,
+          "Spiked Collar/Spikes": 1,
+          "Spiked Collar/Activation": 1,
+          "Wolf Badge/Activation": 1,
+          "Mana Orb/Vampirism": 2,
+          "Mana Orb/Heat": 2,
+          "Mana Orb/Empower": 2,
+          "Mana Orb/Regeneration": 2,
+          "Mana Orb/Lucky": 2,
+          "Mana Orb/Spikes": 2,
+          "Mana Orb/Activation": 2
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Sandbag/Blind": 0.0,
+          "Sandbag/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Spicy Banana/Health": 1.733333333333332,
+          "Eggscalibur/DealDamage": 1.733333333333332,
+          "Eggscalibur/Activation": 1.733333333333332,
+          "Lightsaber/DealDamage": 2.1333333333333306,
+          "Lightsaber/Activation": 2.1333333333333306,
+          "Gold Armor/Blind": 2.166666666666664,
+          "Gold Armor/Cold": 2.166666666666664,
+          "Crown/Blind": 2.28333333333333,
+          "Crown/Health": 2.28333333333333,
+          "Crown/Activation": 2.28333333333333,
+          "Paradise Birb/Activation": 2.716666666666662,
+          "Mana Orb/Mana": 2.716666666666662,
+          "Blueberries/Mana": 2.9499999999999944,
+          "Blueberries/Activation": 2.9499999999999944,
+          "Cheese/TemporaryMaxHealth": 3.0833333333333273,
+          "Cheese/Empower": 3.0833333333333273,
+          "Cheese/Activation": 3.0833333333333273,
+          "Cheese/Mana": 3.2333333333333267,
+          "Eggscalibur/MissedAttack": 3.4499999999999926,
+          "Banana/Health": 3.766666666666658,
+          "Banana/Stamina": 3.766666666666658,
+          "Banana/Activation": 3.766666666666658,
+          "Spicy Banana/Heat": 3.766666666666658,
+          "Spicy Banana/Activation": 3.766666666666658,
+          "Crown/InvulnerableStart": 4.216666666666657,
+          "Crown/Mana": 4.216666666666657,
+          "Mana Crystal/Activation": 5.399999999999986,
+          "Mana Crystal/Mana": 5.399999999999986,
+          "Coil/Mana": 5.399999999999986,
+          "Coil/Regeneration": 5.399999999999986,
+          "Coil/Empower": 5.399999999999986,
+          "Coil/Lucky": 5.399999999999986,
+          "Blueberries/Lucky": 5.566666666666652,
+          "Cheese/Heat": 5.7666666666666515,
+          "Eggscalibur/Mana": 6.1499999999999835,
+          "Cheese/Spikes": 6.1499999999999835,
+          "Lightsaber/MissedAttack": 6.199999999999983,
+          "Crown/InvulnerableEnd": 6.2333333333333165,
+          "Cheese/Regeneration": 7.833333333333311,
+          "Lightsaber/Regeneration": 7.849999999999977,
+          "Lightsaber/Blind": 7.849999999999977,
+          "Cheese/Lucky": 7.916666666666644,
+          "Coil/Spikes": 8.566666666666672,
+          "Coil/Vampirism": 8.566666666666672,
+          "Cheese/Vampirism": 10.616666666666774,
+          "Coil/Heat": 10.850000000000119,
+          "Wolf Badge/BattleRageStart": 11.333333333333476,
+          "Spiked Collar/Spikes": 11.333333333333476,
+          "Spiked Collar/Activation": 11.333333333333476,
+          "Wolf Badge/Activation": 11.333333333333476,
+          "Mana Orb/Vampirism": 12.133333333333516,
+          "Mana Orb/Heat": 12.133333333333516,
+          "Mana Orb/Empower": 12.133333333333516,
+          "Mana Orb/Regeneration": 12.133333333333516,
+          "Mana Orb/Lucky": 12.133333333333516,
+          "Mana Orb/Spikes": 12.133333333333516,
+          "Mana Orb/Activation": 12.133333333333516
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Battery/Activation": 3,
+          "Resistor/Heat": 7,
+          "Leather Helm/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Gold Armor/Block": 12,
+          "Gold Armor/Activation": 13,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Sandbag/Blind": 2,
+          "Sandbag/Activation": 1,
+          "Protective Purse/Block": 1,
+          "Spicy Banana/Health": 30,
+          "Eggscalibur/DealDamage": 17,
+          "Eggscalibur/Activation": 18,
+          "Gold Armor/Cold": 11,
+          "Gold Armor/Blind": 1,
+          "Lightsaber/DealDamage": 13,
+          "Lightsaber/Activation": 14,
+          "Crown/Blind": 1,
+          "Crown/Health": 11,
+          "Crown/Activation": 12,
+          "Paradise Birb/Activation": 9,
+          "Mana Orb/Mana": 125,
+          "Blueberries/Mana": 7,
+          "Blueberries/Activation": 43,
+          "Cheese/TemporaryMaxHealth": 41,
+          "Cheese/Regeneration": 9,
+          "Cheese/Activation": 41,
+          "Cheese/Heat": 8,
+          "Banana/Health": 76,
+          "Banana/Stamina": 76,
+          "Banana/Activation": 76,
+          "Spicy Banana/Heat": 57,
+          "Spicy Banana/Activation": 54,
+          "Eggscalibur/MissedAttack": 1,
+          "Mana Crystal/Activation": 8,
+          "Mana Crystal/Mana": 35,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Coil/Empower": 8,
+          "Coil/Lucky": 6,
+          "Cheese/Mana": 7,
+          "Crown/InvulnerableEnd": 1,
+          "Blueberries/Lucky": 36,
+          "Eggscalibur/Mana": 13,
+          "Cheese/Vampirism": 6,
+          "Cheese/Lucky": 4,
+          "Coil/Spikes": 4,
+          "Coil/Mana": 2,
+          "Coil/Heat": 6,
+          "Cheese/Empower": 4,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Coil/Vampirism": 4,
+          "Cheese/Spikes": 3
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Sandbag/Blind": 0.0,
+          "Sandbag/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Spicy Banana/Health": 1.649999999999999,
+          "Eggscalibur/DealDamage": 1.649999999999999,
+          "Eggscalibur/Activation": 1.649999999999999,
+          "Gold Armor/Cold": 2.0999999999999974,
+          "Gold Armor/Blind": 2.0999999999999974,
+          "Lightsaber/DealDamage": 2.1333333333333306,
+          "Lightsaber/Activation": 2.1333333333333306,
+          "Crown/Blind": 2.28333333333333,
+          "Crown/Health": 2.28333333333333,
+          "Crown/Activation": 2.28333333333333,
+          "Paradise Birb/Activation": 2.666666666666662,
+          "Mana Orb/Mana": 2.666666666666662,
+          "Blueberries/Mana": 2.8166666666666615,
+          "Blueberries/Activation": 2.8166666666666615,
+          "Cheese/TemporaryMaxHealth": 3.133333333333327,
+          "Cheese/Regeneration": 3.133333333333327,
+          "Cheese/Activation": 3.133333333333327,
+          "Cheese/Heat": 3.3333333333333264,
+          "Banana/Health": 3.4999999999999925,
+          "Banana/Stamina": 3.4999999999999925,
+          "Banana/Activation": 3.4999999999999925,
+          "Spicy Banana/Heat": 3.4999999999999925,
+          "Spicy Banana/Activation": 3.4999999999999925,
+          "Eggscalibur/MissedAttack": 4.766666666666655,
+          "Mana Crystal/Activation": 5.18333333333332,
+          "Mana Crystal/Mana": 5.18333333333332,
+          "Crown/InvulnerableStart": 5.18333333333332,
+          "Crown/Mana": 5.18333333333332,
+          "Coil/Empower": 5.18333333333332,
+          "Coil/Lucky": 5.18333333333332,
+          "Cheese/Mana": 5.899999999999984,
+          "Crown/InvulnerableEnd": 7.19999999999998,
+          "Blueberries/Lucky": 7.366666666666646,
+          "Eggscalibur/Mana": 7.999999999999977,
+          "Cheese/Vampirism": 7.999999999999977,
+          "Cheese/Lucky": 8.18333333333332,
+          "Coil/Spikes": 8.900000000000022,
+          "Coil/Mana": 8.900000000000022,
+          "Coil/Heat": 8.900000000000022,
+          "Cheese/Empower": 8.950000000000024,
+          "Lightsaber/Regeneration": 9.750000000000064,
+          "Lightsaber/Blind": 9.750000000000064,
+          "Coil/Vampirism": 11.533333333333486,
+          "Cheese/Spikes": 12.866666666666886
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_dynamic": {
+    "passed": true,
+    "passes": 3,
+    "fights": 3,
+    "probes": [
+      {
+        "horizon_s": 15,
+        "observed_s": 9.583333333333389,
+        "counts": {
+          "Battery/Activation": 3,
+          "Resistor/Heat": 5,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Gold Armor/Block": 1,
+          "Gold Armor/Activation": 6,
+          "Protective Purse/Block": 1,
+          "Evil Cap/Activation": 1,
+          "Leather Helm/Activation": 1,
+          "Sandbag/Blind": 2,
+          "Sandbag/Activation": 1,
+          "Spicy Banana/Health": 11,
+          "Eggscalibur/DealDamage": 7,
+          "Eggscalibur/Activation": 7,
+          "Lightsaber/DealDamage": 5,
+          "Lightsaber/Activation": 6,
+          "Gold Armor/Poison": 9,
+          "Gold Armor/Cold": 4,
+          "Gold Armor/Blind": 2,
+          "Crown/Blind": 1,
+          "Crown/Health": 4,
+          "Crown/Activation": 5,
+          "Paradise Birb/Activation": 4,
+          "Blueberries/Mana": 7,
+          "Blueberries/Activation": 15,
+          "Mana Orb/Mana": 42,
+          "Cheese/TemporaryMaxHealth": 14,
+          "Cheese/Regeneration": 4,
+          "Cheese/Activation": 14,
+          "Cheese/Empower": 3,
+          "Banana/Health": 25,
+          "Banana/Stamina": 25,
+          "Banana/Activation": 25,
+          "Spicy Banana/Heat": 18,
+          "Spicy Banana/Activation": 18,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Mana Crystal/Activation": 4,
+          "Mana Crystal/Mana": 16,
+          "Coil/Lucky": 6,
+          "Coil/Vampirism": 4,
+          "Blueberries/Lucky": 8,
+          "Eggscalibur/Mana": 4,
+          "Cheese/Vampirism": 2,
+          "Cheese/Spikes": 1,
+          "Crown/InvulnerableEnd": 1,
+          "Cheese/Lucky": 3,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Wolf Badge/BattleRageStart": 1,
+          "Spiked Collar/Spikes": 1,
+          "Spiked Collar/Activation": 1,
+          "Wolf Badge/Activation": 1,
+          "Cheese/Heat": 1,
+          "Coil/Mana": 2,
+          "Coil/Spikes": 2
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Sandbag/Blind": 0.0,
+          "Sandbag/Activation": 0.0,
+          "Spicy Banana/Health": 1.816666666666665,
+          "Eggscalibur/DealDamage": 1.816666666666665,
+          "Eggscalibur/Activation": 1.816666666666665,
+          "Lightsaber/DealDamage": 2.28333333333333,
+          "Lightsaber/Activation": 2.28333333333333,
+          "Gold Armor/Poison": 2.33333333333333,
+          "Gold Armor/Cold": 2.33333333333333,
+          "Gold Armor/Blind": 2.33333333333333,
+          "Crown/Blind": 2.549999999999996,
+          "Crown/Health": 2.549999999999996,
+          "Crown/Activation": 2.549999999999996,
+          "Paradise Birb/Activation": 2.749999999999995,
+          "Blueberries/Mana": 3.0333333333333274,
+          "Blueberries/Activation": 3.0333333333333274,
+          "Mana Orb/Mana": 3.0333333333333274,
+          "Cheese/TemporaryMaxHealth": 3.3166666666666598,
+          "Cheese/Regeneration": 3.3166666666666598,
+          "Cheese/Activation": 3.3166666666666598,
+          "Cheese/Empower": 3.6166666666666587,
+          "Banana/Health": 3.9999999999999907,
+          "Banana/Stamina": 3.9999999999999907,
+          "Banana/Activation": 3.9999999999999907,
+          "Spicy Banana/Heat": 3.9999999999999907,
+          "Spicy Banana/Activation": 3.9999999999999907,
+          "Crown/InvulnerableStart": 4.766666666666655,
+          "Crown/Mana": 4.766666666666655,
+          "Mana Crystal/Activation": 5.716666666666652,
+          "Mana Crystal/Mana": 5.716666666666652,
+          "Coil/Lucky": 5.716666666666652,
+          "Coil/Vampirism": 5.716666666666652,
+          "Blueberries/Lucky": 5.733333333333318,
+          "Eggscalibur/Mana": 6.516666666666649,
+          "Cheese/Vampirism": 6.516666666666649,
+          "Cheese/Spikes": 6.5333333333333155,
+          "Crown/InvulnerableEnd": 6.783333333333315,
+          "Cheese/Lucky": 7.616666666666645,
+          "Lightsaber/Regeneration": 8.51666666666667,
+          "Lightsaber/Blind": 8.51666666666667,
+          "Wolf Badge/BattleRageStart": 8.51666666666667,
+          "Spiked Collar/Spikes": 8.51666666666667,
+          "Spiked Collar/Activation": 8.51666666666667,
+          "Wolf Badge/Activation": 8.51666666666667,
+          "Cheese/Heat": 9.216666666666704,
+          "Coil/Mana": 9.333333333333377,
+          "Coil/Spikes": 9.333333333333377
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Battery/Activation": 3,
+          "Resistor/Heat": 5,
+          "Protective Purse/Block": 1,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Leather Helm/Activation": 1,
+          "Gold Armor/Block": 1,
+          "Gold Armor/Activation": 17,
+          "Sandbag/Blind": 2,
+          "Sandbag/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Spicy Banana/Health": 42,
+          "Eggscalibur/DealDamage": 17,
+          "Eggscalibur/Activation": 24,
+          "Lightsaber/DealDamage": 15,
+          "Lightsaber/Activation": 20,
+          "Gold Armor/Blind": 26,
+          "Gold Armor/Cold": 3,
+          "Crown/Blind": 14,
+          "Crown/Health": 14,
+          "Crown/Activation": 15,
+          "Paradise Birb/Activation": 10,
+          "Mana Orb/Mana": 156,
+          "Blueberries/Mana": 11,
+          "Blueberries/Activation": 53,
+          "Cheese/TemporaryMaxHealth": 52,
+          "Cheese/Empower": 7,
+          "Cheese/Activation": 52,
+          "Cheese/Mana": 5,
+          "Eggscalibur/MissedAttack": 7,
+          "Banana/Health": 95,
+          "Banana/Stamina": 95,
+          "Banana/Activation": 95,
+          "Spicy Banana/Heat": 71,
+          "Spicy Banana/Activation": 66,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Mana Crystal/Activation": 12,
+          "Mana Crystal/Mana": 48,
+          "Coil/Mana": 4,
+          "Coil/Regeneration": 4,
+          "Coil/Empower": 6,
+          "Coil/Lucky": 6,
+          "Blueberries/Lucky": 42,
+          "Cheese/Heat": 13,
+          "Eggscalibur/Mana": 16,
+          "Cheese/Spikes": 8,
+          "Lightsaber/MissedAttack": 4,
+          "Crown/InvulnerableEnd": 1,
+          "Cheese/Regeneration": 4,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Cheese/Lucky": 8,
+          "Coil/Spikes": 8,
+          "Coil/Vampirism": 4,
+          "Cheese/Vampirism": 7,
+          "Coil/Heat": 6,
+          "Wolf Badge/BattleRageStart": 1,
+          "Spiked Collar/Spikes": 1,
+          "Spiked Collar/Activation": 1,
+          "Wolf Badge/Activation": 1,
+          "Mana Orb/Vampirism": 2,
+          "Mana Orb/Heat": 2,
+          "Mana Orb/Empower": 2,
+          "Mana Orb/Regeneration": 2,
+          "Mana Orb/Lucky": 2,
+          "Mana Orb/Spikes": 2,
+          "Mana Orb/Activation": 2
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Sandbag/Blind": 0.0,
+          "Sandbag/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Spicy Banana/Health": 1.733333333333332,
+          "Eggscalibur/DealDamage": 1.733333333333332,
+          "Eggscalibur/Activation": 1.733333333333332,
+          "Lightsaber/DealDamage": 2.1333333333333306,
+          "Lightsaber/Activation": 2.1333333333333306,
+          "Gold Armor/Blind": 2.166666666666664,
+          "Gold Armor/Cold": 2.166666666666664,
+          "Crown/Blind": 2.28333333333333,
+          "Crown/Health": 2.28333333333333,
+          "Crown/Activation": 2.28333333333333,
+          "Paradise Birb/Activation": 2.716666666666662,
+          "Mana Orb/Mana": 2.716666666666662,
+          "Blueberries/Mana": 2.9499999999999944,
+          "Blueberries/Activation": 2.9499999999999944,
+          "Cheese/TemporaryMaxHealth": 3.0833333333333273,
+          "Cheese/Empower": 3.0833333333333273,
+          "Cheese/Activation": 3.0833333333333273,
+          "Cheese/Mana": 3.2333333333333267,
+          "Eggscalibur/MissedAttack": 3.4499999999999926,
+          "Banana/Health": 3.766666666666658,
+          "Banana/Stamina": 3.766666666666658,
+          "Banana/Activation": 3.766666666666658,
+          "Spicy Banana/Heat": 3.766666666666658,
+          "Spicy Banana/Activation": 3.766666666666658,
+          "Crown/InvulnerableStart": 4.216666666666657,
+          "Crown/Mana": 4.216666666666657,
+          "Mana Crystal/Activation": 5.399999999999986,
+          "Mana Crystal/Mana": 5.399999999999986,
+          "Coil/Mana": 5.399999999999986,
+          "Coil/Regeneration": 5.399999999999986,
+          "Coil/Empower": 5.399999999999986,
+          "Coil/Lucky": 5.399999999999986,
+          "Blueberries/Lucky": 5.566666666666652,
+          "Cheese/Heat": 5.7666666666666515,
+          "Eggscalibur/Mana": 6.1499999999999835,
+          "Cheese/Spikes": 6.1499999999999835,
+          "Lightsaber/MissedAttack": 6.199999999999983,
+          "Crown/InvulnerableEnd": 6.2333333333333165,
+          "Cheese/Regeneration": 7.833333333333311,
+          "Lightsaber/Regeneration": 7.849999999999977,
+          "Lightsaber/Blind": 7.849999999999977,
+          "Cheese/Lucky": 7.916666666666644,
+          "Coil/Spikes": 8.566666666666672,
+          "Coil/Vampirism": 8.566666666666672,
+          "Cheese/Vampirism": 10.616666666666774,
+          "Coil/Heat": 10.850000000000119,
+          "Wolf Badge/BattleRageStart": 11.333333333333476,
+          "Spiked Collar/Spikes": 11.333333333333476,
+          "Spiked Collar/Activation": 11.333333333333476,
+          "Wolf Badge/Activation": 11.333333333333476,
+          "Mana Orb/Vampirism": 12.133333333333516,
+          "Mana Orb/Heat": 12.133333333333516,
+          "Mana Orb/Empower": 12.133333333333516,
+          "Mana Orb/Regeneration": 12.133333333333516,
+          "Mana Orb/Lucky": 12.133333333333516,
+          "Mana Orb/Spikes": 12.133333333333516,
+          "Mana Orb/Activation": 12.133333333333516
+        },
+        "formal_ev_capped": false
+      },
+      {
+        "horizon_s": 15,
+        "observed_s": 15,
+        "counts": {
+          "Battery/Activation": 3,
+          "Resistor/Heat": 7,
+          "Leather Helm/Activation": 1,
+          "Evil Cap/Activation": 1,
+          "Gold Armor/Block": 12,
+          "Gold Armor/Activation": 13,
+          "Snowball/Cold": 4,
+          "Snowball/Activation": 4,
+          "Sandbag/Blind": 2,
+          "Sandbag/Activation": 1,
+          "Protective Purse/Block": 1,
+          "Spicy Banana/Health": 30,
+          "Eggscalibur/DealDamage": 17,
+          "Eggscalibur/Activation": 18,
+          "Gold Armor/Cold": 11,
+          "Gold Armor/Blind": 1,
+          "Lightsaber/DealDamage": 13,
+          "Lightsaber/Activation": 14,
+          "Crown/Blind": 1,
+          "Crown/Health": 11,
+          "Crown/Activation": 12,
+          "Paradise Birb/Activation": 9,
+          "Mana Orb/Mana": 125,
+          "Blueberries/Mana": 7,
+          "Blueberries/Activation": 43,
+          "Cheese/TemporaryMaxHealth": 41,
+          "Cheese/Regeneration": 9,
+          "Cheese/Activation": 41,
+          "Cheese/Heat": 8,
+          "Banana/Health": 76,
+          "Banana/Stamina": 76,
+          "Banana/Activation": 76,
+          "Spicy Banana/Heat": 57,
+          "Spicy Banana/Activation": 54,
+          "Eggscalibur/MissedAttack": 1,
+          "Mana Crystal/Activation": 8,
+          "Mana Crystal/Mana": 35,
+          "Crown/InvulnerableStart": 1,
+          "Crown/Mana": 1,
+          "Coil/Empower": 8,
+          "Coil/Lucky": 6,
+          "Cheese/Mana": 7,
+          "Crown/InvulnerableEnd": 1,
+          "Blueberries/Lucky": 36,
+          "Eggscalibur/Mana": 13,
+          "Cheese/Vampirism": 6,
+          "Cheese/Lucky": 4,
+          "Coil/Spikes": 4,
+          "Coil/Mana": 2,
+          "Coil/Heat": 6,
+          "Cheese/Empower": 4,
+          "Lightsaber/Regeneration": 1,
+          "Lightsaber/Blind": 1,
+          "Coil/Vampirism": 4,
+          "Cheese/Spikes": 3
+        },
+        "first_s": {
+          "Battery/Activation": 0.0,
+          "Resistor/Heat": 0.0,
+          "Leather Helm/Activation": 0.0,
+          "Evil Cap/Activation": 0.0,
+          "Gold Armor/Block": 0.0,
+          "Gold Armor/Activation": 0.0,
+          "Snowball/Cold": 0.0,
+          "Snowball/Activation": 0.0,
+          "Sandbag/Blind": 0.0,
+          "Sandbag/Activation": 0.0,
+          "Protective Purse/Block": 0.0,
+          "Spicy Banana/Health": 1.649999999999999,
+          "Eggscalibur/DealDamage": 1.649999999999999,
+          "Eggscalibur/Activation": 1.649999999999999,
+          "Gold Armor/Cold": 2.0999999999999974,
+          "Gold Armor/Blind": 2.0999999999999974,
+          "Lightsaber/DealDamage": 2.1333333333333306,
+          "Lightsaber/Activation": 2.1333333333333306,
+          "Crown/Blind": 2.28333333333333,
+          "Crown/Health": 2.28333333333333,
+          "Crown/Activation": 2.28333333333333,
+          "Paradise Birb/Activation": 2.666666666666662,
+          "Mana Orb/Mana": 2.666666666666662,
+          "Blueberries/Mana": 2.8166666666666615,
+          "Blueberries/Activation": 2.8166666666666615,
+          "Cheese/TemporaryMaxHealth": 3.133333333333327,
+          "Cheese/Regeneration": 3.133333333333327,
+          "Cheese/Activation": 3.133333333333327,
+          "Cheese/Heat": 3.3333333333333264,
+          "Banana/Health": 3.4999999999999925,
+          "Banana/Stamina": 3.4999999999999925,
+          "Banana/Activation": 3.4999999999999925,
+          "Spicy Banana/Heat": 3.4999999999999925,
+          "Spicy Banana/Activation": 3.4999999999999925,
+          "Eggscalibur/MissedAttack": 4.766666666666655,
+          "Mana Crystal/Activation": 5.18333333333332,
+          "Mana Crystal/Mana": 5.18333333333332,
+          "Crown/InvulnerableStart": 5.18333333333332,
+          "Crown/Mana": 5.18333333333332,
+          "Coil/Empower": 5.18333333333332,
+          "Coil/Lucky": 5.18333333333332,
+          "Cheese/Mana": 5.899999999999984,
+          "Crown/InvulnerableEnd": 7.19999999999998,
+          "Blueberries/Lucky": 7.366666666666646,
+          "Eggscalibur/Mana": 7.999999999999977,
+          "Cheese/Vampirism": 7.999999999999977,
+          "Cheese/Lucky": 8.18333333333332,
+          "Coil/Spikes": 8.900000000000022,
+          "Coil/Mana": 8.900000000000022,
+          "Coil/Heat": 8.900000000000022,
+          "Cheese/Empower": 8.950000000000024,
+          "Lightsaber/Regeneration": 9.750000000000064,
+          "Lightsaber/Blind": 9.750000000000064,
+          "Coil/Vampirism": 11.533333333333486,
+          "Cheese/Spikes": 12.866666666666886
+        },
+        "formal_ev_capped": false
+      }
+    ]
+  },
+  "witness_kind": "human_reference",
+  "witness_shadow_live_dynamic": null,
+  "feasible_witness_verified": true,
+  "online": {
+    "board": {
+      "schema": 2,
+      "version": 2,
+      "game_version": "1.1.9",
+      "run": "run_id:40a1ba40-8995-418f-886f-e2cd683fc4ac",
+      "split": "train",
+      "name": "run_id:40a1ba40-8995-418f-886f-e2cd683fc4ac:r17",
+      "character": "Engineer",
+      "round": 17,
+      "board": [
+        7,
+        9
+      ],
+      "health_override": 320,
+      "base_max_stamina": 5,
+      "snapshot_stamina": 11.0,
+      "class_modifiers": {
+        "stamina": 11.0
+      },
+      "items": [
+        {
+          "id": "Engineer Box",
+          "gems": [],
+          "at": [
+            4,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            2
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            4,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            0,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            2,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            5,
+            0
+          ],
+          "r": 90
+        },
+        {
+          "id": "Stamina Sack",
+          "gems": [],
+          "at": [
+            6,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            4,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 90
+        },
+        {
+          "id": "Protective Purse",
+          "gems": [],
+          "at": [
+            3,
+            4
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Bag",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Fanny Pack",
+          "gems": [],
+          "at": [
+            4,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Lightsaber",
+          "gems": [],
+          "at": [
+            0,
+            5
+          ],
+          "r": 90
+        },
+        {
+          "id": "Cheese",
+          "gems": [],
+          "at": [
+            1,
+            4
+          ],
+          "r": 90
+        },
+        {
+          "id": "Cheese",
+          "gems": [],
+          "at": [
+            3,
+            2
+          ],
+          "r": 270
+        },
+        {
+          "id": "Spicy Banana",
+          "gems": [],
+          "at": [
+            2,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Crown",
+          "gems": [],
+          "at": [
+            6,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Blueberries",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 270
+        },
+        {
+          "id": "Blueberries",
+          "gems": [],
+          "at": [
+            2,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            4,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            5,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Orb",
+          "gems": [],
+          "at": [
+            1,
+            5
+          ],
+          "r": 0
+        },
+        {
+          "id": "Banana",
+          "gems": [],
+          "at": [
+            1,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Banana",
+          "gems": [],
+          "at": [
+            1,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Banana",
+          "gems": [],
+          "at": [
+            3,
+            7
+          ],
+          "r": 180
+        },
+        {
+          "id": "Banana",
+          "gems": [],
+          "at": [
+            1,
+            7
+          ],
+          "r": 180
+        },
+        {
+          "id": "Stoned",
+          "gems": [],
+          "at": [
+            4,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Mana Crystal",
+          "gems": [],
+          "at": [
+            5,
+            7
+          ],
+          "r": 90
+        },
+        {
+          "id": "Battery",
+          "gems": [],
+          "at": [
+            4,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Battery",
+          "gems": [],
+          "at": [
+            6,
+            7
+          ],
+          "r": 0
+        },
+        {
+          "id": "Coil",
+          "gems": [],
+          "at": [
+            5,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Resistor",
+          "gems": [],
+          "at": [
+            5,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Resistor",
+          "gems": [],
+          "at": [
+            6,
+            8
+          ],
+          "r": 0
+        },
+        {
+          "id": "Evil Cap",
+          "gems": [],
+          "at": [
+            0,
+            3
+          ],
+          "r": 90
+        },
+        {
+          "id": "Spiked Collar",
+          "gems": [],
+          "at": [
+            6,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            3,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Leather Helm",
+          "gems": [],
+          "at": [
+            0,
+            1
+          ],
+          "r": 90
+        },
+        {
+          "id": "Star of Courage",
+          "gems": [],
+          "at": [
+            1,
+            1
+          ],
+          "r": 0
+        },
+        {
+          "id": "Snowball",
+          "gems": [],
+          "at": [
+            0,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Snowball",
+          "gems": [],
+          "at": [
+            1,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Snowball",
+          "gems": [],
+          "at": [
+            6,
+            6
+          ],
+          "r": 0
+        },
+        {
+          "id": "Eggscalibur",
+          "gems": [],
+          "at": [
+            3,
+            3
+          ],
+          "r": 0
+        },
+        {
+          "id": "Gold Armor",
+          "gems": [],
+          "at": [
+            5,
+            3
+          ],
+          "r": 270
+        },
+        {
+          "id": "Paradise Birb",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Wolf Badge",
+          "gems": [],
+          "at": [
+            5,
+            2
+          ],
+          "r": 90
+        },
+        {
+          "id": "Corrupted Crystal",
+          "gems": [],
+          "at": [
+            2,
+            0
+          ],
+          "r": 0
+        },
+        {
+          "id": "Snowball",
+          "gems": [],
+          "at": [
+            3,
+            0
+          ],
+          "r": 0
+        }
+      ],
+      "storage": [
+        {
+          "id": "Sandbag",
+          "gems": []
+        }
+      ],
+      "group": "run:40a1ba40-8995-418f-886f-e2cd683fc4ac",
+      "date": "2026-10-10",
+      "rating": 487.887811,
+      "prior_wins": 11,
+      "source_tag": "shard_train",
+      "gem_pool": []
+    },
+    "win_rate": 0.1590909090909091,
+    "mean_margin": -0.7417672644634798,
+    "eval_count": 44,
+    "surr_score": 1.1721233129501343,
+    "origin": "bag_seam_anchor",
+    "lns_rounds": 8,
+    "unique_seen": 437,
+    "total_sims": 624,
+    "elapsed_s": 28.138232166995294,
+    "method": "v3"
+  },
+  "returned_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.109375
+  },
+  "reference_independent": {
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "win_rate": 0.5
+  },
+  "representatives": [
+    {
+      "candidate_id": 238,
+      "status": "static_screen_rejected",
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.109375,
+      "delta_pp": 0.0
+    },
+    {
+      "candidate_id": 233,
+      "status": "race_not_returned",
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "win_rate": 0.1328125,
+      "delta_pp": 2.34375
+    }
+  ],
+  "panel_metadata": {
+    "available_groups": 149,
+    "selected_groups": 80,
+    "relaxed_rank_or_wins": 19
+  },
+  "confirmation_schedule": [
+    [
+      "run_id:f7de8cf1-6ece-42ee-b339-54bff27f9115:r17",
+      2877245806
+    ],
+    [
+      "run_id:d0d2e8ff-ded0-4ec5-a8bb-244a087114ef:r17",
+      2877245807
+    ],
+    [
+      "run_id:4900148b-b2ab-4fa5-b0c6-4782dd04fce1:r17",
+      2877245808
+    ],
+    [
+      "run_id:c237238a-4f11-47d6-b33d-aec40706d775:r17",
+      2877245809
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r17",
+      2877245810
+    ],
+    [
+      "run_id:fe6e8e09-e67d-4bab-8630-58ac7d4b89ec:r17",
+      2877245811
+    ],
+    [
+      "run_id:76f7aa9c-9702-44c4-aca0-5e64683b96a7:r17",
+      2877245812
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      2877245813
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r17",
+      2877245814
+    ],
+    [
+      "run_id:2f913e90-a771-4edc-be85-b163b93caccc:r17",
+      2877245815
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r17",
+      2877245816
+    ],
+    [
+      "run_id:18fc3664-fac3-45c9-ab79-cdd75ebfd7c4:r17",
+      2877245817
+    ],
+    [
+      "run_id:7abbc2a5-8faf-48c0-b0e2-7b15d3eac298:r17",
+      2877245818
+    ],
+    [
+      "run_id:1d751fae-8ab3-4309-9d08-59e30e15f13e:r17",
+      2877245819
+    ],
+    [
+      "run_id:7de8a9d5-ff56-47de-8ece-4d21842f8f5c:r17",
+      2877245820
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r17",
+      2877245821
+    ],
+    [
+      "run_id:ac2ec0e4-84f8-47d1-a43c-8a00edd08d80:r17",
+      2877245822
+    ],
+    [
+      "run_id:76f7aa9c-9702-44c4-aca0-5e64683b96a7:r17",
+      2877245823
+    ],
+    [
+      "run_id:fe6e8e09-e67d-4bab-8630-58ac7d4b89ec:r17",
+      2877245824
+    ],
+    [
+      "run_id:fe6e8e09-e67d-4bab-8630-58ac7d4b89ec:r17",
+      2877245825
+    ],
+    [
+      "run_id:ab89d765-fdae-4492-b9b8-9704ca516a4d:r17",
+      2877245826
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r17",
+      2877245827
+    ],
+    [
+      "run_id:b9e6f074-3d6c-42c9-8d08-2c7317552627:r17",
+      2877245828
+    ],
+    [
+      "run_id:9416bcfa-df3b-4ecf-944c-09e78af61c38:r17",
+      2877245829
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r17",
+      2877245830
+    ],
+    [
+      "run_id:9b4780e0-5973-49cf-9b8c-14c30de59970:r17",
+      2877245831
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r17",
+      2877245832
+    ],
+    [
+      "run_id:f703eb58-531a-454c-a644-72735b790701:r17",
+      2877245833
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r17",
+      2877245834
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r17",
+      2877245835
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r17",
+      2877245836
+    ],
+    [
+      "run_id:e05f455c-3a76-4a26-b57f-66bda00ea743:r17",
+      2877245837
+    ],
+    [
+      "run_id:ce981bd2-49f0-4f74-8c3b-7108843df679:r17",
+      2877245838
+    ],
+    [
+      "run_id:10dd0282-6fb2-4887-addc-7e82094e028f:r17",
+      2877245839
+    ],
+    [
+      "run_id:865b6946-088f-49d3-affa-f6fdda060d5a:r17",
+      2877245840
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r17",
+      2877245841
+    ],
+    [
+      "run_id:f7de8cf1-6ece-42ee-b339-54bff27f9115:r17",
+      2877245842
+    ],
+    [
+      "run_id:d79266b2-2e2d-4e5b-ae4e-06e4967946bc:r17",
+      2877245843
+    ],
+    [
+      "run_id:76ba3300-3e24-4027-af88-697625a84111:r17",
+      2877245844
+    ],
+    [
+      "run_id:883927b1-c855-48e3-895c-de77804648e5:r17",
+      2877245845
+    ],
+    [
+      "run_id:5db766eb-92c0-44d0-a905-4125229cf8d9:r17",
+      2877245846
+    ],
+    [
+      "run_id:8908b422-4adb-452d-b59d-1c68913dc363:r17",
+      2877245847
+    ],
+    [
+      "run_id:d891aaa2-5952-4cc6-9ad3-ce95c1003d4d:r17",
+      2877245848
+    ],
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r17",
+      2877245849
+    ],
+    [
+      "run_id:3506e6ae-427e-4562-bd03-c642cedfb0c6:r17",
+      2877245850
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r17",
+      2877245851
+    ],
+    [
+      "run_id:738815cb-3c83-49f4-bb15-91350f6cfc7b:r17",
+      2877245852
+    ],
+    [
+      "run_id:a5142dd8-86cf-428f-b8b3-05792dc472b4:r17",
+      2877245853
+    ],
+    [
+      "run_id:c7549b21-688d-4487-a479-ec779933f9be:r17",
+      2877245854
+    ],
+    [
+      "run_id:5558584b-e6c8-41c2-a0c2-2fa842e6b00a:r17",
+      2877245855
+    ],
+    [
+      "run_id:761df6da-e7bf-48c3-81e5-def55a82d2aa:r17",
+      2877245856
+    ],
+    [
+      "run_id:3a392d11-ec94-4667-86c9-de07a36cb852:r17",
+      2877245857
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r17",
+      2877245858
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r17",
+      2877245859
+    ],
+    [
+      "run_id:a1c9e057-637e-4792-a4c1-6d5937f951a2:r17",
+      2877245860
+    ],
+    [
+      "run_id:87df3dbe-f7a1-4926-bcf8-4aae4159a5ba:r17",
+      2877245861
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r17",
+      2877245862
+    ],
+    [
+      "run_id:8b10baf9-115d-440b-9289-aad987d15f89:r17",
+      2877245863
+    ],
+    [
+      "run_id:4dede2f7-8c17-4b39-85b3-7653a3fa3f3e:r17",
+      2877245864
+    ],
+    [
+      "run_id:76ba3300-3e24-4027-af88-697625a84111:r17",
+      2877245865
+    ],
+    [
+      "run_id:b1048d57-f900-4037-94e8-c0e2a942cbba:r17",
+      2877245866
+    ],
+    [
+      "run_id:2f913e90-a771-4edc-be85-b163b93caccc:r17",
+      2877245867
+    ],
+    [
+      "run_id:753a63fb-6d64-4ffb-9e89-1eded0ffc31c:r17",
+      2877245868
+    ],
+    [
+      "run_id:4ad56ef9-e93f-4e50-8eb7-2c9285b401c5:r17",
+      2877245869
+    ],
+    [
+      "run_id:9f0c14e7-2529-4cde-8fbf-2a9de86ff9bc:r17",
+      2877245870
+    ],
+    [
+      "run_id:94b7ba2e-9633-429b-881e-d663eb3e47db:r17",
+      2877245871
+    ],
+    [
+      "run_id:c237238a-4f11-47d6-b33d-aec40706d775:r17",
+      2877245872
+    ],
+    [
+      "run_id:fa282e24-ccb1-4a5d-9a7a-bbaa70ac7d73:r17",
+      2877245873
+    ],
+    [
+      "run_id:76ba3300-3e24-4027-af88-697625a84111:r17",
+      2877245874
+    ],
+    [
+      "run_id:4f07f1fd-c48e-41c2-9f58-baa2b2ea3471:r17",
+      2877245875
+    ],
+    [
+      "run_id:d891aaa2-5952-4cc6-9ad3-ce95c1003d4d:r17",
+      2877245876
+    ],
+    [
+      "run_id:10dd0282-6fb2-4887-addc-7e82094e028f:r17",
+      2877245877
+    ],
+    [
+      "run_id:96efdd4c-a959-466e-a167-9a7207849330:r17",
+      2877245878
+    ],
+    [
+      "run_id:8f3ce551-b006-4dca-b478-67a1cd6ad4e9:r17",
+      2877245879
+    ],
+    [
+      "run_id:262e9440-3e53-4db5-a047-ec188f037bd6:r17",
+      2877245880
+    ],
+    [
+      "run_id:c222ef20-d2bb-4cbf-9269-f502c9dbf9f1:r17",
+      2877245881
+    ],
+    [
+      "run_id:ba49b129-e531-4619-bdae-89c62dbb75a3:r17",
+      2877245882
+    ],
+    [
+      "run_id:e1c649a1-903f-4163-ba6e-e1fec2338727:r17",
+      2877245883
+    ],
+    [
+      "run_id:18fc3664-fac3-45c9-ab79-cdd75ebfd7c4:r17",
+      2877245884
+    ],
+    [
+      "run_id:2f913e90-a771-4edc-be85-b163b93caccc:r17",
+      2877245885
+    ],
+    [
+      "run_id:e05f455c-3a76-4a26-b57f-66bda00ea743:r17",
+      2877245886
+    ],
+    [
+      "run_id:dc61a148-05c4-45c2-995c-30cdf33885c7:r17",
+      2877245887
+    ],
+    [
+      "run_id:5db766eb-92c0-44d0-a905-4125229cf8d9:r17",
+      2877245888
+    ],
+    [
+      "run_id:3e0a3599-f346-458a-88a8-6b8e6ff1ef20:r17",
+      2877245889
+    ],
+    [
+      "run_id:ea11db4c-75a6-45cf-85aa-a6e3017f5de5:r17",
+      2877245890
+    ],
+    [
+      "run_id:d8818dc8-321a-497c-9116-9496dfb69473:r17",
+      2877245891
+    ],
+    [
+      "run_id:76ba3300-3e24-4027-af88-697625a84111:r17",
+      2877245892
+    ],
+    [
+      "run_id:ea11db4c-75a6-45cf-85aa-a6e3017f5de5:r17",
+      2877245893
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r17",
+      2877245894
+    ],
+    [
+      "run_id:61aeea7f-b73c-4433-a051-8cefb50127ce:r17",
+      2877245895
+    ],
+    [
+      "run_id:9416bcfa-df3b-4ecf-944c-09e78af61c38:r17",
+      2877245896
+    ],
+    [
+      "run_id:34728f3a-bebe-4eb4-a2ea-05191e6dd91b:r17",
+      2877245897
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r17",
+      2877245898
+    ],
+    [
+      "run_id:1d751fae-8ab3-4309-9d08-59e30e15f13e:r17",
+      2877245899
+    ],
+    [
+      "run_id:a4d9c6a8-d1c2-43bf-8bf5-c9ca18e1ca2d:r17",
+      2877245900
+    ],
+    [
+      "run_id:324835e4-6512-4e44-a9f5-153d4e1b258b:r17",
+      2877245901
+    ],
+    [
+      "run_id:d891aaa2-5952-4cc6-9ad3-ce95c1003d4d:r17",
+      2877245902
+    ],
+    [
+      "run_id:dd40f682-e0e7-4838-a59e-5e9ca0120112:r17",
+      2877245903
+    ],
+    [
+      "run_id:e4f340c8-bdaa-4dfa-a974-2a205660709a:r17",
+      2877245904
+    ],
+    [
+      "run_id:8b10baf9-115d-440b-9289-aad987d15f89:r17",
+      2877245905
+    ],
+    [
+      "run_id:f7de8cf1-6ece-42ee-b339-54bff27f9115:r17",
+      2877245906
+    ],
+    [
+      "run_id:9416bcfa-df3b-4ecf-944c-09e78af61c38:r17",
+      2877245907
+    ],
+    [
+      "run_id:a5142dd8-86cf-428f-b8b3-05792dc472b4:r17",
+      2877245908
+    ],
+    [
+      "run_id:6ec442c6-4b8c-4348-a5c6-6b8994623f06:r17",
+      2877245909
+    ],
+    [
+      "run_id:e098bb24-ece8-41d9-bc0b-eb5079a382e2:r17",
+      2877245910
+    ],
+    [
+      "run_id:1239a86f-ebb8-44e5-ac42-575405685a48:r17",
+      2877245911
+    ],
+    [
+      "run_id:ca7d50e5-2b17-46a4-9362-ec29822b4523:r17",
+      2877245912
+    ],
+    [
+      "run_id:e5dd805a-6bc3-4be9-81f0-15834b493faa:r17",
+      2877245913
+    ],
+    [
+      "run_id:779836ae-2bb9-4544-bfc9-cc42fc2a956a:r17",
+      2877245914
+    ],
+    [
+      "run_id:a1c9e057-637e-4792-a4c1-6d5937f951a2:r17",
+      2877245915
+    ],
+    [
+      "run_id:3808602f-217c-47ba-a6cc-5de961a3765d:r17",
+      2877245916
+    ],
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r17",
+      2877245917
+    ],
+    [
+      "run_id:4900148b-b2ab-4fa5-b0c6-4782dd04fce1:r17",
+      2877245918
+    ],
+    [
+      "run_id:b1048d57-f900-4037-94e8-c0e2a942cbba:r17",
+      2877245919
+    ],
+    [
+      "run_id:a0ce551c-6709-416a-bca6-8fd44818f9ab:r17",
+      2877245920
+    ],
+    [
+      "run_id:6ec442c6-4b8c-4348-a5c6-6b8994623f06:r17",
+      2877245921
+    ],
+    [
+      "run_id:e5dd805a-6bc3-4be9-81f0-15834b493faa:r17",
+      2877245922
+    ],
+    [
+      "run_id:4f07f1fd-c48e-41c2-9f58-baa2b2ea3471:r17",
+      2877245923
+    ],
+    [
+      "run_id:3506e6ae-427e-4562-bd03-c642cedfb0c6:r17",
+      2877245924
+    ],
+    [
+      "run_id:8908b422-4adb-452d-b59d-1c68913dc363:r17",
+      2877245925
+    ],
+    [
+      "run_id:8b10baf9-115d-440b-9289-aad987d15f89:r17",
+      2877245926
+    ],
+    [
+      "run_id:76f7aa9c-9702-44c4-aca0-5e64683b96a7:r17",
+      2877245927
+    ],
+    [
+      "run_id:324835e4-6512-4e44-a9f5-153d4e1b258b:r17",
+      2877245928
+    ],
+    [
+      "run_id:9416bcfa-df3b-4ecf-944c-09e78af61c38:r17",
+      2877245929
+    ],
+    [
+      "run_id:8908b422-4adb-452d-b59d-1c68913dc363:r17",
+      2877245930
+    ],
+    [
+      "run_id:60c4b31d-6624-434a-919c-538087cf8332:r17",
+      2877245931
+    ],
+    [
+      "run_id:f1acfeec-d883-4971-a4c9-62e4a03c7d9d:r17",
+      2877245932
+    ],
+    [
+      "run_id:13a6d282-069f-4fc2-a571-83925ac7c2cc:r17",
+      2877245933
+    ]
+  ],
+  "event_schedule": [
+    [
+      "run_id:5253976d-f73c-457d-b1fe-00a1555eab29:r17",
+      1641401082
+    ],
+    [
+      "run_id:6ffa93dd-92eb-40f1-8ade-e63e0062e37f:r17",
+      862341561
+    ],
+    [
+      "run_id:14026b94-78e6-4a08-acc2-5d4114f08623:r17",
+      718362223
+    ]
+  ],
+  "offline_elapsed_s": 22.606505707954057,
+  "note": "Race not returned is observed selection, not proof of worse true win rate. Three event probes must all meet thresholds. A witness failure is not infeasibility."
+}

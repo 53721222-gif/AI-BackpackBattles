@@ -1,0 +1,6082 @@
+{
+  "schema": 1,
+  "budget_s": 1.1398818750167266,
+  "winner_id": 9,
+  "observer_copy_overhead_s": 0.001561582088470459,
+  "candidates": [
+    {
+      "id": 0,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Bloodthorne",
+            "gems": []
+          },
+          {
+            "id": "Burning Blade",
+            "gems": []
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": []
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": []
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": []
+          },
+          {
+            "id": "Sun Armor",
+            "gems": []
+          },
+          {
+            "id": "Banana",
+            "gems": []
+          },
+          {
+            "id": "Banana",
+            "gems": []
+          },
+          {
+            "id": "Banana",
+            "gems": []
+          },
+          {
+            "id": "Banana",
+            "gems": []
+          },
+          {
+            "id": "Solaris",
+            "gems": []
+          },
+          {
+            "id": "Flame",
+            "gems": []
+          },
+          {
+            "id": "Flame",
+            "gems": []
+          },
+          {
+            "id": "Flame",
+            "gems": []
+          },
+          {
+            "id": "Flame",
+            "gems": []
+          },
+          {
+            "id": "Flame",
+            "gems": []
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": []
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": []
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": []
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": []
+          },
+          {
+            "id": "Burning Banner",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": []
+      },
+      "origin": "cold_base",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.010560334019828588,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.061502000025939196,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.2648852089769207,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.5042815420310944,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.6675382920075208,
+          "count": 8,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -4.926444053649902,
+      "selection_score": -4.926444053649902,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -1.0
+    },
+    {
+      "id": 1,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 270
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": []
+      },
+      "origin": "cold_insert",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.010879958979785442,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 4,
+      "evaluation_history": [
+        {
+          "at_s": 0.061503375007305294,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.26488354202592745,
+          "count": 4,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -2.9595038890838623,
+      "selection_score": -2.9595038890838623,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -0.9610705596107056,
+        -0.5205479452054794,
+        -0.948051948051948,
+        -0.4357142857142857
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -0.7163461846456047
+    },
+    {
+      "id": 2,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 270
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": []
+      },
+      "origin": "empty_socket_fill",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.011224334011785686,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 3,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "cold_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.06351666699629277,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 4,
+      "evaluation_history": [
+        {
+          "at_s": 0.13835829199524596,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.2648821250186302,
+          "count": 4,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -2.8399643898010254,
+      "selection_score": -2.8399643898010254,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -0.9434889434889435,
+        -0.47596153846153844,
+        -1.0,
+        -0.5821428571428572
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -0.7503983347733348
+    },
+    {
+      "id": 4,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 270
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "cold_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.06387250003172085,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.13835966697661206,
+          "count": 2,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -3.0070483684539795,
+      "selection_score": -3.0070483684539795,
+      "outcomes": [
+        0,
+        0
+      ],
+      "margins": [
+        -1.0,
+        -0.5480769230769231
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -0.7740384615384616
+    },
+    {
+      "id": 5,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 270
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "cold_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.06422254198696464,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 6,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 2,
+      "generated_s": 0.14010737498756498,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 4,
+      "evaluation_history": [
+        {
+          "at_s": 0.1721111669903621,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.2648844170034863,
+          "count": 4,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -2.9379899501800537,
+      "selection_score": -2.9379899501800537,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -1.0,
+        -0.4951923076923077,
+        -0.7330827067669173,
+        -0.8307692307692308
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -0.764761061307114
+    },
+    {
+      "id": 7,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 2,
+      "generated_s": 0.14046329201664776,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 8,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 2,
+      "generated_s": 0.14081116701709107,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 9,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 3,
+      "generated_s": 0.26695920899510384,
+      "within_budget": true,
+      "status": "returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.34411270898999646,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.5042770419968292,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.6675352919846773,
+          "count": 8,
+          "wins": 2.0
+        }
+      ],
+      "raw_surrogate": -2.7053186893463135,
+      "selection_score": -2.7053186893463135,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "margins": [
+        -1.0,
+        -0.34134615384615385,
+        -0.7440944881889764,
+        -0.42142857142857143,
+        0.5617021276595745,
+        -0.8202614379084967,
+        -1.0,
+        0.811965811965812
+      ],
+      "win_rate": 0.25,
+      "mean_margin": -0.36918283896835147
+    },
+    {
+      "id": 10,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 3,
+      "generated_s": 0.26731804199516773,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.3441138750058599,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.504279916989617,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.6675373340258375,
+          "count": 8,
+          "wins": 2.0
+        }
+      ],
+      "raw_surrogate": -2.813527822494507,
+      "selection_score": -2.813527822494507,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "margins": [
+        -0.9854014598540146,
+        -0.4230769230769231,
+        -1.0,
+        -0.7111111111111111,
+        0.7574468085106383,
+        -0.9345794392523364,
+        -1.0,
+        0.9529914529914529
+      ],
+      "win_rate": 0.25,
+      "mean_margin": -0.4179663339740367
+    },
+    {
+      "id": 11,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 3,
+      "generated_s": 0.26766612502979115,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 12,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 180
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              4
+            ],
+            "r": 180
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 4,
+      "generated_s": 0.3458762090303935,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.4223964170087129,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.5042786669800989,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.6675366249983199,
+          "count": 8,
+          "wins": 2.0
+        }
+      ],
+      "raw_surrogate": -3.0742337703704834,
+      "selection_score": -3.0742337703704834,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "margins": [
+        -0.9683698296836983,
+        -0.41586538461538464,
+        -0.9427609427609428,
+        -0.425,
+        0.35319148936170214,
+        -0.8986928104575164,
+        -1.0,
+        0.9102564102564102
+      ],
+      "win_rate": 0.25,
+      "mean_margin": -0.42340513348742875
+    },
+    {
+      "id": 13,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 180
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 4,
+      "generated_s": 0.3462300000246614,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.4223950839950703,
+          "count": 2,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -3.0695321559906006,
+      "selection_score": -3.0695321559906006,
+      "outcomes": [
+        0,
+        0
+      ],
+      "margins": [
+        -1.0,
+        -0.46875
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -0.734375
+    },
+    {
+      "id": 14,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "split": "development",
+        "name": "run_id:21004732-68d1-4ebf-8894-c28cbabde0c7:r14",
+        "character": "Pyromancer",
+        "round": 14,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 230,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 8.0,
+        "class_modifiers": {
+          "stamina": 8.0
+        },
+        "items": [
+          {
+            "id": "Fire Pit",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              1,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stamina Sack",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              6,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Protective Purse",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Blade",
+            "gems": [],
+            "at": [
+              0,
+              6
+            ],
+            "r": 180
+          },
+          {
+            "id": "Sun Armor",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Bloodthorne",
+            "gems": [],
+            "at": [
+              0,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Burning Banner",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Goobert",
+            "gems": [],
+            "at": [
+              3,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 180
+          },
+          {
+            "id": "Oil Lamp",
+            "gems": [],
+            "at": [
+              5,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              3,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flame",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              4,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Chili Pepper",
+            "gems": [],
+            "at": [
+              5,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              2,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Solaris",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Spicy Banana",
+            "gems": [],
+            "at": [
+              3,
+              3
+            ],
+            "r": 180
+          },
+          {
+            "id": "Banana",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:21004732-68d1-4ebf-8894-c28cbabde0c7",
+        "date": "2026-10-23",
+        "rating": 313.309692,
+        "prior_wins": 9,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 4,
+      "generated_s": 0.3465770839829929,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    }
+  ],
+  "events": [
+    {
+      "at_s": 0.061495875008404255,
+      "target": 2,
+      "candidate_ids": [
+        0,
+        1
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.13835070899222046,
+      "target": 2,
+      "candidate_ids": [
+        3,
+        4
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.17210670898202807,
+      "target": 2,
+      "candidate_ids": [
+        6
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.26487387501401827,
+      "target": 4,
+      "candidate_ids": [
+        3,
+        1,
+        6,
+        0
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.3441062499769032,
+      "target": 2,
+      "candidate_ids": [
+        9,
+        10
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.4223882920341566,
+      "target": 2,
+      "candidate_ids": [
+        13,
+        12
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.5042689589899965,
+      "target": 4,
+      "candidate_ids": [
+        9,
+        12,
+        10,
+        0
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.6675281670177355,
+      "target": 8,
+      "candidate_ids": [
+        9,
+        12,
+        10,
+        0
+      ],
+      "reason": "completed"
+    }
+  ],
+  "scope": "Complete proposals before static filtering, including duplicate proposals. Partial placements and failed operator attempts returning None are excluded."
+}

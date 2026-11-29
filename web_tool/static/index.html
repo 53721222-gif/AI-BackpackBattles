@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《背包乱斗》AI 摆盘可视化工具 (v4)</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div id="brandBadge" class="brand-badge">v4</div>
+      <div>
+        <h1>《背包乱斗》AI 摆盘可视化工具</h1>
+        <p id="brandSub" class="brand-sub">基于 v4 模型 (1.1.9b) · Surrogate v4 + Policy v4 + LNS + CRN</p>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <label class="field">
+        <span>职业</span>
+        <select id="charSelect"></select>
+      </label>
+      <label class="field">
+        <span>回合</span>
+        <select id="roundSelect"></select>
+      </label>
+      <label class="field">
+        <span>AI 思考时间</span>
+        <select id="budgetSelect">
+          <option value="5">5 秒（极速）</option>
+          <option value="10" selected>10 秒（推荐）</option>
+          <option value="20">20 秒（精细）</option>
+          <option value="28">28 秒（全力）</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>示例阵容</span>
+        <select id="presetSelect">
+          <option value="">-- 选择预设快速体验 --</option>
+        </select>
+      </label>
+      <button id="solveBtn" class="btn-primary">
+        <span class="btn-icon">⚔</span>
+        <span id="solveBtnText">生成摆盘</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Column: 7x9 Game Grid & Stats -->
+    <section class="left-pane">
+      <div class="board-toolbar">
+        <div class="board-title">
+          <span>7 × 9 背包棋盘</span>
+          <span id="boardStatusBadge" class="status-pill idle">等待生成</span>
+        </div>
+        <div class="view-toggles">
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggleBagBorders" checked />
+            <span>背包轮廓</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggleAllStars" />
+            <span>显示全部星位</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="toggleLabels" />
+            <span>物品中文标签</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="errorBanner" class="error-banner hidden"></div>
+
+      <div class="board-stage-wrap">
+        <div id="boardFrame" class="board-frame">
+          <div id="boardStage" class="board-stage">
+            <div id="layerBase" class="board-layer"></div>
+            <div id="layerBags" class="board-layer"></div>
+            <div id="layerSlots" class="board-layer"></div>
+            <div id="layerBagBorders" class="board-layer"></div>
+            <div id="layerItems" class="board-layer"></div>
+            <div id="layerStars" class="board-layer"></div>
+            <div id="layerLabels" class="board-layer"></div>
+            <div id="layerHitbox" class="board-layer"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Metrics Strip -->
+      <div class="metrics-strip" id="metricsStrip">
+        <div class="metric-card">
+          <div class="metric-label">预估胜率</div>
+          <div class="metric-value" id="mWinRate">--</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">平均血量差</div>
+          <div class="metric-value" id="mMargin">--</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">背包覆盖</div>
+          <div class="metric-value" id="mCoverage">--</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">跨袋桥接</div>
+          <div class="metric-value" id="mBridges">--</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">有效星位</div>
+          <div class="metric-value" id="mStars">--</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">模拟 / 耗时</div>
+          <div class="metric-value" id="mSims">--</div>
+        </div>
+      </div>
+
+      <!-- Bottom Detail Bar + Overflow Tray -->
+      <div class="bottom-panels">
+        <div class="inspector-card" id="inspectorCard">
+          <div class="inspector-empty">悬停或点击棋盘上的物品 / 背包，可查看坐标、旋转方向、跨袋与星位联动详情</div>
+        </div>
+
+        <div class="overflow-card hidden" id="overflowCard">
+          <div class="overflow-header">
+            <span>⚠ 未能放入背包（留在储物箱）</span>
+            <span id="overflowCount">0</span>
+          </div>
+          <div class="overflow-list" id="overflowList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Item Catalog + Add/Remove + Storage Summary -->
+    <aside class="right-pane">
+      <!-- Catalog Panel -->
+      <div class="panel catalog-panel">
+        <div class="panel-header">
+          <h2>物品与背包图鉴 <span id="catalogCount" class="count-muted">(519)</span></h2>
+          <span class="hint-text">选中后点击 + / - 增减</span>
+        </div>
+
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="输入中文名或英文名搜索（如：腰包 / Fanny / 十字刃）"
+              autocomplete="off"
+            />
+            <button id="clearSearchBtn" class="clear-search hidden" title="清空搜索">×</button>
+          </div>
+        </div>
+
+        <div class="category-tabs" id="categoryTabs"></div>
+
+        <!-- Selected Item Action Bar -->
+        <div class="selected-bar" id="selectedBar">
+          <div class="selected-info" id="selectedInfo">
+            <span class="selected-placeholder">请在下方列表中点击选中一个物品或背包</span>
+          </div>
+          <div class="selected-actions">
+            <button id="btnMinus" class="qty-btn minus" title="减少数量 (-)" disabled>−</button>
+            <span id="selectedQty" class="selected-qty">0</span>
+            <button id="btnPlus" class="qty-btn plus" title="增加数量 (+)" disabled>+</button>
+          </div>
+        </div>
+
+        <div class="catalog-list" id="catalogList"></div>
+      </div>
+
+      <!-- Storage / Current Loadout Panel -->
+      <div class="panel storage-panel">
+        <div class="panel-header">
+          <h2>储物箱（当前携带状态）</h2>
+          <div class="storage-header-actions">
+            <button id="clearAllBtn" class="btn-ghost danger">清空全部</button>
+          </div>
+        </div>
+
+        <div class="storage-columns">
+          <!-- Bags section -->
+          <div class="storage-group">
+            <div class="storage-group-head">
+              <span class="group-title bag-title">背包 (Bags)</span>
+              <span id="bagSummary" class="group-summary">0 种 · 0 个 · 0/63 格</span>
+            </div>
+            <div id="bagLimitWarn" class="parity-warn hidden"></div>
+            <div class="storage-list" id="storageBagsList">
+              <div class="storage-empty">尚未添加背包</div>
+            </div>
+          </div>
+
+          <!-- Regular items section -->
+          <div class="storage-group">
+            <div class="storage-group-head">
+              <span class="group-title item-title">物品 (Items)</span>
+              <span id="itemSummary" class="group-summary">0 种 · 0 件 · 占 0 格</span>
+            </div>
+            <div class="storage-list" id="storageItemsList">
+              <div class="storage-empty">尚未添加物品</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

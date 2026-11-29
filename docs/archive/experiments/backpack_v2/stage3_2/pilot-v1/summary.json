@@ -1,0 +1,131 @@
+{
+  "generations": [
+    {
+      "generation": 0,
+      "epoch": "435afe8bcc2cf83e36a3d37c",
+      "cells": 1,
+      "champion": "092335977af026b757de",
+      "champion_quality": 0.0,
+      "cores": 1,
+      "damage_families": [
+        "poison_pressure"
+      ]
+    },
+    {
+      "generation": 1,
+      "epoch": "0322263feefe3df38077b7e5",
+      "cells": 2,
+      "champion": "092335977af026b757de",
+      "champion_quality": 1.0,
+      "cores": 2,
+      "damage_families": [
+        "attrition",
+        "poison_pressure"
+      ]
+    }
+  ],
+  "evaluations": 8,
+  "evolution_errors": [
+    {
+      "seed": 1759209137,
+      "error": "Traceback (most recent call last):\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/purchase_rollout.py\", line 72, in run_episode\n    placement=place_inventory(env,[o.board for o in panel],ctx=ctx,\n        seed=seed_for('placement',scenario.seed,rnd),speed='quick',budget_s=config.placement_budget_s)\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_solver.py\", line 125, in place_inventory\n    env.adopt_layout(candidate)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/shop_env.py\", line 38, in wrapped\n    try:return fn(self,*args,**kwargs)\n               ~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/backpack_v2/live_shop.py\", line 202, in adopt_layout\n    for item in rt.inventory.getItems():item.addToInventory(rt.inventory,item.occupiedCells,True)\n                                        ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/zewen/Downloads/AI-BackpackBattles-0.5.0/oracle/Items/StaminaSack.gd\", line 17, in addToInventory\nAttributeError: 'types.SimpleNamespace' object has no attribute 'changeBaseMaxStamina'\n"
+    }
+  ],
+  "confirmation_errors": [],
+  "training_games": 4,
+  "frozen_archive_sha256": "804f73e1f7f8f60c04b51440fe2ea85100d2aa0f0f2912a11ae0384164b8addb",
+  "wall_s": 29.21981850004522,
+  "network_training": false,
+  "step3_3": false,
+  "confirmation_used_for_selection": false,
+  "paired_vs_random_buy4": {
+    "uniform": {
+      "n": 4,
+      "mean_wins": 0,
+      "baseline_mean_wins": 1.5,
+      "paired_delta": -1.5,
+      "paired_seed_bootstrap_95": [
+        -2.5,
+        -0.5
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5,
+      "cores": {
+        "Broom": 1,
+        "__no_equipment__": 2,
+        "Whetstone": 1
+      },
+      "damage_families": {
+        "direct": 1,
+        "attrition": 2,
+        "poison_pressure": 1
+      }
+    },
+    "random_buy4": {
+      "n": 4,
+      "mean_wins": 1.5,
+      "baseline_mean_wins": 1.5,
+      "paired_delta": 0,
+      "paired_seed_bootstrap_95": [
+        0,
+        0
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 6.75,
+      "cores": {
+        "Hero Sword": 1,
+        "Fly Agaric": 2,
+        "Hammer": 1
+      },
+      "damage_families": {
+        "direct": 2,
+        "poison_pressure": 2
+      }
+    },
+    "champion": {
+      "n": 4,
+      "mean_wins": 0.5,
+      "baseline_mean_wins": 1.5,
+      "paired_delta": -1,
+      "paired_seed_bootstrap_95": [
+        -2.25,
+        0
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5.5,
+      "cores": {
+        "Fly Agaric": 2,
+        "__no_equipment__": 1,
+        "Pan": 1
+      },
+      "damage_families": {
+        "poison_pressure": 2,
+        "attrition": 1,
+        "direct": 1
+      }
+    },
+    "portfolio": {
+      "n": 4,
+      "mean_wins": 0,
+      "baseline_mean_wins": 1.5,
+      "paired_delta": -1.5,
+      "paired_seed_bootstrap_95": [
+        -2.5,
+        -0.5
+      ],
+      "ten_win_rate": 0,
+      "mean_rounds": 5,
+      "cores": {
+        "Fly Agaric": 2,
+        "Piggybank": 1,
+        "__no_equipment__": 1
+      },
+      "damage_families": {
+        "poison_pressure": 3,
+        "attrition": 1
+      }
+    }
+  },
+  "evolution_history_actual_fights": 16,
+  "evolution_history_search_uses": 4
+}

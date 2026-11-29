@@ -1,0 +1,5567 @@
+{
+  "schema": 1,
+  "budget_s": 1.1398809590027668,
+  "winner_id": 13,
+  "observer_copy_overhead_s": 0.0015882099978625774,
+  "candidates": [
+    {
+      "id": 0,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Time Melting",
+            "gems": []
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          },
+          {
+            "id": "Cupcake",
+            "gems": []
+          },
+          {
+            "id": "Carrot",
+            "gems": []
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": []
+          },
+          {
+            "id": "Flute",
+            "gems": []
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": []
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": []
+          },
+          {
+            "id": "Mananana",
+            "gems": []
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": []
+          },
+          {
+            "id": "Poison Frog",
+            "gems": []
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": []
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": []
+          },
+          {
+            "id": "False Life",
+            "gems": []
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": []
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": []
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": []
+          },
+          {
+            "id": "Piggybank",
+            "gems": []
+          },
+          {
+            "id": "Scale",
+            "gems": []
+          },
+          {
+            "id": "Rat Chef",
+            "gems": []
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": []
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": []
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": []
+          },
+          {
+            "id": "Regular Emerald",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": []
+      },
+      "origin": "cold_base",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.1397136669838801,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.2290940840030089,
+          "count": 2,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.4498665420105681,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.6354129170067608,
+          "count": 4,
+          "wins": 0.0
+        },
+        {
+          "at_s": 0.8567034999723546,
+          "count": 8,
+          "wins": 0.0
+        }
+      ],
+      "raw_surrogate": -4.839556694030762,
+      "selection_score": -4.839556694030762,
+      "outcomes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "margins": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "win_rate": 0.0,
+      "mean_margin": -1.0
+    },
+    {
+      "id": 1,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Regular Emerald",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": []
+      },
+      "origin": "cold_insert",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.140011792012956,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.229095458984375,
+          "count": 2,
+          "wins": 1.0
+        }
+      ],
+      "raw_surrogate": -3.7071337699890137,
+      "selection_score": -3.7071337699890137,
+      "outcomes": [
+        1,
+        0
+      ],
+      "margins": [
+        0.5541795665634675,
+        -1.0
+      ],
+      "win_rate": 0.5,
+      "mean_margin": -0.22291021671826627
+    },
+    {
+      "id": 2,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": []
+      },
+      "origin": "empty_socket_fill",
+      "phase": "initial",
+      "iteration": 0,
+      "generated_s": 0.14031870901817456,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.2290963749983348,
+          "count": 2,
+          "wins": 1.0
+        }
+      ],
+      "raw_surrogate": -3.6708478927612305,
+      "selection_score": -3.6708478927612305,
+      "outcomes": [
+        1,
+        0
+      ],
+      "margins": [
+        0.5612903225806452,
+        -1.0
+      ],
+      "win_rate": 0.5,
+      "mean_margin": -0.21935483870967742
+    },
+    {
+      "id": 3,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "empty_socket_fill"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.23069424997083843,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 4,
+      "evaluation_history": [
+        {
+          "at_s": 0.3060871670022607,
+          "count": 2,
+          "wins": 1.0
+        },
+        {
+          "at_s": 0.4498648750013672,
+          "count": 4,
+          "wins": 2.0
+        }
+      ],
+      "raw_surrogate": -3.675421953201294,
+      "selection_score": -3.675421953201294,
+      "outcomes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "margins": [
+        0.6129032258064516,
+        -1.0,
+        -0.3037156704361874,
+        0.6776119402985075
+      ],
+      "win_rate": 0.5,
+      "mean_margin": -0.003300126082807081
+    },
+    {
+      "id": 4,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "empty_socket_fill"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.23099662497406825,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.30608591699274257,
+          "count": 2,
+          "wins": 1.0
+        },
+        {
+          "at_s": 0.4498641249956563,
+          "count": 4,
+          "wins": 2.0
+        },
+        {
+          "at_s": 0.6354110420215875,
+          "count": 4,
+          "wins": 2.0
+        },
+        {
+          "at_s": 0.856701584008988,
+          "count": 8,
+          "wins": 3.0
+        }
+      ],
+      "raw_surrogate": -3.6317970752716064,
+      "selection_score": -3.6317970752716064,
+      "outcomes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "margins": [
+        0.60828025477707,
+        -0.9847743338771071,
+        -0.1365079365079365,
+        0.3746630727762803,
+        -0.6095238095238096,
+        0.5407239819004525,
+        -1.0,
+        -0.5563139931740614
+      ],
+      "win_rate": 0.375,
+      "mean_margin": -0.220431595453639
+    },
+    {
+      "id": 5,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              3,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "empty_socket_fill"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 1,
+      "generated_s": 0.23128808400360867,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 6,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 2,
+      "generated_s": 0.3074933749740012,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 7,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ice Dragon",
+            "gems": []
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 2,
+      "generated_s": 0.30779470899142325,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.34179074998246506,
+          "count": 2,
+          "wins": 1.0
+        },
+        {
+          "at_s": 0.44986233400413767,
+          "count": 4,
+          "wins": 2.0
+        },
+        {
+          "at_s": 0.6354093339759856,
+          "count": 4,
+          "wins": 2.0
+        },
+        {
+          "at_s": 0.8567003339994699,
+          "count": 8,
+          "wins": 3.0
+        }
+      ],
+      "raw_surrogate": -4.648362159729004,
+      "selection_score": -4.648362159729004,
+      "outcomes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "margins": [
+        0.6568364611260054,
+        -1.0,
+        -0.8733552631578947,
+        0.06615776081424936,
+        -0.861904761904762,
+        0.4352226720647773,
+        -1.0,
+        -0.8862068965517241
+      ],
+      "win_rate": 0.375,
+      "mean_margin": -0.4329062534511685
+    },
+    {
+      "id": 8,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 2,
+      "generated_s": 0.3080847089877352,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 9,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              5
+            ],
+            "r": 270
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 3,
+      "generated_s": 0.4518242499907501,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.5307405000203289,
+          "count": 2,
+          "wins": 1.0
+        }
+      ],
+      "raw_surrogate": -3.304208517074585,
+      "selection_score": -3.304208517074585,
+      "outcomes": [
+        1,
+        0
+      ],
+      "margins": [
+        0.5936507936507937,
+        -1.0
+      ],
+      "win_rate": 0.5,
+      "mean_margin": -0.20317460317460317
+    },
+    {
+      "id": 10,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              5
+            ],
+            "r": 270
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              2,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              5
+            ],
+            "r": 270
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 3,
+      "generated_s": 0.45212329196510836,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.530741875001695,
+          "count": 2,
+          "wins": 1.0
+        }
+      ],
+      "raw_surrogate": -3.522312879562378,
+      "selection_score": -3.522312879562378,
+      "outcomes": [
+        1,
+        0
+      ],
+      "margins": [
+        0.5936507936507937,
+        -1.0
+      ],
+      "win_rate": 0.5,
+      "mean_margin": -0.20317460317460317
+    },
+    {
+      "id": 11,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ice Dragon",
+            "gems": []
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 3,
+      "generated_s": 0.45241500000702217,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    },
+    {
+      "id": 12,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 4,
+      "generated_s": 0.5328906250069849,
+      "within_budget": true,
+      "status": "race_not_returned",
+      "selected": true,
+      "eval_count": 8,
+      "evaluation_history": [
+        {
+          "at_s": 0.6092077089706436,
+          "count": 2,
+          "wins": 1.0
+        },
+        {
+          "at_s": 0.6354118749732152,
+          "count": 4,
+          "wins": 2.0
+        },
+        {
+          "at_s": 0.8567025419906713,
+          "count": 8,
+          "wins": 3.0
+        }
+      ],
+      "raw_surrogate": -4.144308090209961,
+      "selection_score": -4.144308090209961,
+      "outcomes": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "margins": [
+        0.6169014084507042,
+        -1.0,
+        -0.46608695652173915,
+        0.391304347826087,
+        -0.7476190476190476,
+        0.2762836185819071,
+        -1.0,
+        -0.708185053380783
+      ],
+      "win_rate": 0.375,
+      "mean_margin": -0.32967521033285896
+    },
+    {
+      "id": 13,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ice Dragon",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 0
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              4,
+              5
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ]
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "local_insert",
+      "phase": "lns",
+      "iteration": 4,
+      "generated_s": 0.533202041988261,
+      "within_budget": true,
+      "status": "returned",
+      "selected": true,
+      "eval_count": 2,
+      "evaluation_history": [
+        {
+          "at_s": 0.6092089589801617,
+          "count": 2,
+          "wins": 1.0
+        }
+      ],
+      "raw_surrogate": -4.300564765930176,
+      "selection_score": -4.300564765930176,
+      "outcomes": [
+        1,
+        0
+      ],
+      "margins": [
+        0.6137724550898204,
+        -1.0
+      ],
+      "win_rate": 0.5,
+      "mean_margin": -0.19311377245508982
+    },
+    {
+      "id": 14,
+      "board": {
+        "schema": 2,
+        "version": 2,
+        "game_version": "1.1.9",
+        "run": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "split": "development",
+        "name": "run_id:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b:r13",
+        "character": "Adventurer",
+        "round": 13,
+        "board": [
+          7,
+          9
+        ],
+        "health_override": 210,
+        "base_max_stamina": 5,
+        "snapshot_stamina": 5.0,
+        "class_modifiers": {
+          "stamina": 5.0
+        },
+        "items": [
+          {
+            "id": "Puzzlebag S",
+            "gems": [],
+            "at": [
+              2,
+              2
+            ],
+            "r": 90
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              4,
+              7
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              3,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 0
+          },
+          {
+            "id": "Leather Bag",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              1,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Holdall",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Bag of Giving",
+            "gems": [],
+            "at": [
+              2,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Fanny Pack",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Potion Belt",
+            "gems": [],
+            "at": [
+              2,
+              6
+            ],
+            "r": 0
+          },
+          {
+            "id": "Puzzlebag T",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 90
+          },
+          {
+            "id": "Ruby Whelp",
+            "gems": [
+              "Regular Emerald"
+            ],
+            "at": [
+              1,
+              1
+            ],
+            "r": 0
+          },
+          {
+            "id": "Flute",
+            "gems": [],
+            "at": [
+              3,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Magic Mirror",
+            "gems": [],
+            "at": [
+              4,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Spell Scroll Dark",
+            "gems": [],
+            "at": [
+              1,
+              4
+            ],
+            "r": 0
+          },
+          {
+            "id": "Prismatic Wand",
+            "gems": [],
+            "at": [
+              0,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Poison Frog",
+            "gems": [],
+            "at": [
+              4,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "False Life",
+            "gems": [],
+            "at": [
+              0,
+              2
+            ],
+            "r": 180
+          },
+          {
+            "id": "Badger Spirit",
+            "gems": [],
+            "at": [
+              5,
+              1
+            ],
+            "r": 270
+          },
+          {
+            "id": "Rat Chef",
+            "gems": [],
+            "at": [
+              5,
+              4
+            ],
+            "r": 90
+          },
+          {
+            "id": "Cupcake",
+            "gems": [],
+            "at": [
+              5,
+              3
+            ],
+            "r": 270
+          },
+          {
+            "id": "Miss Fortune",
+            "gems": [],
+            "at": [
+              0,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Carrot",
+            "gems": [],
+            "at": [
+              6,
+              3
+            ],
+            "r": 0
+          },
+          {
+            "id": "Slice of Toast",
+            "gems": [],
+            "at": [
+              6,
+              5
+            ],
+            "r": 90
+          },
+          {
+            "id": "Mananana",
+            "gems": [],
+            "at": [
+              4,
+              6
+            ],
+            "r": 270
+          },
+          {
+            "id": "Piggybank",
+            "gems": [],
+            "at": [
+              1,
+              0
+            ],
+            "r": 90
+          },
+          {
+            "id": "Flawed Amethyst",
+            "gems": [],
+            "at": [
+              1,
+              8
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              4,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Healing Herbs",
+            "gems": [],
+            "at": [
+              0,
+              0
+            ],
+            "r": 0
+          },
+          {
+            "id": "Time Melting",
+            "gems": [],
+            "at": [
+              2,
+              7
+            ],
+            "r": 90
+          },
+          {
+            "id": "Stone Shoes",
+            "gems": [],
+            "at": [
+              1,
+              6
+            ],
+            "r": 90
+          },
+          {
+            "id": "Scale",
+            "gems": [],
+            "at": [
+              2,
+              4
+            ],
+            "r": 90
+          }
+        ],
+        "storage": [
+          {
+            "id": "Ice Dragon",
+            "gems": []
+          },
+          {
+            "id": "Ruby Egg",
+            "gems": []
+          }
+        ],
+        "group": "run:fc84db12-9fdf-4d4d-ad7a-665bf9a3910b",
+        "date": "2026-10-23",
+        "rating": 384.128062,
+        "prior_wins": 10,
+        "gem_pool": [],
+        "_origin": "local_insert"
+      },
+      "origin": "empty_socket_fill",
+      "phase": "lns",
+      "iteration": 4,
+      "generated_s": 0.5335027090040967,
+      "within_budget": true,
+      "status": "deduplicated",
+      "selected": false,
+      "eval_count": 0,
+      "evaluation_history": []
+    }
+  ],
+  "events": [
+    {
+      "at_s": 0.22908770898357034,
+      "target": 2,
+      "candidate_ids": [
+        0,
+        1,
+        2
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.30607966700335965,
+      "target": 2,
+      "candidate_ids": [
+        4,
+        3
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.3417859170003794,
+      "target": 2,
+      "candidate_ids": [
+        7
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.44985500001348555,
+      "target": 4,
+      "candidate_ids": [
+        7,
+        4,
+        3,
+        0
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.5307338340207934,
+      "target": 2,
+      "candidate_ids": [
+        9,
+        10
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.6092024170211516,
+      "target": 2,
+      "candidate_ids": [
+        12,
+        13
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.635403459018562,
+      "target": 4,
+      "candidate_ids": [
+        7,
+        4,
+        12,
+        0
+      ],
+      "reason": "completed"
+    },
+    {
+      "at_s": 0.8566919589648023,
+      "target": 8,
+      "candidate_ids": [
+        7,
+        4,
+        12,
+        0
+      ],
+      "reason": "completed"
+    }
+  ],
+  "scope": "Complete proposals before static filtering, including duplicate proposals. Partial placements and failed operator attempts returning None are excluded."
+}

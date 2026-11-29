@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "backpack_v2/solver.py": "5d7a6bbd71092a32c0a8565b596f2eaffece5fa4b5dc7ea4afedfe3908bf6747",
+    "backpack_v2/lns.py": "bc77d6ec8458abc9c6e5fea85e4a31a803eaaf8709ce8ced7e3caea317418d9b",
+    "backpack_v2/board_ops.py": "61a8036f5b9328a4d4ca9c6213feaba251d2dd99f0fbf71d1a4bb722a6ced7b8",
+    "backpack_v2/warm_start.py": "f7f6730a90ea5fb001b99c393e062955abf5f809879afb23df3e1c494b994170",
+    "backpack_v2/gems.py": "a0662efbb5bc0f14900bf3b62e5c973728f4248c5a0183ee5984c0b5a34bf82b",
+    "backpack_v2/semantics.py": "5e9722bd36e3bc2a193acb926d5733ff9491c4ab28ace7da26e415784ef8c986",
+    "backpack_v2/resource_repair21.py": "db4e655edb374c0ecfa726c82fe874d13c7ec7b1c5b572fe4cae54f430476204",
+    "backpack_v2/resource_profiles.py": "5ceffc51416249f44ae95be97f2c042ef243480ee61adfbca31cd07e426b497e",
+    "backpack_v2/resource_repair.py": "c9a8012a8f1a5ed850958ab1438e846416425275c483724cc929dd2a20da0c8a",
+    "backpack_v2/stage0_diagnose.py": "a5b111677d551790d8f6f3d5e97b409d9eb32e5f45f5442008ea0ba60e16db3d",
+    "backpack_v2/stage0_benchmark.py": "a4a5a6477753614450f1bd197bb4a6522143719694cc10e8b72d1efd2d85daa8",
+    "backpack_v2/candidate_audit.py": "adabbc4f66159c8ed12ad4fb39e72da15553aeb80cda44c462bb8bc9ea399d79",
+    "assets/item_index_map_live.json": "e0fbcf594c37c2aa696036c83cfd88e0751533c2e1a06eac9c88928f566a7305",
+    "output/backpack_v2/stage1/resource-profiles.json": "a18b05136f955536df9a0c9a7f44a23c04d2db87864a7775b8e2185826964c73",
+    "native_sim/libgdcore.dylib": "31d85d77ac909d5b2350a0ef7bcbc2e51573a3c0e01f644153d7e850e67f0ab7",
+    "native_sim/sim.py": "3b7c41d0b49404a68aad0fd5746be6a5cf0a5a2f850912b518126df642300c36",
+    "output/backpack_v2/checkpoints/surrogate_v4_best.pt": "9b4161fcd7d50d69dbde8cdbe553e59aaf44a78706eed5950915a116459cf3d9",
+    "output/backpack_v2/checkpoints/policy_v4.pt": "9794bd76e5a0dee1aa8d6901d40c75183bcb7cbdee98f228ed39e8b3c57f656a",
+    "output/backpack_v2/late119b/frozen/search-development.json": "6d332ebc30fb4d32146182f8aa9752b10c5f3961a569a5451c33ad351c10ef49",
+    "output/backpack_v2/late119b/frozen/confirmation-development.json": "816350c6a4fc05c58e014ebe23785b094128c355b5b80c5eec4ac555a2ccc454",
+    "output/backpack_v2/stage2_warm_start/sequences.json": "6f24f892fb9a31a8b6b7a7eada25bd6251798075647d11ffd1cbf1f7b9bb483f",
+    "output/backpack_v2/stage2_warm_start/evaluate.py": "a9d03ad94aa98a8de7dc48f68f76279fb627888a48102e1f94b8d5c4a8183fac"
+  },
+  "workers": 2,
+  "native_threads": 4,
+  "torch_threads": 1,
+  "sequence_ids": [
+    "6958df34952c22abb6cb",
+    "ab2625a88cc2f95cf510",
+    "83096e9cf55c5c4f5582",
+    "7389ca031b37164d13b2",
+    "f8c05bbb64e61659002a",
+    "4215d9d8ca592ca1350c",
+    "54d1ffe77ef298da2516",
+    "8efcb6e465a37b55bbaa",
+    "d65138cbb77d864e82cd",
+    "859978476a5d8c5d9ac7"
+  ],
+  "speed_budgets": {
+    "quick": 1.2,
+    "round": 5.0
+  },
+  "shared_initial": "Each run has one shared28-second v3 cold AI R12 start. Both warm speed modes inherit that same start, then their own prior AI outputs; future human layouts are removed.",
+  "context": "Same authoritative real next-round inventory, health and stamina for both arms. All128 confirmation seeds/opponents matched. Warm and cold use the same short search code; only prior-board input differs.",
+  "resource_repair": false,
+  "models_updated": false,
+  "training_started": false,
+  "formal_holdout_read": false,
+  "caveat": "Ten development runs, five correlated transitions each; bootstrap clusters by run. Corpus records only equipped inventories, not historical storage/shop actions."
+}
