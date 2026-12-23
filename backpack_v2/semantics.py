@@ -490,9 +490,9 @@ class SemanticCatalog:
     """Singleton repository of exact item geometry, semantic vectors, and compatibility matrices."""
 
     def __init__(self, *, rebuild: bool = False):
-        rt_full = json.loads((ROOT / "assets" / "gd_core_runtime.json").read_text())
+        rt_full = json.loads((ROOT / "assets" / "gd_core_runtime.json").read_text(encoding="utf-8"))
         rt = rt_full["items"]
-        bi = json.loads((ROOT / "assets" / "battle_items.json").read_text())["items"]
+        bi = json.loads((ROOT / "assets" / "battle_items.json").read_text(encoding="utf-8"))["items"]
         from backpack_ai.semantics import mandatory_ids
         from engine.data import load_items
 

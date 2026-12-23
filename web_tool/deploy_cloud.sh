@@ -7,6 +7,9 @@ SSH_TARGET="${SSH_TARGET:-root@39.96.36.133}"
 SSH_PORT="${SSH_PORT:-22}"
 SSH_IDENTITY="${SSH_IDENTITY:-$HOME/Downloads/bpbai.pem}"
 SSH_IDENTITY="${SSH_IDENTITY/#\~/$HOME}"
+if [[ ! -f "$SSH_IDENTITY" && -f "${ROOT_DIR}/bpbai.pem" ]]; then
+  SSH_IDENTITY="${ROOT_DIR}/bpbai.pem"
+fi
 REMOTE_DIR="${REMOTE_DIR:-/opt/backpack-ai}"
 PORT="${PORT:-8765}"
 MAX_BUDGET="${BPB_MAX_BUDGET:-20}"
@@ -47,7 +50,7 @@ if [[ -n "$EXISTING_TAR" && -n "$EXISTING_SHA" ]]; then
   TAR_SHA="$EXISTING_SHA"
   echo "[1-2/4] Reusing already-uploaded remote bundle: ${REMOTE_TAR}"
 else
-  echo "[1/4] Packing minimal runtime bundle (.tar.xz: code + v4 weights + AVIF cache + JSONs)..."
+  echo "[1/4] Packing minimal runtime bundle (.tar.xz: code + v5 weights + AVIF cache + JSONs)..."
   COPYFILE_DISABLE=1 tar -C "$ROOT_DIR" -cJf "$TMP_TAR" \
     --exclude="__pycache__" \
     --exclude="*.pyc" \
@@ -59,28 +62,44 @@ else
     --exclude="native_sim/libgdcore.so" \
     --exclude="web_tool/bin" \
     --exclude="web_tool/*.log" \
+    --exclude="web_tool/user_presets.json" \
+    --exclude="backpack_v3/buy/RANKED.md" \
+    --exclude="backpack_v3/native_fast/*.pdb" \
+    --exclude="backpack_v3/native_fast/*.lib" \
     --exclude="shards/*.bin" \
     --exclude="assets/sprites" \
+    --exclude="dist/native_1_1_10/libgdcore.dll" \
+    --exclude="dist/*.zip" \
     backpack_ai \
     backpack_v2 \
+    backpack_v3 \
     engine \
     native_sim \
     simulator \
     shards/decode_corpus.py \
     web_tool \
     assets \
+    dist/native_1_1_10/gd_core_runtime.json \
+    dist/native_1_1_10/manifest.json \
+    dist/native_1_1_10/sim.py \
     oracle/Items/Tiles \
     oracle/Interface/GoldStar.png \
     oracle/Interface/SilverStar.png \
     oracle/Interface/BronzeStar.png \
     oracle/Assets/Icon_Lightning.png \
-    output/backpack_v2/checkpoints/surrogate_v4_best.pt \
-    output/backpack_v2/checkpoints/policy_v4.pt \
     output/backpack_v2/semantic_catalog.npz \
-    output/backpack_v2/corpus/train_opponents.json
+    output/backpack_v2/corpus/train_opponents.json \
+    output/backpack_v3/causal_physics_1_1_10.npz \
+    output/backpack_v3/checkpoints/v5_r5_best.pt \
+    output/backpack_v3/checkpoints/affinity_r5_best.pt \
+    output/backpack_v3/checkpoints/spatial_policy_v5_r5.pt
 
   TAR_BYTES="$(wc -c < "$TMP_TAR" | tr -d ' ')"
-  TAR_SHA="$(shasum -a 256 "$TMP_TAR" | awk '{print $1}')"
+  if command -v sha256sum >/dev/null 2>&1; then
+    TAR_SHA="$(sha256sum "$TMP_TAR" | awk '{print $1}')"
+  else
+    TAR_SHA="$(shasum -a 256 "$TMP_TAR" | awk '{print $1}')"
+  fi
   REMOTE_TAR="/tmp/bpb_cloud_${TAR_SHA:0:12}.tar.xz"
   echo "      Bundle: $((TAR_BYTES / 1024)) KB (sha256=${TAR_SHA:0:12})"
 
@@ -210,22 +229,30 @@ OMP_NUM_THREADS=2
 MKL_NUM_THREADS=2
 OPENBLAS_NUM_THREADS=2
 MALLOC_ARENA_MAX=2
+MALLOC_TRIM_THRESHOLD_=65536
+MALLOC_MMAP_THRESHOLD_=65536
 EOF
 chmod 600 "$ENV_FILE"
 
-# 7. Install & enable systemd service for 24x7 operation (without low MemoryHigh throttling trap)
+# Prevent 2MB THP pages from inflating small-RAM Python/PyTorch heaps (and persist across reboots)
+if [[ -w /sys/kernel/mm/transparent_hugepage/enabled ]]; then
+  echo madvise >/sys/kernel/mm/transparent_hugepage/enabled || true
+fi
+echo 'w /sys/kernel/mm/transparent_hugepage/enabled - - - - madvise' >/etc/tmpfiles.d/bpb-thp.conf
+
+# 7. Install & enable systemd service for 24x7 operation (with malloc trim + idle RSS recycle)
 cat >/etc/systemd/system/backpack-ai-web.service <<EOF
 [Unit]
-Description=Backpack Battles AI v4 Placement Web Visualizer
+Description=Backpack Battles AI v5 Placement Web Visualizer
 After=network.target
 
 [Service]
 Type=simple
 WorkingDirectory=${REMOTE_DIR}
 EnvironmentFile=${ENV_FILE}
-ExecStart=${VENV_DIR}/bin/python -u -m web_tool.server --host 0.0.0.0 --port ${PORT} --max-queue ${MAX_QUEUE} --threads 2 --max-opponents-per-round 80
+ExecStart=${VENV_DIR}/bin/python -u -m web_tool.server --host 0.0.0.0 --port ${PORT} --max-queue ${MAX_QUEUE} --threads 2 --max-opponents-per-round 60 --recycle-rss-mb 980
 Restart=always
-RestartSec=3
+RestartSec=2
 MemoryHigh=1320M
 MemoryMax=1420M
 MemorySwapMax=256M

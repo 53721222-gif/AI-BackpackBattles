@@ -73,6 +73,9 @@ tools/__pycache__/
 StaminaGainCounter.gde.gd
 
 # ============ IDE 与系统文件 ============
+._*
+.venv-win/
+.ruff_cache/
 .vscode/
 .idea/
 .DS_Store
@@ -129,3 +132,13 @@ gd_core_test/gd_core_items/
 /oracle/.import/
 /oracle/.godot/
 /web_tool/bin/
+
+# 1.1.10 原始语料、训练流水及本地调试文件。发布模型由维护者逐项选入。
+/data/bpb_1_1_10/*
+!/data/bpb_1_1_10/decode_corpus.py
+/output/backpack_v3/
+/backpack_v3/buy/RANKED.md
+/backpack_v3/native_fast/*.lib
+/backpack_v3/native_fast/*.pdb
+/backpack_v3/native_fast/*.obj
+/web_tool/user_presets.json

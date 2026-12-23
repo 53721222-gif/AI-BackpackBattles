@@ -71,6 +71,8 @@
     padPx: 26,
     useAvif: false,
     atlas: { cols: 24, rows: 22, url: "/static/thumbs_atlas.png" },
+    appMode: "place",
+    buyMeta: null,
   };
 
   function detectAvifSupport() {
@@ -122,10 +124,21 @@
 
   // DOM refs
   const el = {
+    appModeTabs: document.getElementById("appModeTabs"),
+    controlsPlace: document.getElementById("controlsPlace"),
+    controlsBuy: document.getElementById("controlsBuy"),
+    workspacePlace: document.getElementById("workspacePlace"),
+    workspaceBuy: document.getElementById("workspaceBuy"),
     charSelect: document.getElementById("charSelect"),
     roundSelect: document.getElementById("roundSelect"),
     budgetSelect: document.getElementById("budgetSelect"),
     presetSelect: document.getElementById("presetSelect"),
+    savePresetBtn: document.getElementById("savePresetBtn"),
+    deletePresetBtn: document.getElementById("deletePresetBtn"),
+    savePresetPopover: document.getElementById("savePresetPopover"),
+    savePresetNameInput: document.getElementById("savePresetNameInput"),
+    confirmSavePresetBtn: document.getElementById("confirmSavePresetBtn"),
+    cancelSavePresetBtn: document.getElementById("cancelSavePresetBtn"),
     solveBtn: document.getElementById("solveBtn"),
     solveBtnText: document.getElementById("solveBtnText"),
     boardStatusBadge: document.getElementById("boardStatusBadge"),
@@ -194,7 +207,50 @@
     const cell = Math.max(44, Math.min(78, Math.min(cellFromW, cellFromH)));
     state.cellPx = cell;
     state.padPx = Math.round(cell * 0.4);
+    return cell;
   }
+
+  function createBoardRenderer(opts) {
+    return {
+      stageEl: opts.stageEl,
+      layerBase: opts.layerBase,
+      layerBags: opts.layerBags,
+      layerSlots: opts.layerSlots,
+      layerBagBorders: opts.layerBagBorders,
+      layerItems: opts.layerItems,
+      layerStars: opts.layerStars,
+      layerLabels: opts.layerLabels,
+      layerHitbox: opts.layerHitbox,
+      inspectorEl: opts.inspectorEl || null,
+      getOptions: opts.getOptions || (() => ({ bagBorders: true, allStars: false, labels: false })),
+      computeCellPx: opts.computeCellPx || computeBoardSize,
+      onInspect: opts.onInspect || null,
+      cellPx: 64,
+      padPx: 26,
+      hoverIdx: null,
+      pinnedIdx: null,
+      solution: null,
+    };
+  }
+
+  const placeBoardCtx = createBoardRenderer({
+    stageEl: el.boardStage,
+    layerBase: el.layerBase,
+    layerBags: el.layerBags,
+    layerSlots: el.layerSlots,
+    layerBagBorders: el.layerBagBorders,
+    layerItems: el.layerItems,
+    layerStars: el.layerStars,
+    layerLabels: el.layerLabels,
+    layerHitbox: el.layerHitbox,
+    inspectorEl: el.inspectorCard,
+    getOptions: () => ({
+      bagBorders: el.toggleBagBorders.checked,
+      allStars: el.toggleAllStars.checked,
+      labels: el.toggleLabels.checked,
+    }),
+    computeCellPx: computeBoardSize,
+  });
 
   function itemOccSet(meta, at, rotDeg) {
     const rot = ((rotDeg || 0) % 360 + 360) % 360;
@@ -204,9 +260,9 @@
     return rotInfo.occ.map(([dr, dc]) => [r0 + dr, c0 + dc]);
   }
 
-  function createSpriteImg(meta, at, rotDeg, extraClass) {
-    const cell = state.cellPx;
-    const pad = state.padPx;
+  function createSpriteImg(ctx, meta, at, rotDeg, extraClass) {
+    const cell = ctx.cellPx;
+    const pad = ctx.padPx;
     const scale = cell / 80.0;
     const rot = ((rotDeg || 0) % 360 + 360) % 360;
     const rotInfo = meta.rotations[String(rot)] || meta.rotations["0"];
@@ -237,16 +293,118 @@
     return img;
   }
 
-  function renderBaseLayer() {
-    const cell = state.cellPx;
-    const pad = state.padPx;
+  function getSocketBoardCenter(ctx, meta, at, rotDeg, slotIdx) {
+    const cell = ctx.cellPx;
+    const pad = ctx.padPx;
+    const scale = cell / 80.0;
+    const rot = ((rotDeg || 0) % 360 + 360) % 360;
+    const rotInfo = meta.rotations[String(rot)] || meta.rotations["0"];
+    const originBoardX = pad + (at[1] * 80 + rotInfo.origin_off[0]) * scale;
+    const originBoardY = pad + (at[0] * 80 + rotInfo.origin_off[1]) * scale;
+
+    let dx = 0;
+    let dy = 0;
+    if (Array.isArray(meta.socket_pos) && meta.socket_pos[slotIdx]) {
+      dx = meta.socket_pos[slotIdx][0];
+      dy = meta.socket_pos[slotIdx][1];
+    } else {
+      const rot0 = meta.rotations["0"] || rotInfo;
+      const occ0 = rot0.occ || [[0, 0]];
+      const avgR = occ0.reduce((s, rc) => s + rc[0], 0) / occ0.length;
+      const avgC = occ0.reduce((s, rc) => s + rc[1], 0) / occ0.length;
+      const total = Math.max(1, meta.sockets || 1);
+      dx = (avgC + 0.5) * 80 - rot0.origin_off[0] + (slotIdx - (total - 1) / 2) * 28;
+      dy = (avgR + 0.5) * 80 - rot0.origin_off[1];
+    }
+
+    let rdx = dx;
+    let rdy = dy;
+    if (rot === 90) {
+      rdx = -dy;
+      rdy = dx;
+    } else if (rot === 180) {
+      rdx = -dx;
+      rdy = -dy;
+    } else if (rot === 270) {
+      rdx = dy;
+      rdy = -dx;
+    }
+    return {
+      sx: originBoardX + rdx * scale,
+      sy: originBoardY + rdy * scale,
+      rot,
+      scale,
+    };
+  }
+
+  function appendSocketedGems(ctx, frag, it, isActive) {
+    const gems = it.entry.gems || [];
+    const totalSlots = Math.max(it.meta.sockets || 0, gems.length);
+    if (totalSlots <= 0) return;
+
+    for (let si = 0; si < totalSlots; si++) {
+      const gemId = gems[si];
+      const gemMeta = gemId ? state.byId.get(gemId) : null;
+      if (!gemMeta) continue;
+
+      const { sx, sy, rot, scale } = getSocketBoardCenter(ctx, it.meta, it.entry.at, it.entry.r || 0, si);
+      const sockSize = 37.2 * scale;
+
+      const ring = document.createElement("img");
+      ring.src = tileUrl("Socket.png");
+      ring.onerror = () => {
+        if (ring.src !== new URL("/tiles/Socket.png", window.location.origin).href) {
+          ring.src = "/tiles/Socket.png";
+        }
+      };
+      ring.alt = `${gemMeta.zh} 宝石槽`;
+      ring.draggable = false;
+      ring.className = "sprite-node socket-ring";
+      ring.dataset.idx = String(it.idx);
+      ring.style.left = `${sx - sockSize / 2}px`;
+      ring.style.top = `${sy - sockSize / 2}px`;
+      ring.style.width = `${sockSize}px`;
+      ring.style.height = `${sockSize}px`;
+      ring.style.transform = `rotate(${rot}deg)`;
+      frag.appendChild(ring);
+
+      const gox = gemMeta.origin_px[0] * scale;
+      const goy = gemMeta.origin_px[1] * scale;
+      const gImg = document.createElement("img");
+      gImg.src = spriteUrl(gemMeta);
+      gImg.onerror = () => {
+        if (gImg.src !== new URL(gemMeta.sprite, window.location.origin).href) {
+          gImg.src = gemMeta.sprite;
+        }
+      };
+      gImg.alt = gemMeta.zh;
+      gImg.draggable = false;
+      gImg.className = isActive
+        ? "sprite-node socketed-gem active-highlight"
+        : "sprite-node socketed-gem";
+      gImg.dataset.idx = String(it.idx);
+      gImg.style.left = `${sx - gox}px`;
+      gImg.style.top = `${sy - goy}px`;
+      gImg.style.width = `${gemMeta.img_w * scale}px`;
+      gImg.style.height = `${gemMeta.img_h * scale}px`;
+      gImg.style.transformOrigin = `${gox}px ${goy}px`;
+      gImg.style.transform = `rotate(${rot}deg)`;
+      frag.appendChild(gImg);
+    }
+  }
+
+  function renderBaseLayerCtx(ctx) {
+    const cell = ctx.computeCellPx();
+    ctx.cellPx = cell;
+    ctx.padPx = Math.round(cell * 0.4);
+    const pad = ctx.padPx;
     const stageW = COLS * cell + pad * 2;
     const stageH = ROWS * cell + pad * 2;
 
-    el.boardStage.style.width = `${stageW}px`;
-    el.boardStage.style.height = `${stageH}px`;
+    ctx.stageEl.style.width = `${stageW}px`;
+    ctx.stageEl.style.height = `${stageH}px`;
 
-    el.layerBase.innerHTML = "";
+    ctx.layerBase.innerHTML = "";
     const frag = document.createDocumentFragment();
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
@@ -261,32 +419,34 @@
         frag.appendChild(img);
       }
     }
-    el.layerBase.appendChild(frag);
+    ctx.layerBase.appendChild(frag);
   }
 
-  function renderBoard() {
-    computeBoardSize();
-    renderBaseLayer();
+  function renderBoardCtx(ctx, solOverride) {
+    if (solOverride !== undefined) {
+      ctx.solution = solOverride;
+    }
+    renderBaseLayerCtx(ctx);
 
-    el.layerBags.innerHTML = "";
-    el.layerSlots.innerHTML = "";
-    el.layerBagBorders.innerHTML = "";
-    el.layerItems.innerHTML = "";
-    el.layerStars.innerHTML = "";
-    el.layerLabels.innerHTML = "";
-    el.layerHitbox.innerHTML = "";
+    ctx.layerBags.innerHTML = "";
+    ctx.layerSlots.innerHTML = "";
+    ctx.layerBagBorders.innerHTML = "";
+    ctx.layerItems.innerHTML = "";
+    ctx.layerStars.innerHTML = "";
+    ctx.layerLabels.innerHTML = "";
+    ctx.layerHitbox.innerHTML = "";
 
-    const sol = state.solution;
+    const sol = ctx.solution;
     if (!sol || !sol.board) {
-      renderInspector(null);
+      renderInspectorCtx(ctx, null);
       return;
     }
 
-    const cell = state.cellPx;
-    const pad = state.padPx;
+    const opts = ctx.getOptions();
+    const cell = ctx.cellPx;
+    const pad = ctx.padPx;
     const entries = sol.board.items || [];
 
-    // Grid occupancy maps
     const bagGrid = Array.from({ length: ROWS }, () => Array(COLS).fill(-1));
     const itemGrid = Array.from({ length: ROWS }, () => Array(COLS).fill(-1));
     const placedBags = [];
@@ -314,18 +474,18 @@
       }
     });
 
-    const activeIdx = state.pinnedIdx !== null ? state.pinnedIdx : state.hoverIdx;
+    const activeIdx = ctx.pinnedIdx !== null ? ctx.pinnedIdx : ctx.hoverIdx;
 
-    // Layer 2: Bags sorted by Bag.gd::getBagLayerPriority
     placedBags.sort((a, b) => (a.meta.bag_priority - b.meta.bag_priority) || (a.idx - b.idx));
     const bagFrag = document.createDocumentFragment();
     for (const b of placedBags) {
       const cls = b.idx === activeIdx ? "bag-sprite active-highlight" : "bag-sprite";
-      bagFrag.appendChild(createSpriteImg(b.meta, b.entry.at, b.entry.r || 0, cls));
+      const bImg = createSpriteImg(ctx, b.meta, b.entry.at, b.entry.r || 0, cls);
+      bImg.dataset.idx = String(b.idx);
+      bagFrag.appendChild(bImg);
     }
-    el.layerBags.appendChild(bagFrag);
+    ctx.layerBags.appendChild(bagFrag);
 
-    // Layer 3: Slot / FilledSlot tiles over bag cells
     const slotFrag = document.createDocumentFragment();
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
@@ -341,10 +501,9 @@
         slotFrag.appendChild(img);
       }
     }
-    el.layerSlots.appendChild(slotFrag);
+    ctx.layerSlots.appendChild(slotFrag);
 
-    // Layer 3.5: Optional outer perimeter border per bag
-    if (el.toggleBagBorders.checked) {
+    if (opts.bagBorders) {
       const borderFrag = document.createDocumentFragment();
       placedBags.forEach((b, bi) => {
         const color = BAG_PALETTE[bi % BAG_PALETTE.length];
@@ -368,22 +527,23 @@
           borderFrag.appendChild(div);
         }
       });
-      el.layerBagBorders.appendChild(borderFrag);
+      ctx.layerBagBorders.appendChild(borderFrag);
     }
 
-    // Layer 4: Regular item sprites
     const itemFrag = document.createDocumentFragment();
     for (const it of placedItems) {
-      const cls = it.idx === activeIdx ? "item-sprite active-highlight" : "item-sprite";
-      itemFrag.appendChild(createSpriteImg(it.meta, it.entry.at, it.entry.r || 0, cls));
+      const isActive = it.idx === activeIdx;
+      const cls = isActive ? "item-sprite active-highlight" : "item-sprite";
+      const iImg = createSpriteImg(ctx, it.meta, it.entry.at, it.entry.r || 0, cls);
+      iImg.dataset.idx = String(it.idx);
+      itemFrag.appendChild(iImg);
+      appendSocketedGems(ctx, itemFrag, it, isActive);
     }
-    el.layerItems.appendChild(itemFrag);
+    ctx.layerItems.appendChild(itemFrag);
 
-    // Layer 5: Stars / Active highlight
-    renderStarsAndHighlights(entries, activeIdx, itemGrid);
+    renderStarsAndHighlightsCtx(ctx, entries, activeIdx, itemGrid);
 
-    // Layer 6: Optional Chinese item labels
-    if (el.toggleLabels.checked) {
+    if (opts.labels) {
       const lblFrag = document.createDocumentFragment();
       for (const it of placedItems) {
         const sumR = it.cells.reduce((acc, p) => acc + p[0], 0) / it.cells.length;
@@ -395,10 +555,9 @@
         tag.style.top = `${pad + (sumR + 0.5) * cell}px`;
         lblFrag.appendChild(tag);
       }
-      el.layerLabels.appendChild(lblFrag);
+      ctx.layerLabels.appendChild(lblFrag);
     }
 
-    // Layer 7: Interactive grid cell hitboxes
     const hitFrag = document.createDocumentFragment();
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
@@ -411,48 +570,55 @@
         box.style.width = `${cell}px`;
         box.style.height = `${cell}px`;
         box.addEventListener("mouseenter", () => {
-          if (state.hoverIdx !== targetIdx) {
-            state.hoverIdx = targetIdx;
-            if (state.pinnedIdx === null) {
-              updateOverlayOnly(entries, targetIdx, itemGrid);
+          if (ctx.hoverIdx !== targetIdx) {
+            ctx.hoverIdx = targetIdx;
+            if (ctx.pinnedIdx === null) {
+              updateOverlayOnlyCtx(ctx, entries, targetIdx, itemGrid);
             }
           }
         });
         box.addEventListener("click", (ev) => {
           ev.stopPropagation();
-          state.pinnedIdx = state.pinnedIdx === targetIdx ? null : targetIdx;
-          const idxNow = state.pinnedIdx !== null ? state.pinnedIdx : state.hoverIdx;
-          updateOverlayOnly(entries, idxNow, itemGrid);
+          ctx.pinnedIdx = ctx.pinnedIdx === targetIdx ? null : targetIdx;
+          const idxNow = ctx.pinnedIdx !== null ? ctx.pinnedIdx : ctx.hoverIdx;
+          updateOverlayOnlyCtx(ctx, entries, idxNow, itemGrid);
         });
         hitFrag.appendChild(box);
       }
     }
-    el.layerHitbox.onmouseleave = () => {
-      state.hoverIdx = null;
-      if (state.pinnedIdx === null) {
-        updateOverlayOnly(entries, null, itemGrid);
+    ctx.layerHitbox.onmouseleave = () => {
+      ctx.hoverIdx = null;
+      if (ctx.pinnedIdx === null) {
+        updateOverlayOnlyCtx(ctx, entries, null, itemGrid);
       }
     };
-    el.layerHitbox.appendChild(hitFrag);
+    ctx.layerHitbox.appendChild(hitFrag);
 
-    renderInspector(activeIdx);
+    renderInspectorCtx(ctx, activeIdx);
   }
 
-  function updateOverlayOnly(entries, activeIdx, itemGrid) {
-    renderStarsAndHighlights(entries, activeIdx, itemGrid);
-    renderInspector(activeIdx);
+  function updateOverlayOnlyCtx(ctx, entries, activeIdx, itemGrid) {
+    renderStarsAndHighlightsCtx(ctx, entries, activeIdx, itemGrid);
+    renderInspectorCtx(ctx, activeIdx);
+    const activeStr = activeIdx !== null ? String(activeIdx) : "";
+    for (const node of ctx.layerBags.querySelectorAll(".bag-sprite")) {
+      node.classList.toggle("active-highlight", node.dataset.idx === activeStr);
+    }
+    for (const node of ctx.layerItems.querySelectorAll(".item-sprite, .socketed-gem")) {
+      node.classList.toggle("active-highlight", node.dataset.idx === activeStr);
+    }
   }
 
-  function renderStarsAndHighlights(entries, activeIdx, itemGrid) {
-    const sol = state.solution;
-    el.layerStars.innerHTML = "";
+  function renderStarsAndHighlightsCtx(ctx, entries, activeIdx, itemGrid) {
+    const sol = ctx.solution;
+    ctx.layerStars.innerHTML = "";
     if (!sol) return;
 
-    const cell = state.cellPx;
-    const pad = state.padPx;
+    const opts = ctx.getOptions();
+    const cell = ctx.cellPx;
+    const pad = ctx.padPx;
     const frag = document.createDocumentFragment();
 
-    // Index compatible star hits: src -> Set("r,c,color")
     const compatHitsBySrc = new Map();
     for (const sh of sol.star_hits || []) {
       if (!sh.compat) continue;
@@ -501,7 +667,7 @@
       });
     };
 
-    if (el.toggleAllStars.checked) {
+    if (opts.allStars) {
       entries.forEach((e, idx) => {
         if (!e.storage && e.at) drawItemStars(idx, true);
       });
@@ -522,23 +688,43 @@
           frag.appendChild(hl);
         }
         drawItemStars(activeIdx, false);
+        const totalSlots = Math.max(meta.sockets || 0, (entry.gems || []).length);
+        for (let si = 0; si < totalSlots; si++) {
+          if ((entry.gems || [])[si]) continue;
+          const { sx, sy, rot, scale } = getSocketBoardCenter(ctx, meta, entry.at, entry.r || 0, si);
+          const sockSize = 37.2 * scale;
+          const ring = document.createElement("img");
+          ring.src = tileUrl("Socket.png");
+          ring.onerror = () => {
+            if (ring.src !== new URL("/tiles/Socket.png", window.location.origin).href) {
+              ring.src = "/tiles/Socket.png";
+            }
+          };
+          ring.alt = "空宝石槽";
+          ring.draggable = false;
+          ring.className = "sprite-node socket-ring empty-preview";
+          ring.style.left = `${sx - sockSize / 2}px`;
+          ring.style.top = `${sy - sockSize / 2}px`;
+          ring.style.width = `${sockSize}px`;
+          ring.style.height = `${sockSize}px`;
+          ring.style.transform = `rotate(${rot}deg)`;
+          frag.appendChild(ring);
+        }
       }
     }
 
-    el.layerStars.appendChild(frag);
+    ctx.layerStars.appendChild(frag);
   }
 
-  function renderInspector(activeIdx) {
-    const sol = state.solution;
+  function formatInspectorHtml(ctx, activeIdx) {
+    const sol = ctx.solution;
     if (!sol || activeIdx === null || !sol.board.items[activeIdx]) {
-      el.inspectorCard.innerHTML =
-        '<div class="inspector-empty">悬停或点击棋盘上的物品 / 背包，可查看坐标、旋转方向、跨袋与星位联动详情</div>';
-      return;
+      return '<div class="inspector-empty">悬停或点击棋盘上的物品 / 背包，可查看坐标、旋转方向、跨袋与星位联动详情</div>';
     }
 
     const entry = sol.board.items[activeIdx];
     const meta = state.byId.get(entry.id);
-    if (!meta) return;
+    if (!meta) return "";
 
     const rot = ((entry.r || 0) % 360 + 360) % 360;
     const bagList = (sol.bag_overlaps && sol.bag_overlaps[String(activeIdx)]) || [];
@@ -581,9 +767,9 @@
       tags.push(`<span class="meta-tag star">受到增益 (${sources.length}): ${sources.join("、")}</span>`);
     }
 
-    const pinHint = state.pinnedIdx === activeIdx ? "（已锁定，再次点击取消）" : "（点击可锁定显示）";
+    const pinHint = ctx.pinnedIdx === activeIdx ? "（已锁定，再次点击取消）" : "（点击可锁定显示）";
 
-    el.inspectorCard.innerHTML = `
+    return `
       ${thumbHtml(meta, "inspector-thumb")}
       <div class="inspector-body">
         <div class="inspector-head">
@@ -594,6 +780,24 @@
         <div class="inspector-meta">${tags.join("")}</div>
       </div>
     `;
+  }
+
+  function renderInspectorCtx(ctx, activeIdx) {
+    if (ctx.onInspect) {
+      ctx.onInspect(ctx, activeIdx, formatInspectorHtml(ctx, activeIdx));
+      return;
+    }
+    if (ctx.inspectorEl) {
+      ctx.inspectorEl.innerHTML = formatInspectorHtml(ctx, activeIdx);
+    }
+  }
+
+  function renderBaseLayer() {
+    renderBaseLayerCtx(placeBoardCtx);
+  }
+
+  function renderBoard() {
+    renderBoardCtx(placeBoardCtx, state.solution);
   }
 
   function renderMetricsAndOverflow() {
@@ -855,6 +1059,135 @@
     renderListInto(el.storageItemsList, items, "尚未添加物品");
   }
 
+  function updatePresetButtons() {
+    if (el.deletePresetBtn) {
+      el.deletePresetBtn.disabled = !el.presetSelect.value;
+    }
+  }
+
+  function renderPresetOptions(selectedId) {
+    const curVal = selectedId !== undefined ? selectedId : el.presetSelect.value;
+    const count = state.presets.length;
+    el.presetSelect.innerHTML = "";
+    const placeholder = document.createElement("option");
+    placeholder.value = "";
+    placeholder.textContent = count > 0 ? `-- 选择示例阵容 (${count}) --` : "-- 暂无示例阵容 --";
+    el.presetSelect.appendChild(placeholder);
+    for (const p of state.presets) {
+      const opt = document.createElement("option");
+      opt.value = p.id;
+      opt.textContent = p.name;
+      el.presetSelect.appendChild(opt);
+    }
+    if (curVal && state.presets.some((p) => p.id === curVal)) {
+      el.presetSelect.value = curVal;
+    } else {
+      el.presetSelect.value = "";
+    }
+    updatePresetButtons();
+  }
+
+  function closeSavePresetPopover() {
+    if (el.savePresetPopover) {
+      el.savePresetPopover.classList.add("hidden");
+    }
+  }
+
+  function openSavePresetPopover() {
+    let totalItems = 0;
+    for (const cnt of state.inventory.values()) {
+      if (cnt > 0) totalItems += cnt;
+    }
+    if (totalItems <= 0) {
+      showError("当前储物箱为空，请先在右侧添加至少一个背包或物品后再保存示例阵容。");
+      return;
+    }
+    showError("");
+    const chObj = state.characters.find((c) => c.id === el.charSelect.value);
+    const chLabel = chObj ? chObj.zh : el.charSelect.value;
+    const rnd = el.roundSelect.value || "10";
+    el.savePresetNameInput.value = `${chLabel} · 第${rnd}回合`;
+    el.savePresetPopover.classList.remove("hidden");
+    el.savePresetNameInput.focus();
+    el.savePresetNameInput.select();
+  }
+
+  async function confirmSavePreset() {
+    const name = (el.savePresetNameInput.value || "").trim();
+    if (!name) {
+      showError("请输入示例阵容名称。");
+      el.savePresetNameInput.focus();
+      return;
+    }
+    const items = [];
+    for (const [id, count] of state.inventory.entries()) {
+      if (count > 0) items.push({ id, count });
+    }
+    if (items.length === 0) {
+      showError("当前储物箱为空，请先添加背包或物品。");
+      closeSavePresetPopover();
+      return;
+    }
+
+    el.confirmSavePresetBtn.disabled = true;
+    try {
+      const { resp, data } = await fetchJsonWithTimeout(
+        "/api/presets",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name,
+            character: el.charSelect.value,
+            round: Number(el.roundSelect.value || 10),
+            items,
+          }),
+        },
+        10000
+      );
+      if (!resp.ok) {
+        showError(formatHttpErrorMessage(resp.status, data, "保存示例阵容失败"));
+        return;
+      }
+      state.presets = data.presets || [];
+      renderPresetOptions(data.preset ? data.preset.id : "");
+      closeSavePresetPopover();
+      showError("");
+    } catch (err) {
+      showError(`保存示例阵容失败：${err.message}`);
+    } finally {
+      el.confirmSavePresetBtn.disabled = false;
+    }
+  }
+
+  async function deleteSelectedPreset() {
+    const pid = el.presetSelect.value;
+    if (!pid) return;
+    el.deletePresetBtn.disabled = true;
+    try {
+      const { resp, data } = await fetchJsonWithTimeout(
+        "/api/presets/delete",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: pid }),
+        },
+        10000
+      );
+      if (!resp.ok) {
+        showError(formatHttpErrorMessage(resp.status, data, "删除示例阵容失败"));
+        updatePresetButtons();
+        return;
+      }
+      state.presets = data.presets || [];
+      renderPresetOptions("");
+      showError("");
+    } catch (err) {
+      showError(`删除示例阵容失败：${err.message}`);
+      updatePresetButtons();
+    }
+  }
+
   function loadPreset(presetId) {
     const preset = state.presets.find((p) => p.id === presetId);
     if (!preset) return;
@@ -870,6 +1203,7 @@
       state.selectedId = preset.items[0].id;
     }
     showError("");
+    updatePresetButtons();
     renderSelectedBar();
     renderCatalogList();
     renderStorage();
@@ -943,8 +1277,8 @@
     }
 
     state.solving = true;
-    state.pinnedIdx = null;
-    state.hoverIdx = null;
+    placeBoardCtx.pinnedIdx = null;
+    placeBoardCtx.hoverIdx = null;
     el.solveBtn.disabled = true;
     el.solveBtn.classList.add("solving");
     setStatus("solving", "提交摆盘任务...");
@@ -1048,6 +1382,8 @@
       }
 
       state.solution = solutionData;
+      placeBoardCtx.pinnedIdx = null;
+      placeBoardCtx.hoverIdx = null;
       setStatus("done", solutionData.valid ? "合法摆盘已生成" : "存在告警");
       if (!solutionData.valid && solutionData.errors && solutionData.errors.length) {
         showError("布局校验警告：" + solutionData.errors.join("；"));
@@ -1066,6 +1402,43 @@
       el.solveBtnText.textContent = "生成摆盘";
     }
   }
+
+  function setAppMode(mode) {
+    const next = mode === "buy" ? "buy" : "place";
+    state.appMode = next;
+    el.controlsPlace.classList.toggle("hidden", next !== "place");
+    el.controlsBuy.classList.toggle("hidden", next !== "buy");
+    el.workspacePlace.classList.toggle("hidden", next !== "place");
+    el.workspaceBuy.classList.toggle("hidden", next !== "buy");
+    if (el.appModeTabs) {
+      for (const btn of el.appModeTabs.querySelectorAll(".mode-tab")) {
+        btn.classList.toggle("active", btn.dataset.appMode === next);
+      }
+    }
+    if (next === "place") {
+      renderBoard();
+    } else if (window.BPBBuyArena && typeof window.BPBBuyArena.onShow === "function") {
+      window.BPBBuyArena.onShow();
+    }
+  }
+
+  window.BPBShared = {
+    ROWS,
+    COLS,
+    CATEGORY_ZH,
+    tileUrl,
+    thumbHtml,
+    createBoardRenderer,
+    renderBaseLayerCtx,
+    renderBoardCtx,
+    fetchJsonWithRetry,
+    fetchJsonWithTimeout,
+    formatHttpErrorMessage,
+    sleepMs,
+    getItemMeta: (id) => state.byId.get(id),
+    getAppMode: () => state.appMode,
+    setAppMode,
+  };
 
   async function init() {
     // Populate rounds 1..18
@@ -1096,12 +1469,13 @@
     if (data.model_version) {
       const badge = document.getElementById("brandBadge");
       const sub = document.getElementById("brandSub");
+      const gv = data.game_version || "1.1.10";
       if (badge) badge.textContent = data.model_version;
       if (sub) {
-        const ckpts = [data.surrogate_ckpt, data.policy_ckpt].filter(Boolean).join(" + ");
+        const ckpts = [data.surrogate_ckpt, data.policy_ckpt, data.affinity_ckpt].filter(Boolean).join(" + ");
         sub.textContent = ckpts
-          ? `基于 ${data.model_version} 模型 (1.1.9b) · ${ckpts}`
-          : `基于 ${data.model_version} 模型 (1.1.9b) · Surrogate + Policy + LNS + CRN`;
+          ? `基于 ${data.model_version} 模型 (${gv}) · ${ckpts}`
+          : `基于 ${data.model_version} 模型 (${gv}) · Surrogate + Policy + Affinity + LNS + CRN`;
       }
       document.title = `《背包乱斗》AI 摆盘可视化工具 (${data.model_version})`;
     }
@@ -1124,6 +1498,7 @@
     state.byId = new Map(state.catalog.map((it) => [it.id, it]));
     state.characters = data.characters || [];
     state.presets = data.presets || [];
+    state.buyMeta = data.buy_ai || null;
 
     if (typeof data.max_budget_s === "number") {
       const opts = Array.from(el.budgetSelect.options);
@@ -1140,12 +1515,7 @@
       .map((c) => `<option value="${c.id}">${c.zh} (${c.id})</option>`)
       .join("");
 
-    for (const p of state.presets) {
-      const opt = document.createElement("option");
-      opt.value = p.id;
-      opt.textContent = p.name;
-      el.presetSelect.appendChild(opt);
-    }
+    renderPresetOptions("");
 
     // Default select first bag
     if (state.catalog.length > 0) {
@@ -1177,14 +1547,30 @@
     el.clearAllBtn.addEventListener("click", () => {
       state.inventory.clear();
       el.presetSelect.value = "";
+      updatePresetButtons();
       renderSelectedBar();
       renderCatalogList();
       renderStorage();
     });
 
     el.presetSelect.addEventListener("change", () => {
+      updatePresetButtons();
       if (el.presetSelect.value) {
         loadPreset(el.presetSelect.value);
+      }
+    });
+
+    el.savePresetBtn.addEventListener("click", openSavePresetPopover);
+    el.deletePresetBtn.addEventListener("click", deleteSelectedPreset);
+    el.confirmSavePresetBtn.addEventListener("click", confirmSavePreset);
+    el.cancelSavePresetBtn.addEventListener("click", closeSavePresetPopover);
+    el.savePresetNameInput.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        confirmSavePreset();
+      } else if (ev.key === "Escape") {
+        ev.preventDefault();
+        closeSavePresetPopover();
       }
     });
 
@@ -1195,14 +1581,32 @@
     el.toggleLabels.addEventListener("change", renderBoard);
 
     document.addEventListener("click", (ev) => {
-      if (!ev.target.closest("#boardStage") && state.pinnedIdx !== null) {
-        state.pinnedIdx = null;
+      if (!ev.target.closest("#boardStage") && placeBoardCtx.pinnedIdx !== null) {
+        placeBoardCtx.pinnedIdx = null;
         renderBoard();
+      }
+      if (
+        el.savePresetPopover &&
+        !el.savePresetPopover.classList.contains("hidden") &&
+        !ev.target.closest(".preset-field")
+      ) {
+        closeSavePresetPopover();
       }
     });
 
+    if (el.appModeTabs) {
+      el.appModeTabs.addEventListener("click", (ev) => {
+        const btn = ev.target.closest(".mode-tab");
+        if (!btn) return;
+        const m = btn.dataset.appMode;
+        window.location.hash = m === "buy" ? "#buy" : "#place";
+        setAppMode(m);
+      });
+    }
+
     document.addEventListener("keydown", (ev) => {
-      if (document.activeElement === el.searchInput) return;
+      if (state.appMode !== "place") return;
+      if (document.activeElement === el.searchInput || document.activeElement === el.savePresetNameInput) return;
       if (ev.key === "+" || ev.key === "=") {
         if (state.selectedId) {
           ev.preventDefault();
@@ -1230,8 +1634,24 @@
     let resizeTimer = null;
     window.addEventListener("resize", () => {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(renderBoard, 80);
+      resizeTimer = setTimeout(() => {
+        if (state.appMode === "buy") {
+          window.BPBBuyArena?.onResize?.();
+        } else {
+          renderBoard();
+        }
+      }, 80);
     });
+
+    if (window.BPBBuyArena && typeof window.BPBBuyArena.init === "function") {
+      window.BPBBuyArena.init(state.buyMeta);
+    }
+    const wantBuy =
+      window.location.hash === "#buy" ||
+      new URLSearchParams(window.location.search).get("mode") === "buy";
+    if (wantBuy) {
+      setAppMode("buy");
+    }
   }
 
   init().catch((err) => {

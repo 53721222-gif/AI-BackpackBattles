@@ -14,7 +14,7 @@ from backpack_v2.board_ops import assemble_for_sim, get_placement_table, item_oc
 @lru_cache(maxsize=1)
 def socket_catalog():
     from backpack_v2.semantics import ROOT
-    data = json.loads((ROOT / "assets/item_index_map_live.json").read_text())
+    data = json.loads((ROOT / "assets/item_index_map_live.json").read_text(encoding="utf-8"))
     return frozenset(data["gem_order"]), data["num_sockets"]
 
 

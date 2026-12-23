@@ -2,7 +2,17 @@
 
 本分支 `local-ai-v7` 基于上游 v0.5.0，保留本地 AI、最新模型和网页工具；fork 的 `master` 为独立的上游新版。来源与同步范围见 [Fork 说明](docs/fork_provenance_2026-11-29.md)。
 
-本项目保留游戏解包资源、战斗模拟器、AI 训练与推理源码、最新模型、网页可视化工具和开发文档。工作区于 **2026-11-25** 整理；历史介绍见 [原 README](docs/archive/README_legacy.md)。
+## 2026-12-23 更新 · 游戏 1.1.10
+
+- [V3 摆盘](backpack_v3/batch_direct.py) 支持全职业批量摆盘、局部搜索和真实战斗复排。随仓库提供 Windows 原生模拟器 v0.7.8、C11 加速库、V5 R4/R5 代理模型、R5 亲和度模型和两套空间策略。
+- [收割者购买 AI](backpack_v3/buy/) 包含商店模拟、BuyTransformerV2、排位计分和 [R8 配对分支训练](backpack_v3/buy/paired_r8.py)。训练从同一转职局面比较不同选择，评测时策略自主选职。钻石 350 的主指标是 10 胜后继续比赛的全开局平均净分。目前尚未通过正分验收。
+- [网页工具](web_tool/README.md) 增加购买 AI 逐轮回放、阵容预设和 Windows 启动脚本。购买演示使用 ladder_v2 或 ladder_v3 权重，另需本地对手库。BuyV2 权重用于排位脚本。
+
+## 模型与数据
+
+[本次发布文件及 SHA-256](docs/v3_2026-12-23.sha256) 列出运行时和精选模型。购买模型位于 `output/backpack_v3/buy/checkpoints/`，包括 v2/v3 对照、BC 初始权重、M5 基线和 R8 实验候选。训练恢复文件 `latest.pt`、原始对局、分池数据和个人预设留在本地。
+
+仅运行摆盘网页无需下载完整语料。训练和排位复验还需准备 [1.1.10 语料](backpack_v3/sync_iotun_corpus.py)，按 [盘面构建](backpack_v3/corpus_1110.py)、[旧版对手库](backpack_v3/buy/build_ladder_data.py) 和 [整局隔离审计](backpack_v3/buy/audit_ladder.py) 生成本地数据。网页购买演示使用 `ladder_opponents/`，排位实验使用 `ladder_m2/`。复现实验前应核对数据版本、分池哈希和各轮样本覆盖。
 
 ## 启动网页
 
@@ -10,7 +20,13 @@
 ./web_tool/start.sh
 ```
 
-访问 http://127.0.0.1:8765 。启动脚本使用现有 `.venv-backpack-ai` 环境，网页默认加载 v4 摆盘模型。功能、访问口令及部署说明见 [网页工具文档](web_tool/README.md)。
+Windows 使用已有的 `.venv-win` Python 环境，运行根目录下的 `start_web.bat`。网页默认加载 V5 摆盘模型，访问 http://127.0.0.1:8765 。其他平台需准备对应的原生库。功能、访问口令及部署说明见 [网页工具文档](web_tool/README.md)。
+
+在已安装依赖的环境里执行排位回归测试
+
+```bash
+python -m unittest backpack_v3.buy.test_ranked backpack_v3.buy.test_ranked_integration
+```
 
 ## 目录
 
@@ -21,7 +37,8 @@
 | `gd_core/`、`gd_core_items/`、`gd_core_py/`、`gd_core_test/` | Godot 战斗内核、物品逻辑、Python 转写与对齐测试夹具 |
 | `oracle/`、`decompiled_full/` | 游戏解包资源、脚本与反编译源文件；保留游戏导入资源 |
 | `assets/` | 模拟器数据、物品索引、中文名称与网页贴图 |
-| `backpack_v2/`、`backpack_ai/` | 当前 AI、训练及推理实现；旧模块中仍有当前版本依赖的公共代码 |
+| `backpack_v3/`、`dist/native_1_1_10/` | 摆盘与购买 AI、排位训练和评测、1.1.10 运行时 |
+| `backpack_v2/`、`backpack_ai/` | 历史 AI 和当前版本依赖的公共代码 |
 | `output/` | 保留的模型、必要数据、最新训练与评测结果，详见下表 |
 | `web_tool/` | 网页服务、前端、资源图集与分享/部署工具 |
 | `shards/`、`human_masters/` | 原始对局语料、解码工具和人类高手对局 |
@@ -31,7 +48,7 @@
 | `gui/`、`gripper/`、顶层 Python 脚本 | 原有桌面入口、日志导出及打包工具 |
 | `docs/` | 开发报告、架构、逆向及验证文档；归档报告在 `docs/archive/experiments/` |
 
-## 保留的模型与数据
+## 历史模型与数据（2026-11-25）
 
 | 路径（相对 `output/backpack_v2/`） | 说明 |
 | --- | --- |
@@ -47,7 +64,7 @@
 | `late119b/frozen/*.json`、`stage3_2/prototype-v3/` | 当前代码引用的冻结数据、对手历史与策略档案 |
 
 `output/backpack_ai/joint-v1/data/` 保留当前语料构建、数据隔离与封存集使用的数据。
-所有保留权重的 SHA-256 见 [模型清单](docs/model_inventory_2026-11-25.json)。最新 v7 在历史确认集上未达到晋级门槛，结果见 [v7 报告](output/backpack_v2/stage3_3a_v7/report.md)。
+历史权重的 SHA-256 见 [旧模型清单](docs/model_inventory_2026-11-25.json)。v7 在历史确认集上未达到晋级门槛，结果见 [v7 报告](output/backpack_v2/stage3_3a_v7/report.md)。
 
 ## 开发与验证
 

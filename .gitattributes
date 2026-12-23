@@ -1,0 +1,8 @@
+# The simulator validates these exact bytes against manifest.json.
+/dist/native_1_1_10/* -text
+*.pt binary
+*.npz binary
+*.dll binary
+/web_tool/*.sh text eol=lf
+/start_web.bat text eol=crlf
+/web_tool/start.bat text eol=crlf

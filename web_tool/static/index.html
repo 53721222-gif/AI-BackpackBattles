@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>《背包乱斗》AI 摆盘可视化工具 (v4)</title>
+  <title>《背包乱斗》AI 摆盘可视化工具 (v5)</title>
   <link rel="stylesheet" href="/static/style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <div id="brandBadge" class="brand-badge">v4</div>
+      <div id="brandBadge" class="brand-badge">v5</div>
       <div>
-        <h1>《背包乱斗》AI 摆盘可视化工具</h1>
-        <p id="brandSub" class="brand-sub">基于 v4 模型 (1.1.9b) · Surrogate v4 + Policy v4 + LNS + CRN</p>
+        <h1>《背包乱斗》AI 可视化工作台</h1>
+        <p id="brandSub" class="brand-sub">基于 v5 模型 (1.1.10) · BoardTransformerV5 + SpatialPolicy + Affinity + LNS + CRN</p>
       </div>
+      <nav class="app-mode-tabs" id="appModeTabs" aria-label="功能模式切换">
+        <button type="button" class="mode-tab active" data-app-mode="place">🧩 摆盘助手</button>
+        <button type="button" class="mode-tab" data-app-mode="buy">🏆 购买 AI 实战与历史</button>
+      </nav>
     </div>
 
-    <div class="controls-bar">
+    <div class="controls-bar" id="controlsPlace">
       <label class="field">
         <span>职业</span>
         <select id="charSelect"></select>
@@ -34,20 +38,72 @@
           <option value="28">28 秒（全力）</option>
         </select>
       </label>
-      <label class="field">
+      <div class="field preset-field">
         <span>示例阵容</span>
         <select id="presetSelect">
-          <option value="">-- 选择预设快速体验 --</option>
+          <option value="">-- 暂无示例阵容 --</option>
         </select>
-      </label>
+        <button id="savePresetBtn" class="preset-op-btn save" type="button" title="把当前储物箱阵容保存为示例阵容">保存</button>
+        <button id="deletePresetBtn" class="preset-op-btn del" type="button" title="删除当前选中的示例阵容" disabled>删除</button>
+        <div id="savePresetPopover" class="preset-popover hidden" role="dialog" aria-label="保存示例阵容">
+          <input id="savePresetNameInput" type="text" maxlength="60" placeholder="输入示例阵容名称" autocomplete="off" />
+          <button id="confirmSavePresetBtn" class="preset-pop-btn ok" type="button">确定</button>
+          <button id="cancelSavePresetBtn" class="preset-pop-btn cancel" type="button">取消</button>
+        </div>
+      </div>
       <button id="solveBtn" class="btn-primary">
         <span class="btn-icon">⚔</span>
         <span id="solveBtnText">生成摆盘</span>
       </button>
     </div>
+
+    <div class="controls-bar hidden" id="controlsBuy">
+      <label class="field">
+        <span>段位</span>
+        <select id="buyTierSelect"></select>
+      </label>
+      <div class="field buy-family-field">
+        <span>模型代次</span>
+        <div class="buy-family-tabs" id="buyFamilyTabs" role="group" aria-label="模型代次切换">
+          <button type="button" class="family-tab active" data-family="ladder_v3">ladder v3</button>
+          <button type="button" class="family-tab" data-family="ladder_v2">ladder v2</button>
+          <button type="button" class="family-tab" data-family="all">全部</button>
+        </div>
+      </div>
+      <label class="field">
+        <span>检查点</span>
+        <select id="buyCkptSelect"></select>
+      </label>
+      <label class="field">
+        <span>摆盘强度</span>
+        <select id="buyModeSelect"></select>
+      </label>
+      <label class="field">
+        <span>规则</span>
+        <select id="buyRuleSelect">
+          <option value="ranked" selected>天梯真实规则</option>
+          <option value="symmetric">对称大师规则</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>温度</span>
+        <select id="buyTempSelect">
+          <option value="0.0" selected>T=0.0 稳健</option>
+          <option value="0.3">T=0.3 多样</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>种子</span>
+        <input id="buySeedInput" class="seed-input" type="text" placeholder="随机" autocomplete="off" />
+      </label>
+      <button id="buyStartBtn" class="btn-primary">
+        <span class="btn-icon">⚔</span>
+        <span id="buyStartBtnText">让 AI 打一局</span>
+      </button>
+    </div>
   </header>
 
-  <main class="workspace">
+  <main class="workspace" id="workspacePlace">
     <!-- Left Column: 7x9 Game Grid & Stats -->
     <section class="left-pane">
       <div class="board-toolbar">
@@ -207,6 +263,171 @@
     </aside>
   </main>
 
+  <main class="buy-workspace hidden" id="workspaceBuy">
+    <!-- Left Sidebar: Saved Match History List (BuildHistory style) -->
+    <aside class="buy-history-sidebar">
+      <div class="panel-header">
+        <h2>历史战绩 <span id="buyHistoryCount" class="count-muted">(0)</span></h2>
+        <div class="storage-header-actions">
+          <button id="buyClearHistoryBtn" class="btn-ghost danger" type="button">清空记录</button>
+        </div>
+      </div>
+
+      <!-- Quick Rank Selector Strip -->
+      <div class="buy-tier-strip" id="buyTierStrip" title="快捷切换对战段位"></div>
+
+      <div class="buy-history-list" id="buyHistoryList">
+        <div class="storage-empty">暂无对战记录，选择段位后点击“让 AI 打一局”即可完整模拟 18 回合天梯并保存历史回放。</div>
+      </div>
+    </aside>
+
+    <!-- Main Stage: Active Run Overview, Round Timeline, Dual Boards & Battle/Shop Details -->
+    <section class="buy-main-stage">
+      <div id="buyErrorBanner" class="error-banner hidden"></div>
+
+      <!-- Run Header Summary (BuildEntry card) -->
+      <div class="buy-run-header" id="buyRunHeader">
+        <div class="buy-run-empty">
+          选择上方段位（青铜 ~ 大师+）并点击 <strong>让 AI 打一局</strong>，AI 将从第 1 回合开始商店购买、刷新、合成、摆盘并挑战该段位真实玩家，完整记录每回合胜负与双棋盘回放。
+        </div>
+      </div>
+
+      <!-- 18-Round Timeline Strip (RoundResultTriangle + Cursor) -->
+      <div class="buy-round-strip-wrap">
+        <div class="buy-round-nav">
+          <button id="buyPrevRoundBtn" class="btn-ghost" type="button" disabled>◀ 上一回合</button>
+          <span class="buy-round-nav-label" id="buyRoundNavLabel">回合时间轴 (1 ~ 18)</span>
+          <button id="buyNextRoundBtn" class="btn-ghost" type="button" disabled>下一回合 ▶</button>
+        </div>
+        <div class="buy-round-strip" id="buyRoundStrip"></div>
+      </div>
+
+      <!-- Board Stage Toolbar -->
+      <div class="board-toolbar">
+        <div class="board-title">
+          <span id="buyRoundHeadline">等待开始对战</span>
+          <span id="buyRunStatusBadge" class="status-pill idle">未运行</span>
+        </div>
+        <div class="view-toggles">
+          <div class="buy-view-tabs" id="buyBoardViewTabs">
+            <button type="button" class="view-tab active" data-board-view="dual">双棋盘对比</button>
+            <button type="button" class="view-tab" data-board-view="player">仅我方</button>
+            <button type="button" class="view-tab" data-board-view="opponent">仅对手</button>
+          </div>
+          <label class="toggle-chip">
+            <input type="checkbox" id="buyToggleBagBorders" checked />
+            <span>背包轮廓</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="buyToggleAllStars" />
+            <span>全部星位</span>
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="buyToggleLabels" />
+            <span>中文标签</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Dual / Single Board Area -->
+      <div class="buy-boards-grid mode-dual" id="buyBoardsGrid">
+        <!-- Player Board -->
+        <div class="buy-board-card" id="buyPlayerCard">
+          <div class="buy-board-head">
+            <div class="buy-board-who">
+              <img class="buy-mini-icon" src="/tiles/ReaperIcon.png" alt="收割者" />
+              <strong>我方 AI（收割者）</strong>
+              <span class="buy-sub-badge hidden" id="buyPlayerSubBadge"></span>
+            </div>
+            <div class="buy-board-meta" id="buyPlayerBoardMeta">--</div>
+          </div>
+          <div class="board-stage-wrap buy-stage-wrap">
+            <div class="board-frame">
+              <div class="board-stage" id="buyPlayerStage">
+                <div class="board-layer" id="bpLayerBase"></div>
+                <div class="board-layer" id="bpLayerBags"></div>
+                <div class="board-layer" id="bpLayerSlots"></div>
+                <div class="board-layer" id="bpLayerBagBorders"></div>
+                <div class="board-layer" id="bpLayerItems"></div>
+                <div class="board-layer" id="bpLayerStars"></div>
+                <div class="board-layer" id="bpLayerLabels"></div>
+                <div class="board-layer" id="bpLayerHitbox"></div>
+              </div>
+            </div>
+          </div>
+          <div class="overflow-card hidden" id="buyPlayerOverflow">
+            <div class="overflow-header">
+              <span>储物箱保留物品</span>
+              <span id="buyPlayerOverflowCount">0</span>
+            </div>
+            <div class="overflow-list" id="buyPlayerOverflowList"></div>
+          </div>
+        </div>
+
+        <!-- Opponent Board -->
+        <div class="buy-board-card" id="buyOppCard">
+          <div class="buy-board-head">
+            <div class="buy-board-who">
+              <span class="opp-tag">VS</span>
+              <strong id="buyOppTitle">对手棋盘</strong>
+              <span class="buy-opp-rating" id="buyOppRating"></span>
+            </div>
+            <div class="buy-board-meta" id="buyOppBoardMeta">--</div>
+          </div>
+          <div class="board-stage-wrap buy-stage-wrap">
+            <div class="board-frame">
+              <div class="board-stage" id="buyOppStage">
+                <div class="board-layer" id="boLayerBase"></div>
+                <div class="board-layer" id="boLayerBags"></div>
+                <div class="board-layer" id="boLayerSlots"></div>
+                <div class="board-layer" id="boLayerBagBorders"></div>
+                <div class="board-layer" id="boLayerItems"></div>
+                <div class="board-layer" id="boLayerStars"></div>
+                <div class="board-layer" id="boLayerLabels"></div>
+                <div class="board-layer" id="boLayerHitbox"></div>
+              </div>
+            </div>
+          </div>
+          <div class="overflow-card hidden" id="buyOppOverflow">
+            <div class="overflow-header">
+              <span>对手储物箱</span>
+              <span id="buyOppOverflowCount">0</span>
+            </div>
+            <div class="overflow-list" id="buyOppOverflowList"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Telemetry: Battle Stats + Shared Inspector + Shop Replay Log -->
+      <div class="buy-details-grid">
+        <div class="buy-detail-card" id="buyBattleCard">
+          <div class="buy-detail-head">⚔ 本回合战斗结算</div>
+          <div class="buy-detail-body" id="buyBattleBody">
+            <div class="inspector-empty">完成回合后显示双方剩余生命、护盾、伤害、治疗与战斗耗时</div>
+          </div>
+        </div>
+
+        <div class="buy-detail-card">
+          <div class="buy-detail-head">🔍 物品 / 星位详情</div>
+          <div class="inspector-card buy-inspector" id="buyInspectorCard">
+            <div class="inspector-empty">悬停或点击任意棋盘上的物品 / 背包，查看联动星位、宝石与坐标</div>
+          </div>
+        </div>
+
+        <div class="buy-detail-card buy-shop-card">
+          <div class="buy-detail-head">
+            <span>🛒 本回合商店决策</span>
+            <span class="buy-gold-summary" id="buyShopGoldSummary">--</span>
+          </div>
+          <div class="buy-shop-body" id="buyShopLogBody">
+            <div class="inspector-empty">选择任意回合查看 AI 初始商店货架及买/刷/锁/卖/合成操作序列</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <script src="/static/app.js"></script>
+  <script src="/static/buy_arena.js"></script>
 </body>
 </html>

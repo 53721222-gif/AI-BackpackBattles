@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import base64
 from collections import defaultdict
+import ctypes
 from functools import partial
 import gc
 import gzip
@@ -14,12 +15,15 @@ import mimetypes
 import os
 from pathlib import Path
 import random
+import re
 import secrets
 import sys
 import threading
 import time
+import traceback
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import parse_qs, unquote, urlparse
+import webbrowser
 
 import torch
 
@@ -33,12 +37,20 @@ from backpack_v2 import COLS, ROTATIONS, ROWS
 from backpack_v2.corpus_v2 import sample_opponents_for_state
 from backpack_v2.gems import gem_inventory, socket_catalog
 from backpack_v2.semantics import STAR_COLORS, get_catalog
+from backpack_v3 import OUTPUT_V3_DIR
+from backpack_v3.affinity_placer import FastAffinityPlacer
+from backpack_v3.catalog import get_catalog_v3, get_placement_table_v3
+from backpack_v3.model import V5SurrogateScorer
+from backpack_v3.search import solve_board_v3
+from backpack_v3.sim_backend import get_v3_simulator
+from backpack_v3.spatial_policy import SpatialPolicyRunner, load_spatial_policy
 from backpack_v2.solver import SolverContext, approved_release, load_solver_context, solve_state
 from backpack_v2.surrogate import CKPT_DIR
 from engine.data import load_items
 from engine.i18n import _RUNTIME_ZH_OVERRIDE
 from web_tool.asset_opt import ensure_asset_cache
-from web_tool.presets import PRESETS
+from web_tool.buy_runner import BUY_MODES, BUY_TIERS, BuyArenaRuntime, discover_buy_checkpoints
+from web_tool.presets import delete_user_preset, load_presets, save_user_preset
 
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 CACHE_DIR = Path(__file__).resolve().parent / "cache"
@@ -57,6 +69,23 @@ ORACLE_TILES: Dict[str, Path] = {
     "SilverStar.png": ROOT / "oracle" / "Interface" / "SilverStar.png",
     "BronzeStar.png": ROOT / "oracle" / "Interface" / "BronzeStar.png",
     "Icon_Lightning.png": ROOT / "oracle" / "Assets" / "Icon_Lightning.png",
+    "Socket.png": ROOT / "oracle" / "Items" / "Gems" / "Sprites" / "Socket.png",
+    "League_Bronze.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Bronze.png",
+    "League_Silver.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Silver.png",
+    "League_Gold.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Gold.png",
+    "League_Platinum.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Platinum.png",
+    "League_Diamond.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Diamond.png",
+    "League_Master.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Master.png",
+    "League_Grandmaster.png": ROOT / "oracle" / "Assets" / "Leagues" / "League_Grandmaster.png",
+    "RoundResultTriangle.png": ROOT / "oracle" / "Interface" / "BuildHistory" / "RoundResultTriangle.png",
+    "RoundResultTriangle_Loss.png": ROOT / "oracle" / "Interface" / "BuildHistory" / "RoundResultTriangle_Loss.png",
+    "RoundResultCursor.png": ROOT / "oracle" / "Interface" / "BuildHistory" / "RoundResultCursor.png",
+    "Heart.png": ROOT / "oracle" / "Assets" / "Heart.png",
+    "Heart_Slot.png": ROOT / "oracle" / "Assets" / "Heart_Slot.png",
+    "Trophy.png": ROOT / "oracle" / "Assets" / "Trophy.png",
+    "GoldCoin2.png": ROOT / "oracle" / "Assets" / "GoldCoin2.png",
+    "SurvivalSkull.png": ROOT / "oracle" / "Assets" / "SurvivalSkull.png",
+    "ReaperIcon.png": ROOT / "oracle" / "Assets" / "TitleScreen" / "ReaperIcon.png",
 }
 
 CHARACTER_OPTIONS = [
@@ -121,6 +150,145 @@ def _compute_origin_board_off(cell_px: List[List[float]], rot_deg: int) -> Tuple
     return round(-min(x for x, _ in tls), 3), round(-min(y for _, y in tls), 3)
 
 
+def _extract_socket_offsets(idb_raw: dict, socket_counts: Dict[str, int]) -> Dict[str, List[List[float]]]:
+    """Extract per-slot [dx, dy] offsets (in 80px Godot units from item origin) from oracle .tscn scenes."""
+    import math
+
+    oracle_items_dir = ROOT / "oracle" / "Items"
+    tscn_by_stem = {p.stem: p for p in oracle_items_dir.rglob("*.tscn")} if oracle_items_dir.is_dir() else {}
+
+    def _parse_tscn(text: str) -> List[dict]:
+        ext = {m.group(3): m.group(1) for m in re.finditer(r'\[ext_resource path="([^"]+)" type="(\w+)" id=(\d+)\]', text)}
+        nodes, cur = [], None
+        for line in text.splitlines():
+            s = line.strip()
+            if s.startswith("[node "):
+                if cur is not None:
+                    nodes.append(cur)
+                head = s[6:-1] if s.endswith("]") else s[6:]
+                nm = re.match(r'name="([^"]*)"', head)
+                par = re.search(r' parent="([^"]*)"', head)
+                inst = re.search(r' instance=ExtResource\(\s*(\d+)\s*\)', head)
+                cur = {
+                    "name": nm.group(1) if nm else "",
+                    "parent": par.group(1) if par else None,
+                    "instance": ext.get(inst.group(1)) if inst else None,
+                    "body": [],
+                }
+            elif s.startswith("["):
+                if cur is not None:
+                    nodes.append(cur)
+                    cur = None
+            elif cur is not None:
+                cur["body"].append(line)
+        if cur is not None:
+            nodes.append(cur)
+        for n in nodes:
+            props = {}
+            for ln in n["body"]:
+                mm = re.match(r'^([A-Za-z_/0-9]+) = (.*)$', ln.strip())
+                if mm:
+                    props[mm.group(1)] = mm.group(2).strip()
+            n["props"] = props
+        return nodes
+
+    def _vec2(val: Optional[str], default: Tuple[float, float] = (0.0, 0.0)) -> Tuple[float, float]:
+        if not val:
+            return default
+        m = re.search(r'Vector2\(\s*([-\d.eE+]+)\s*,\s*([-\d.eE+]+)\s*\)', val)
+        return (float(m.group(1)), float(m.group(2))) if m else default
+
+    def _mat_mul(m1: Tuple[float, ...], m2: Tuple[float, ...]) -> Tuple[float, ...]:
+        a1, b1, c1, d1, e1, f1 = m1
+        a2, b2, c2, d2, e2, f2 = m2
+        return (
+            a1 * a2 + c1 * b2,
+            b1 * a2 + d1 * b2,
+            a1 * c2 + c1 * d2,
+            b1 * c2 + d1 * d2,
+            a1 * e2 + c1 * f2 + e1,
+            b1 * e2 + d1 * f2 + f1,
+        )
+
+    def _mat_node(props: dict) -> Tuple[float, ...]:
+        px, py = _vec2(props.get("position"))
+        rot = float(props.get("rotation", 0.0) or 0.0)
+        sx, sy = _vec2(props.get("scale"), (1.0, 1.0))
+        cr, sr = math.cos(rot), math.sin(rot)
+        return (cr * sx, sr * sx, -sr * sy, cr * sy, px, py)
+
+    tscn_cache: Dict[Path, List[dict]] = {}
+
+    def _expand(path: Path, seen: set, out: dict, order: List[int]) -> dict:
+        if path in seen or not path.is_file():
+            return out
+        seen.add(path)
+        nodes = tscn_cache.get(path)
+        if nodes is None:
+            nodes = _parse_tscn(path.read_text(encoding="utf-8", errors="replace"))
+            tscn_cache[path] = nodes
+        root = next((n for n in nodes if n["parent"] is None), None)
+        if root and root["instance"]:
+            _expand(ROOT / "oracle" / root["instance"][6:], seen, out, order)
+        for n in nodes:
+            if n["parent"] is None:
+                continue
+            par = "" if n["parent"] in (".", "") else n["parent"]
+            full = f"{par}/{n['name']}" if par else n["name"]
+            if full not in out:
+                out[full] = {"props": dict(n["props"]), "order": order[0]}
+                order[0] += 1
+            else:
+                out[full]["props"].update(n["props"])
+        return out
+
+    result: Dict[str, List[List[float]]] = {}
+    for k, cnt in socket_counts.items():
+        if cnt <= 0 or k not in idb_raw:
+            continue
+        ent = idb_raw[k]
+        gd_rel = str(ent.get("gd") or "").replace("res://", "").replace(".gd", ".tscn")
+        tscn = (ROOT / "oracle" / gd_rel) if gd_rel else None
+        if not tscn or not tscn.is_file():
+            tscn = tscn_by_stem.get(Path(str(ent.get("sprite") or "")).stem)
+        if tscn and tscn.is_file():
+            nodes = _expand(tscn, set(), {}, [0])
+            mats: Dict[str, Tuple[float, ...]] = {"": (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)}
+
+            def _gm(p: str) -> Tuple[float, ...]:
+                if p in mats:
+                    return mats[p]
+                par = p.rsplit("/", 1)[0] if "/" in p else ""
+                props = dict(nodes[p]["props"]) if p in nodes else {}
+                if p == "Icon/Sockets" and "Icon" in nodes:
+                    isx, isy = _vec2(nodes["Icon"]["props"].get("scale"), (1.0, 1.0))
+                    if "scale" not in props and (isx != 1.0 or isy != 1.0):
+                        props["scale"] = f"Vector2({1.0 / isx}, {1.0 / isy})"
+                m = _mat_mul(_gm(par), _mat_node(props))
+                mats[p] = m
+                return m
+
+            socks: List[List[float]] = []
+            for p, _ in sorted(nodes.items(), key=lambda kv: kv[1]["order"]):
+                if p.startswith("Icon/Sockets/") and p.count("/") == 2:
+                    m = _gm(p)
+                    socks.append([round(m[4], 2), round(m[5], 2)])
+            if socks:
+                result[k] = socks
+                continue
+
+        # Fallback to layer_meta Socket entry if .tscn is unavailable
+        ox, oy = ent.get("origin_px") or (0.0, 0.0)
+        lm_socks = [
+            [round(float(m["x"]) - float(ox), 2), round(float(m["y"]) - float(oy), 2)]
+            for m in (ent.get("layer_meta") or [])
+            if m.get("tex") == "Socket"
+        ]
+        if lm_socks:
+            result[k] = lm_socks
+    return result
+
+
 def _bag_layer_priority(bi_entry: dict, is_bag: bool) -> int:
     """Match Bag.gd::getBagLayerPriority (0=normal, 1=has effect, 2=Unique)."""
     if not is_bag:
@@ -133,8 +301,32 @@ def _bag_layer_priority(bi_entry: dict, is_bag: bool) -> int:
     return 0
 
 
+def _trim_memory() -> None:
+    """Force Python GC and glibc heap trim on Linux to return freed pages to the OS."""
+    gc.collect()
+    if sys.platform.startswith("linux"):
+        try:
+            libc = ctypes.CDLL("libc.so.6")
+            libc.malloc_trim(0)
+        except Exception:
+            pass
+
+
+def _current_rss_mb() -> float:
+    """Return current process VmRSS in MiB on Linux, or 0.0 elsewhere."""
+    try:
+        with open("/proc/self/status", "r", encoding="utf-8") as fp:
+            for line in fp:
+                if line.startswith("VmRSS:"):
+                    kb = int(line.split()[1])
+                    return kb / 1024.0
+    except OSError:
+        pass
+    return 0.0
+
+
 class AppRuntime:
-    """Holds preloaded catalog, sprites metadata, opponents bank, and backpack v4 solver context."""
+    """Holds preloaded catalog, sprites metadata, opponents bank, and backpack solver context."""
 
     def __init__(
         self,
@@ -145,11 +337,13 @@ class AppRuntime:
         max_queue: int = 4,
         surrogate_ckpt: Optional[Path] = None,
         policy_ckpt: Optional[Path] = None,
+        affinity_ckpt: Optional[Path] = None,
         n_threads: Optional[int] = None,
         placement_method: Optional[str] = None,
         relations: Optional[Path] = None,
         reward_policy: Optional[Path] = None,
         max_opponents_per_round: int = 0,
+        device: Optional[str] = None,
     ) -> None:
         t0 = time.monotonic()
         self.password = password or ""
@@ -160,49 +354,108 @@ class AppRuntime:
         self.item_db = load_items()
         bi_raw = json.loads((ROOT / "assets" / "battle_items.json").read_text(encoding="utf-8"))["items"]
         idb_raw = json.loads((ROOT / "assets" / "item_db.json").read_text(encoding="utf-8"))
-        rt_raw = json.loads((ROOT / "assets" / "gd_core_runtime.json").read_text(encoding="utf-8"))["items"]
-
-        release = approved_release() if surrogate_ckpt is None and policy_ckpt is None and placement_method is None else None
-        if release:
-            surrogate_ckpt, policy_ckpt = (Path(release[key]) for key in ("surrogate", "policy"))
-        self.placement_method = placement_method or (release["method"] if release else "v3")
-        s_path = Path(surrogate_ckpt) if surrogate_ckpt else (CKPT_DIR / "surrogate_v4_best.pt")
-        p_path = Path(policy_ckpt) if policy_ckpt else (CKPT_DIR / "policy_v4.pt")
-        self.surrogate_ckpt_name = s_path.name
-        self.policy_ckpt_name = p_path.name
-        if "_v4" in self.surrogate_ckpt_name and "_v4" in self.policy_ckpt_name:
-            self.model_version = "v4"
-        elif "_v3" in self.surrogate_ckpt_name and "_v3" in self.policy_ckpt_name:
-            self.model_version = "v3"
-        elif "_v2" in self.surrogate_ckpt_name and "_v2" in self.policy_ckpt_name:
-            self.model_version = "v2"
-        else:
-            self.model_version = "custom"
+        rt_v3_path = ROOT / "dist" / "native_1_1_10" / "gd_core_runtime.json"
+        rt_path = rt_v3_path if rt_v3_path.exists() else (ROOT / "assets" / "gd_core_runtime.json")
+        rt_raw = json.loads(rt_path.read_text(encoding="utf-8"))["items"]
 
         threads = int(n_threads) if n_threads is not None else min(10, max(2, os.cpu_count() or 2))
+        self.n_threads = threads
         torch.set_num_threads(threads)
         try:
             torch.set_num_interop_threads(1)
         except RuntimeError:
             pass
-        self.solver_ctx: SolverContext = load_solver_context(
-            surrogate_ckpt=s_path,
-            policy_ckpt=p_path,
-            n_threads=threads,
-            allow_missing=False,
-            relations=relations, reward_policy=reward_policy,
-            device="cpu" if self.placement_method.startswith("reward-") else None,
+
+        use_v5 = placement_method in (None, "v5") and (
+            surrogate_ckpt is None or "backpack_v3" in str(surrogate_ckpt) or "v5_" in Path(surrogate_ckpt).name
         )
+        self.v3_cat = None
+        self.v3_surrogate: Optional[V5SurrogateScorer] = None
+        self.v3_affinity: Optional[FastAffinityPlacer] = None
+        self.v3_spatial_policy: Optional[SpatialPolicyRunner] = None
+        self.solver_ctx: Optional[SolverContext] = None
+        self.affinity_ckpt_name = ""
+
+        if use_v5:
+            self.placement_method = "v5"
+            v3_ckpt_dir = OUTPUT_V3_DIR / "checkpoints"
+            def _pick_ckpt(explicit: Optional[Path], *names: str) -> Path:
+                if explicit is not None:
+                    return Path(explicit)
+                for name in names:
+                    cand = v3_ckpt_dir / name
+                    if cand.exists():
+                        return cand
+                return v3_ckpt_dir / names[-1]
+
+            s_path = _pick_ckpt(surrogate_ckpt, "v5_r5_best.pt", "v5_r3_best.pt")
+            p_path = _pick_ckpt(policy_ckpt, "spatial_policy_v5_r5.pt", "spatial_policy_v4_r3.pt")
+            a_path = _pick_ckpt(affinity_ckpt, "affinity_r5_best.pt", "affinity_r3_best.pt")
+            if not s_path.exists():
+                raise FileNotFoundError(f"Missing v5 surrogate checkpoint: {s_path}")
+            dev = torch.device(device) if device else (torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu"))
+            self.v3_cat = get_catalog_v3()
+            get_placement_table_v3()
+            get_v3_simulator()
+            self.v3_surrogate = V5SurrogateScorer.from_checkpoints([s_path], device=dev, cat=self.v3_cat)
+            if a_path.exists():
+                self.v3_affinity = FastAffinityPlacer.from_checkpoint(a_path, cat=self.v3_cat, use_causal_physics=True)
+                self.affinity_ckpt_name = a_path.name
+            if p_path.exists():
+                pm, pdev, _ = load_spatial_policy(p_path, device=dev)
+                self.v3_spatial_policy = SpatialPolicyRunner(pm, pdev, self.v3_cat)
+            self.surrogate_ckpt_name = s_path.name
+            self.policy_ckpt_name = p_path.name if self.v3_spatial_policy is not None else ""
+            self.model_version = "v5"
+            self.game_version = "1.1.10"
+        else:
+            release = approved_release() if surrogate_ckpt is None and policy_ckpt is None and placement_method is None else None
+            if release:
+                surrogate_ckpt, policy_ckpt = (Path(release[key]) for key in ("surrogate", "policy"))
+            self.placement_method = placement_method or (release["method"] if release else "v3")
+            s_path = Path(surrogate_ckpt) if surrogate_ckpt else (CKPT_DIR / "surrogate_v4_best.pt")
+            p_path = Path(policy_ckpt) if policy_ckpt else (CKPT_DIR / "policy_v4.pt")
+            self.surrogate_ckpt_name = s_path.name
+            self.policy_ckpt_name = p_path.name
+            if "_v4" in self.surrogate_ckpt_name and "_v4" in self.policy_ckpt_name:
+                self.model_version = "v4"
+            elif "_v3" in self.surrogate_ckpt_name and "_v3" in self.policy_ckpt_name:
+                self.model_version = "v3"
+            elif "_v2" in self.surrogate_ckpt_name and "_v2" in self.policy_ckpt_name:
+                self.model_version = "v2"
+            else:
+                self.model_version = "custom"
+            self.game_version = "1.1.9b"
+            self.solver_ctx = load_solver_context(
+                surrogate_ckpt=s_path,
+                policy_ckpt=p_path,
+                n_threads=threads,
+                allow_missing=False,
+                relations=relations, reward_policy=reward_policy,
+                device=device or ("cpu" if self.placement_method.startswith("reward-") else None),
+            )
         self.solve_lock = threading.Lock()
         self.queue_lock = threading.Lock()
         self.jobs_lock = threading.Lock()
         self.jobs: Dict[str, dict] = {}
+        self.buy_jobs_lock = threading.Lock()
+        self.buy_jobs: Dict[str, dict] = {}
         self.pending_solves = 0
         self.active_solves = 0
+        self.buy_arena = BuyArenaRuntime(
+            cat_v3=self.v3_cat,
+            surrogate=self.v3_surrogate,
+            spatial_policy=self.v3_spatial_policy,
+            affinity=self.v3_affinity,
+            items_by_id={},
+            n_threads=self.n_threads,
+        )
 
         self.opp_by_round: Dict[int, List[dict]] = defaultdict(list)
         if load_opponents:
-            opps_path = ROOT / "output" / "backpack_v2" / "corpus" / "train_opponents.json"
+            opps_v3_path = OUTPUT_V3_DIR / "corpus_1110" / "train_opponents.json"
+            opps_v2_path = ROOT / "output" / "backpack_v2" / "corpus" / "train_opponents.json"
+            opps_path = opps_v3_path if (use_v5 and opps_v3_path.exists()) else opps_v2_path
             if opps_path.exists():
                 opps = json.loads(opps_path.read_text(encoding="utf-8"))
                 for o in opps:
@@ -222,6 +475,7 @@ class AppRuntime:
         ]
         self.atlas_meta = ensure_asset_cache(CACHE_DIR, sprite_pairs, ORACLE_TILES)
         atlas_index = self.atlas_meta["index"]
+        socket_offsets = _extract_socket_offsets(idb_raw, self.socket_counts)
 
         self.items_catalog: List[dict] = []
         self.items_by_id: Dict[str, dict] = {}
@@ -263,6 +517,7 @@ class AppRuntime:
                 "max_dam": int(ds.get("maxDam") or 0),
                 "block": int(ds.get("block") or 0),
                 "sockets": self.socket_counts.get(k, 0),
+                "socket_pos": socket_offsets.get(k, []),
                 "has_star": list(sp.has_star_color),
                 "bag_priority": _bag_layer_priority(bi_ent, sp.is_bag),
                 "sprite": f"/sprites/{sprite_name}",
@@ -278,15 +533,38 @@ class AppRuntime:
 
         # Sort catalog: bags first (by size asc, then zh), then non-bags (by rarity/zh)
         self.items_catalog.sort(key=lambda x: (0 if x["is_bag"] else 1, x["zh"], x["id"]))
+        self.buy_arena.items_by_id = self.items_by_id
 
-        self.catalog_bytes = json.dumps(
+        self.buy_meta = {
+            "tiers": BUY_TIERS,
+            "modes": BUY_MODES,
+            "checkpoints": discover_buy_checkpoints(),
+        }
+        self._catalog_lock = threading.Lock()
+        self._rebuild_catalog_cache(load_presets())
+        has_surr = self.v3_surrogate is not None if self.placement_method == "v5" else (self.solver_ctx and self.solver_ctx.surrogate is not None)
+        has_pol = self.v3_spatial_policy is not None if self.placement_method == "v5" else (self.solver_ctx and self.solver_ctx.policy_net is not None)
+        print(
+            f"[web_tool] Ready in {time.monotonic() - t0:.2f}s | "
+            f"model={self.model_version} ({self.surrogate_ckpt_name} + {self.policy_ckpt_name}"
+            f"{' + ' + self.affinity_ckpt_name if self.affinity_ckpt_name else ''}) | "
+            f"items={len(self.items_catalog)} | "
+            f"opponents={sum(len(v) for v in self.opp_by_round.values())} | "
+            f"surrogate={'Y' if has_surr else 'N'} | "
+            f"policy={'Y' if has_pol else 'N'}"
+        )
+
+    def _rebuild_catalog_cache(self, presets: List[dict]) -> None:
+        raw = json.dumps(
             {
                 "rows": ROWS,
                 "cols": COLS,
                 "max_budget_s": self.max_budget_s,
                 "model_version": self.model_version,
+                "game_version": self.game_version,
                 "surrogate_ckpt": self.surrogate_ckpt_name,
                 "policy_ckpt": self.policy_ckpt_name,
+                "affinity_ckpt": self.affinity_ckpt_name,
                 "atlas": {
                     "url": self.atlas_meta["url"],
                     "png_url": self.atlas_meta["png_url"],
@@ -296,19 +574,40 @@ class AppRuntime:
                 },
                 "items": self.items_catalog,
                 "characters": CHARACTER_OPTIONS,
-                "presets": PRESETS,
+                "presets": presets,
+                "buy_ai": self.buy_meta,
             },
             ensure_ascii=False,
         ).encode("utf-8")
-        self.catalog_gzip = gzip.compress(self.catalog_bytes, compresslevel=6)
-        print(
-            f"[web_tool] Ready in {time.monotonic() - t0:.2f}s | "
-            f"model={self.model_version} ({self.surrogate_ckpt_name} + {self.policy_ckpt_name}) | "
-            f"items={len(self.items_catalog)} | "
-            f"opponents={sum(len(v) for v in self.opp_by_round.values())} | "
-            f"surrogate={'Y' if self.solver_ctx.surrogate else 'N'} | "
-            f"policy={'Y' if self.solver_ctx.policy_net else 'N'}"
-        )
+        gz = gzip.compress(raw, compresslevel=6)
+        with self._catalog_lock:
+            self.catalog_bytes = raw
+            self.catalog_gzip = gz
+
+    def save_preset(self, payload: dict) -> Tuple[int, dict]:
+        try:
+            entry, all_presets = save_user_preset(
+                name=payload.get("name") or "",
+                character=payload.get("character") or "Ranger",
+                round_num=payload.get("round") or 10,
+                items=payload.get("items") or [],
+                valid_item_ids=set(self.items_by_id.keys()),
+                valid_characters={c["id"] for c in CHARACTER_OPTIONS},
+            )
+            self._rebuild_catalog_cache(all_presets)
+            return 200, {"preset": entry, "presets": all_presets}
+        except ValueError as exc:
+            return 400, {"error": str(exc)}
+
+    def delete_preset(self, payload: dict) -> Tuple[int, dict]:
+        try:
+            deleted, all_presets = delete_user_preset(payload.get("id") or "")
+        except ValueError as exc:
+            return 400, {"error": str(exc)}
+        if not deleted:
+            return 404, {"error": "未找到对应的示例阵容，可能已被删除。"}
+        self._rebuild_catalog_cache(all_presets)
+        return 200, {"deleted": True, "presets": all_presets}
 
     def _enrich_solution(self, board: dict, solve_res: dict) -> dict:
         """Compile placed board to expose bag coverage, bridging, and star hit edges."""
@@ -484,33 +783,57 @@ class AppRuntime:
     def _run_solve_core(self, state: dict, opp_pool: list, seed: int, budget_s: float) -> Tuple[int, dict]:
         with self.queue_lock:
             self.active_solves += 1
+        solve_res = None
         try:
             method = self.placement_method
-            if method == "v3" and "gem_pool" in state:
-                method = "gems"
-            solve_res = solve_state(
-                state,
-                opp_pool,
-                seed=seed,
-                budget_s=budget_s,
-                ctx=self.solver_ctx,
-                method=method,
-                live_deferred=True,
-            )
+            if method == "v5":
+                if self.n_threads <= 4:
+                    stage_fights = (8, 16, 32) if budget_s <= 6.5 else ((8, 16, 40) if budget_s <= 13.0 else (8, 18, 48))
+                else:
+                    stage_fights = (32, 64, 160)
+                solve_res = solve_board_v3(
+                    state,
+                    opp_pool,
+                    seed=seed,
+                    budget_s=budget_s,
+                    n_threads=self.n_threads,
+                    stage_fights=stage_fights,
+                    surrogate_fn=self.v3_surrogate,
+                    affinity_placer=self.v3_affinity,
+                    spatial_policy=self.v3_spatial_policy,
+                )
+                solve_res["board"].pop("gem_pool", None)
+                solve_res.setdefault("method", "v5")
+            else:
+                if method == "v3" and "gem_pool" in state:
+                    method = "gems"
+                solve_res = solve_state(
+                    state,
+                    opp_pool,
+                    seed=seed,
+                    budget_s=budget_s,
+                    ctx=self.solver_ctx,
+                    method=method,
+                    live_deferred=True,
+                )
+            res = self._enrich_solution(solve_res["board"], solve_res)
+            return 200, res
         except RuntimeError as exc:
+            msg_low = str(exc).lower()
+            if any(k in msg_low for k in ("not enough memory", "out of memory", "can't allocate", "bad_alloc")):
+                traceback.print_exc()
+                return 500, {"error": f"服务器内存不足（请稍后重试或缩短思考时间）：{exc}"}
             return 400, {
                 "error": f"背包形状无法拼入 7×9 棋盘（或模型无法找到合法摆盘）：{exc}。请调整背包组合后重试。"
             }
         except Exception as exc:
+            traceback.print_exc()
             return 500, {"error": f"模型推理出错：{type(exc).__name__}: {exc}"}
         finally:
+            del solve_res
+            _trim_memory()
             with self.queue_lock:
                 self.active_solves = max(0, self.active_solves - 1)
-
-        res = self._enrich_solution(solve_res["board"], solve_res)
-        del solve_res
-        gc.collect()
-        return 200, res
 
     def solve(self, payload: dict) -> Tuple[int, dict]:
         err, prepared = self._prepare_solve_inputs(payload)
@@ -570,12 +893,18 @@ class AppRuntime:
 
         def worker() -> None:
             try:
-                with self.solve_lock:
-                    with self.jobs_lock:
-                        if job_id in self.jobs:
-                            self.jobs[job_id]["status"] = "running"
-                            self.jobs[job_id]["started_at"] = time.monotonic()
-                    status, body = self._run_solve_core(state, opp_pool, seed, budget_s)
+                status = 500
+                body: dict = {"error": "生成摆盘失败"}
+                try:
+                    with self.solve_lock:
+                        with self.jobs_lock:
+                            if job_id in self.jobs:
+                                self.jobs[job_id]["status"] = "running"
+                                self.jobs[job_id]["started_at"] = time.monotonic()
+                        status, body = self._run_solve_core(state, opp_pool, seed, budget_s)
+                except Exception as exc:
+                    traceback.print_exc()
+                    status, body = 500, {"error": f"模型推理出错：{type(exc).__name__}: {exc}"}
                 with self.jobs_lock:
                     job = self.jobs.get(job_id)
                     if job is not None:
@@ -616,6 +945,128 @@ class AppRuntime:
                 payload["error_code"] = job["error_code"]
             return 200, payload
 
+    def start_buy_run_async(self, payload: dict) -> Tuple[int, dict]:
+        tier_id = str(payload.get("tier") or "diamond")
+        if tier_id not in {t["id"] for t in BUY_TIERS}:
+            return 400, {"error": f"未知段位: {tier_id}"}
+        ckpt_id = str(payload.get("ckpt") or "")
+        mode = str(payload.get("mode") or "balanced")
+        if mode not in {m["id"] for m in BUY_MODES}:
+            mode = "balanced"
+        rule_mode = str(payload.get("rule_mode") or "ranked")
+        if rule_mode not in ("ranked", "symmetric"):
+            rule_mode = "ranked"
+        try:
+            temperature = max(0.0, min(1.0, float(payload.get("temperature") or 0.0)))
+        except (TypeError, ValueError):
+            temperature = 0.0
+        raw_seed = payload.get("seed")
+        try:
+            seed = int(raw_seed) if raw_seed not in (None, "", "random") else None
+        except (TypeError, ValueError):
+            return 400, {"error": "随机种子必须为整数。"}
+
+        with self.queue_lock:
+            if self.pending_solves >= self.max_queue:
+                return 429, {"error": f"当前已有 {self.pending_solves} 个计算任务在排队/运行中，请稍后再试。"}
+            self.pending_solves += 1
+            pending_now = self.pending_solves
+
+        job_id = secrets.token_urlsafe(12)
+        now = time.monotonic()
+        with self.buy_jobs_lock:
+            finished = [
+                (jid, j.get("finished_at", now))
+                for jid, j in self.buy_jobs.items()
+                if j["status"] in ("done", "error")
+            ]
+            finished.sort(key=lambda kv: kv[1], reverse=True)
+            for idx, (jid, fin_t) in enumerate(finished):
+                if idx >= 4 or (now - fin_t) > 240.0:
+                    del self.buy_jobs[jid]
+            self.buy_jobs[job_id] = {
+                "status": "queued",
+                "created_at": now,
+                "started_at": None,
+                "finished_at": None,
+                "rounds": [],
+                "summary": None,
+                "result": None,
+                "error": None,
+                "error_code": 500,
+            }
+
+        def _on_round(round_rec: dict, summary_now: dict) -> None:
+            with self.buy_jobs_lock:
+                job = self.buy_jobs.get(job_id)
+                if job is not None:
+                    job["rounds"].append(round_rec)
+                    job["summary"] = summary_now
+
+        def worker() -> None:
+            try:
+                with self.solve_lock:
+                    with self.buy_jobs_lock:
+                        if job_id in self.buy_jobs:
+                            self.buy_jobs[job_id]["status"] = "running"
+                            self.buy_jobs[job_id]["started_at"] = time.monotonic()
+                    res = self.buy_arena.run_episode(
+                        tier_id=tier_id,
+                        ckpt_id=ckpt_id,
+                        mode=mode,
+                        rule_mode=rule_mode,
+                        temperature=temperature,
+                        seed=seed,
+                        enrich_fn=self._enrich_solution,
+                        on_round_done=_on_round,
+                    )
+                with self.buy_jobs_lock:
+                    job = self.buy_jobs.get(job_id)
+                    if job is not None:
+                        job["finished_at"] = time.monotonic()
+                        job["status"] = "done"
+                        job["summary"] = res["summary"]
+                        job["result"] = res
+            except Exception as exc:
+                traceback.print_exc()
+                with self.buy_jobs_lock:
+                    job = self.buy_jobs.get(job_id)
+                    if job is not None:
+                        job["finished_at"] = time.monotonic()
+                        job["status"] = "error"
+                        job["error_code"] = 500
+                        job["error"] = f"购买 AI 运行出错：{type(exc).__name__}: {exc}"
+            finally:
+                _trim_memory()
+                with self.queue_lock:
+                    self.pending_solves = max(0, self.pending_solves - 1)
+
+        threading.Thread(target=worker, daemon=True).start()
+        return 202, {"job_id": job_id, "pending": pending_now}
+
+    def get_buy_run_status(self, job_id: str) -> Tuple[int, dict]:
+        with self.buy_jobs_lock:
+            job = self.buy_jobs.get(job_id)
+            if job is None:
+                return 404, {"error": "对战任务不存在或已过期，请重新开始对战。"}
+            now = time.monotonic()
+            status = job["status"]
+            ref_t = job["started_at"] if job["started_at"] is not None else job["created_at"]
+            elapsed = round(max(0.0, (job["finished_at"] or now) - ref_t), 1)
+            payload: Dict[str, Any] = {
+                "job_id": job_id,
+                "status": status,
+                "elapsed_s": elapsed,
+                "summary": job["summary"],
+                "rounds": list(job["rounds"]),
+            }
+            if status == "done":
+                payload["result"] = job["result"]
+            elif status == "error":
+                payload["error"] = job["error"]
+                payload["error_code"] = job["error_code"]
+            return 200, payload
+
 
 class VisualizerHandler(SimpleHTTPRequestHandler):
     """Serves static UI, game sprite/tile assets, catalog API, and solve API."""
@@ -627,8 +1078,8 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
         super().__init__(*args, directory=str(STATIC_DIR), **kwargs)
 
     def log_message(self, format: str, *args: Any) -> None:
-        # Keep terminal clean unless error
-        if args and str(args[1]).startswith(("4", "5")):
+        # Keep terminal clean unless HTTP 4xx/5xx or explicit error log
+        if len(args) >= 2 and str(args[1]).startswith(("4", "5")):
             super().log_message(format, *args)
 
     def _accepts_gzip(self) -> bool:
@@ -733,26 +1184,47 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
                     "pending": pending,
                     "max_budget_s": self.runtime.max_budget_s,
                     "model_version": self.runtime.model_version,
+                    "game_version": self.runtime.game_version,
                     "surrogate_ckpt": self.runtime.surrogate_ckpt_name,
                     "policy_ckpt": self.runtime.policy_ckpt_name,
+                    "affinity_ckpt": self.runtime.affinity_ckpt_name,
                 },
             )
             return
         if not self._check_auth():
             return
         if path == "/api/catalog":
+            with self.runtime._catalog_lock:
+                c_bytes = self.runtime.catalog_bytes
+                c_gzip = self.runtime.catalog_gzip
             self._send_bytes(
                 200,
                 "application/json; charset=utf-8",
-                self.runtime.catalog_bytes,
+                c_bytes,
                 cache=False,
-                gzipped=self.runtime.catalog_gzip,
+                gzipped=c_gzip,
             )
+            return
+        if path == "/api/presets":
+            self._send_json(200, {"presets": load_presets()})
             return
         if path == "/api/solve_status":
             qs = parse_qs(parsed.query)
             job_id = (qs.get("id") or [""])[0]
             status, resp = self.runtime.get_solve_status(job_id)
+            self._send_json(status, resp)
+            return
+        if path == "/api/buy_meta":
+            self._send_json(200, {
+                "tiers": BUY_TIERS,
+                "modes": BUY_MODES,
+                "checkpoints": discover_buy_checkpoints(),
+            })
+            return
+        if path == "/api/buy_run_status":
+            qs = parse_qs(parsed.query)
+            job_id = (qs.get("id") or [""])[0]
+            status, resp = self.runtime.get_buy_run_status(job_id)
             self._send_json(status, resp)
             return
         if path in ("/static/thumbs_atlas.avif", "/static/thumbs_atlas.png"):
@@ -787,6 +1259,10 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
             if target.is_file():
                 self._send_bytes(200, "image/avif", target.read_bytes(), cache=True)
                 return
+            png_fallback = ORACLE_TILES.get(f"{Path(clean).stem}.png")
+            if png_fallback and png_fallback.is_file():
+                self._send_bytes(200, "image/png", png_fallback.read_bytes(), cache=True)
+                return
             self.send_error(HTTPStatus.NOT_FOUND)
             return
         if path.startswith("/tiles/"):
@@ -809,7 +1285,7 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
         if not self._check_auth():
             return
         parsed = urlparse(self.path)
-        if parsed.path not in ("/api/solve", "/api/solve_start"):
+        if parsed.path not in ("/api/solve", "/api/solve_start", "/api/buy_run_start", "/api/presets", "/api/presets/delete"):
             self.send_error(HTTPStatus.NOT_FOUND)
             return
         try:
@@ -828,6 +1304,12 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
 
         if parsed.path == "/api/solve_start":
             status, resp = self.runtime.start_solve_async(body)
+        elif parsed.path == "/api/buy_run_start":
+            status, resp = self.runtime.start_buy_run_async(body)
+        elif parsed.path == "/api/presets":
+            status, resp = self.runtime.save_preset(body)
+        elif parsed.path == "/api/presets/delete":
+            status, resp = self.runtime.delete_preset(body)
         else:
             status, resp = self.runtime.solve(body)
         self._send_json(status, resp)
@@ -846,7 +1328,7 @@ class FastHTTPServer(ThreadingHTTPServer):
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Backpack Battles v4 placement web visualizer")
+    ap = argparse.ArgumentParser(description="Backpack Battles v5 placement web visualizer")
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--password", default=os.environ.get("BPB_WEB_PASSWORD", ""), help="Optional HTTP Basic Auth password")
@@ -854,12 +1336,17 @@ def main() -> int:
     ap.add_argument("--max-queue", type=int, default=4, help="Max concurrent+queued solve requests")
     ap.add_argument("--surrogate", type=Path, default=None, help="Optional path to surrogate checkpoint")
     ap.add_argument("--policy", type=Path, default=None, help="Optional path to policy checkpoint")
+    ap.add_argument("--affinity", type=Path, default=None, help="Optional path to affinity checkpoint (v5)")
     ap.add_argument("--relations", type=Path)
     ap.add_argument("--reward-policy", type=Path)
-    ap.add_argument("--method", choices=("v3", "gems", "geometry", "joint","reward-B","reward-C","reward-D"))
+    ap.add_argument("--method", choices=("v5", "v3", "gems", "geometry", "joint", "reward-B", "reward-C", "reward-D"))
+    ap.add_argument("--device", default=None, help="Optional torch device override (e.g. cpu, cuda)")
     ap.add_argument("--threads", type=int, default=0, help="Simulator threads (0=auto by CPU count)")
     ap.add_argument("--max-opponents-per-round", type=int, default=0, help="Optional cap per round to save RAM (0=all)")
+    ap.add_argument("--recycle-rss-mb", type=float, default=0.0, help="If >0, exit cleanly when idle & VmRSS exceeds MB")
     ap.add_argument("--no-opponents", action="store_true", help="Skip loading train_opponents.json (debug only)")
+    ap.add_argument("--open", action="store_true", help="Open web UI in default browser after startup")
+    ap.add_argument("--no-open", action="store_true", help="Disable auto-opening browser")
     args = ap.parse_args()
 
     runtime = AppRuntime(
@@ -869,15 +1356,47 @@ def main() -> int:
         max_queue=args.max_queue,
         surrogate_ckpt=args.surrogate,
         policy_ckpt=args.policy,
+        affinity_ckpt=args.affinity,
         n_threads=args.threads if args.threads > 0 else None,
         placement_method=args.method,
         relations=args.relations, reward_policy=args.reward_policy,
         max_opponents_per_round=max(0, args.max_opponents_per_round),
+        device=args.device,
     )
+
+    if args.recycle_rss_mb > 0:
+        limit_mb = float(args.recycle_rss_mb)
+
+        def _idle_recycler() -> None:
+            while True:
+                time.sleep(15.0)
+                rss = _current_rss_mb()
+                if rss <= limit_mb:
+                    continue
+                now = time.monotonic()
+                with runtime.queue_lock:
+                    busy_or_queued = runtime.pending_solves > 0 or runtime.active_solves > 0
+                if busy_or_queued:
+                    continue
+                with runtime.jobs_lock:
+                    recent_job = any(
+                        j["status"] in ("queued", "running") or (now - j.get("finished_at", now)) < 35.0
+                        for j in runtime.jobs.values()
+                    )
+                if recent_job:
+                    continue
+                print(f"[web_tool] Idle VmRSS={rss:.1f}MB > {limit_mb:.0f}MB; recycling worker cleanly.", flush=True)
+                os._exit(0)
+
+        threading.Thread(target=_idle_recycler, daemon=True).start()
     handler = partial(VisualizerHandler, runtime=runtime)
     server = FastHTTPServer((args.host, args.port), handler)
     auth_mode = "ON (Basic Auth)" if args.password else "OFF"
-    print(f"[web_tool] Listening on http://{args.host}:{args.port} | auth={auth_mode} | max_budget={runtime.max_budget_s:.0f}s")
+    browse_host = "127.0.0.1" if args.host in ("0.0.0.0", "::", "") else args.host
+    url = f"http://{browse_host}:{args.port}"
+    print(f"[web_tool] Listening on http://{args.host}:{args.port} | auth={auth_mode} | max_budget={runtime.max_budget_s:.0f}s", flush=True)
+    if args.open and not args.no_open:
+        threading.Timer(0.4, lambda: webbrowser.open(url)).start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:

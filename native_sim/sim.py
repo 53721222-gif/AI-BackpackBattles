@@ -186,10 +186,10 @@ def _extract_placed_entries(lineup: dict, data: dict) -> List[dict]:
 
 
 class NativeSimulator:
-    def __init__(self, lib_path: Path | str = _DEFAULT_LIB_PATH) -> None:
+    def __init__(self, lib_path: Path | str = _DEFAULT_LIB_PATH, *, runtime_path: Optional[Path] = None) -> None:
         self.lib = ctypes.CDLL(str(lib_path))
         self._bind_signatures()
-        self.data = runtime_data()
+        self.data = json.loads(Path(runtime_path).read_bytes()) if runtime_path is not None else runtime_data()
         self.item_ids: Dict[str, int] = {}
         self._rot_cf: Dict[str, Tuple[Tuple[int, int], ...]] = {}
         self.lib.gd_sim_init()
@@ -378,7 +378,7 @@ class NativeSimulator:
                 for d in (0, 90, 180, 270)
             )
 
-    def pack_side(self, side: dict) -> PackedSideHandle:
+    def pack_side(self, side: dict, *, strict: bool = False) -> PackedSideHandle:
         """Pack either an oracle_align case side dict or a v3/v4 lineup dict."""
         if "class" in side:
             char_class = int(side["class"])
@@ -409,6 +409,8 @@ class NativeSimulator:
             pi = items_buf[idx]
             key = it.get("key") or it.get("id") or ""
             pi.item_id = self.item_ids.get(key, -1)
+            if strict and pi.item_id < 0:
+                raise ValueError(f"Unknown item in native training input: {key}")
             rot = int(it.get("rotation", it.get("r", it.get("rot", 0))) or 0) % 360
             pi.rotation = rot
             cr = it.get("crafted")
@@ -452,6 +454,8 @@ class NativeSimulator:
                     g = gems[gi]
                     gk = g if isinstance(g, str) else (g.get("key") or g.get("id") or "")
                     pi.gems[gi] = self.item_ids.get(gk, -1)
+                    if strict and pi.gems[gi] < 0:
+                        raise ValueError(f"Unknown gem in native training input: {gk}")
                 else:
                     pi.gems[gi] = -1
 
@@ -536,6 +540,7 @@ class NativeSimulator:
         pairs: Sequence[Tuple[dict | PackedSideHandle, dict | PackedSideHandle, BattleOptions]],
         *,
         n_threads: int = 8,
+        training: bool = False,
     ) -> List[BattleResult]:
         n = len(pairs)
         if n == 0:

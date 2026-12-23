@@ -1,16 +1,16 @@
 # 《背包乱斗》AI 摆盘可视化网页工具 (`web_tool`)
 
-基于最新训练的 **v4 模型**（`surrogate_v4_best.pt` + `policy_v4.pt`，1.1.9b 规则 · Surrogate + Policy + Hole-Punch Dual-Layer LNS + CRN Racing）与 `oracle/` 游戏解包资源制作的可视化网页摆盘工具。
+基于最新训练的 **v5 模型**（`backpack_v3`：`v5_r5_best.pt` + `spatial_policy_v5_r5.pt` + `affinity_r5_best.pt`，自动兼容回退至 `r3` 权重；1.1.10 规则 · BoardTransformerV5 + SpatialPolicy + CombatAffinityPlacer + Bitmask LNS + CRN Racing）与 `oracle/` 游戏解包资源制作的可视化网页摆盘工具。
 
 ## 1. 本地启动
 
-在仓库根目录执行：
-
-```bash
-./web_tool/start.sh
-```
-
-然后在浏览器访问：http://127.0.0.1:8765
+- **Windows（双击或终端执行）**：
+  在仓库根目录双击运行 `start_web.bat`（或在终端执行 `.\start_web.bat` / `.\web_tool\start.bat`），服务就绪后会自动打开浏览器访问 `http://127.0.0.1:8765`。
+  也可以直接指定参数（例如 `.\start_web.bat --port 8766`）。
+- **macOS / Linux**：
+  ```bash
+  ./web_tool/start.sh
+  ```
 
 ## 2. 一键开启公网访问（内网穿透 + 访问口令保护）
 
@@ -46,11 +46,11 @@ BPB_WEB_PASSWORD=你的口令 ./web_tool/share_public.sh
 
 - **右侧图鉴与搜索**：收录全部 519 件物品与 27 种背包，支持按中文名 / 英文名实时搜索和按类型筛选；点击列表项选中后，可通过 `+` / `-` 按钮（或键盘 `+` / `-`）增减数量。
 - **储物箱实时统计**：分别展示当前已选的**背包（Bags）**与**物品（Items）**的种类、数量及占格数，提供 63 格上限及奇偶格数提示；内置 5 套真实对局预设阵容方便快速体验。
-- **一键 AI 摆盘**：选择职业、回合与思考时间后点击**生成摆盘**，将当前全部背包与物品传给 `backpack_v2` 求解，并以游戏原版贴图（0 间隙 7×9 网格、`PotentialSpace` / `Slot` / `FilledSlot`、按 `origin_px` 与顺时针旋转角度对齐）还原显示，支持悬停/点击查看物品坐标、朝向、跨袋桥接及星位/充能路径联动。
+- **一键 AI 摆盘**：选择职业、回合与思考时间后点击**生成摆盘**，将当前全部背包与物品传给 `backpack_v3`（兼容 `--method v3` 切换 `backpack_v2`）求解，并以游戏原版贴图（0 间隙 7×9 网格、`PotentialSpace` / `Slot` / `FilledSlot`、按 `origin_px` 与顺时针旋转角度对齐）还原显示，支持悬停/点击查看物品坐标、朝向、跨袋桥接及星位/充能路径联动。
 
 ## 4. 方案二：整套全云端部署（Mac 关机也能 24 小时访问）
 
-在仓库根目录执行一键部署脚本即可将网页服务、v4 模型、对局库及 C++ 战斗模拟器打包部署到阿里云 ECS（支持断点续传、自动配置 2G Swap、Linux 编译 `libgdcore.so` 与 `systemd` 守护进程）：
+在仓库根目录执行一键部署脚本即可将网页服务、v5 模型、对局库及 C++ 战斗模拟器打包部署到阿里云 ECS（支持断点续传、自动配置 2G Swap、Linux 编译 `libgdcore.so` 与 `systemd` 守护进程）：
 
 ```bash
 ./web_tool/deploy_cloud.sh

@@ -19,7 +19,7 @@ def mandatory_ids(item_db):
     for name, data in item_db.items():
         script = Path(str(data.get('script', ''))).name
         for p in (ROOT / 'oracle' / 'Items').rglob(script) if script else []:
-            source = p.read_text()
+            source = p.read_text(encoding="utf-8")
             for part in re.split(r'(?m)^func ', source)[1:]:
                 method = part.split('(', 1)[0]
                 if method in ('addToInventory', 'onAddToInventory', 'onRemoveFromInventory'):

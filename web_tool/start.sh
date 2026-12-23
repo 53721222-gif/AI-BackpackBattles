@@ -6,4 +6,11 @@ ROOT="$(cd "${DIR}/.." && pwd)"
 cd "${ROOT}"
 
 PORT="${1:-8765}"
-exec "${ROOT}/.venv-backpack-ai/bin/python" -m web_tool.server --host 127.0.0.1 --port "${PORT}"
+if [[ -x "${ROOT}/.venv-win/Scripts/python.exe" ]]; then
+  PY="${ROOT}/.venv-win/Scripts/python.exe"
+elif [[ -x "${ROOT}/.venv-backpack-ai/bin/python" ]]; then
+  PY="${ROOT}/.venv-backpack-ai/bin/python"
+else
+  PY="python3"
+fi
+exec "${PY}" -u -m web_tool.server --host 127.0.0.1 --port "${PORT}"
